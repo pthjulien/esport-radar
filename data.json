@@ -1,5 +1,563 @@
 [
   {
+    "title": "Champion du monde avec BLG, Viper se dirige vers un retour en LCK",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/transferts/champion-du-monde-avec-blg-viper-se-dirige-vers-un-retour-en-lck-778063.shtm",
+    "published": "2026-12-04T07:00:00Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/11/viper_blg_worlds_2026_5085b0043d-1024x683.jpg",
+    "logo": null,
+    "content": "L’aventure chinoise de Park « Viper » Do-hyeon n’aura duré qu’une saison. Ce jeudi, Bilibili Gaming a officialisé le départ de son ADC de 26 ans, au terme d’une année exceptionnelle sur le plan sportif. Vainqueur du First Stand, finaliste du MSI puis champion du monde, le Sud-Coréen aura largement contribué au retour de la LPL au sommet de la scène internationale. Après son premier sacre avec EDward Gaming en 2021, Viper est ainsi devenu l’un des rares joueurs à avoir soulevé la Summoner’s Cup sous les couleurs de deux organisations différentes.\n\nBilibili Gaming va désormais devoir trouver un successeur à l’un des meilleurs ADC du monde. Le midlaner Zhuo « Knight » Ding avait récemment laissé entendre que la direction chinoise étudiait plusieurs pistes sur le marché des transferts. Parmi les joueurs envisagés figure notamment le jeune Nam « Diable » Dae-geun, libre depuis son départ de Nongshim RedForce et désireux de poursuivre sa carrière en LPL.\n\nSelon les informations dévoilées fin novembre par les médias sud-coréens Kukmin Ilbo et OSEN , Viper devrait prendre la direction de Kiwoom DRX. Un retour en Corée du Sud qui serait notamment motivé par des raisons familiales. Lors des derniers Worlds, l’ADC avait révélé que sa mère souffrait d’un cancer. « Ma mère lutte actuellement contre un cancer. J’espère qu’elle pourra me regarder jouer et retrouver la santé. Merci beaucoup pour votre soutien » , avait-il confié sur scène. D’après les sources évoquées plus haut, cette situation familiale aurait effectivement pesé dans sa volonté de retrouver la LCK.\n\nAprès avoir notamment représenté Griffin et Hanwha Life Esports au cours de sa carrière, Viper pourrait donc relever un nouveau défi sous les couleurs de DRX. L’organisation sud-coréenne a d’ailleurs donné rendez-vous à ses supporters ce vendredi 4 décembre à 11h (heure française) pour une nouvelle annonce. Si rien ne garantit encore qu’il s’agisse de l’officialisation de l’arrivée du double champion du monde, le timing de cette communication laisse peu de place au hasard.\n\nToday, we bid farewell to Viper. Thank you for your dedication and for making history with us. Though our paths may part, we'll keep our promise to cheer for each other. Wishing you and your loved ones happiness and good health. This was our moment. It will always be ours. pic.twitter.com/7rK63xZj6U",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "GTA 6 PC Port Founder Reportedly Arrested After Claiming He Exploited Claude for ‘Unlimited’ AI Use",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/gta-6/gta-6-pc-port-leonida-legacy-founder-arrested-claude-exploit/",
+    "published": "2026-12-04T05:13:44Z",
+    "game": "val",
+    "category": "rumor",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Leonida Legacy, one of the unofficial projects trying to get GTA VI running on PC, has shut down after its founder was reportedly arrested. The founder, known online as Orkan, told the project’s Discord community that he had used an exploit in Anthropic’s Claude Opus 5.5 model. He added that a company now holds him liable for more than $600,000 in damages. The project’s administrators then announced that he had been “arrested by the police”, although no police force or company has publicly confirmed any part of the story.\n\nThe claims spread on 3 December through screenshots of the project’s Discord server, which were reposted widely on X and picked up by gaming sites within hours. Orkan’s own message opened by saying the situation “has nothing to do with Rockstar Games”. That sets this apart from the earlier port shutdowns, which followed takedown notices from Rockstar’s parent company Take-Two Interactive.\n\nAccording to the screenshots, Orkan wrote that he “took advantage of an exploit for Claude Opus 5.5”, which he described as “essentially ‘unlimited'”, and said it “has since been patched”. Reports on the messages say the exploit gave him access to virtually unlimited tokens, the units AI services use to meter and bill usage. He did not say how he found it, how long he used it, or how much of the PC port was written with the model’s help.\n\nHis second claim is the one with legal weight. “Now, a company is holding me liable for over $600,000 in damages, accusing me of abusing exploits,” he wrote, without naming the company or saying whether a lawsuit had been filed. Neither Anthropic nor any police force had commented publicly when the claims surfaced, and no court filing or damages notice has appeared to show who is pursuing him or on what basis.\n\nAnthropic’s public rules leave little room for that kind of use. Its Usage Policy bans users from trying to “intentionally bypass or interfere with capabilities, restrictions, or guardrails” in its products, and from evading payment for its services. Separately, the company’s Responsible Disclosure Policy asks anyone who finds a security flaw to report it, and to avoid exploiting it beyond what is needed to prove that it exists.\n\nThe arrest itself rests on a single announcement. “It is with great sadness that we announce that Orkan, the Founder of the Leonida Legacy project, has been arrested by the police,” the administrators wrote, according to the screenshots. They did not say where or when it happened, or whether the arrest was linked to the damages claim, the port itself or something else entirely.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "South Korea Passes Its First Game Production Tax Credit: 10% for Small and Medium Developers From 2027",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/business/south-korea-game-production-tax-credit-passes-national-assembly/",
+    "published": "2026-12-04T04:42:49Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "South Korea will give small and medium-sized game developers a tax credit on their production costs for the first time. The National Assembly passed an amendment to the Restriction of Special Taxation Act at its plenary session on 2 December, adding a 10% credit on game content production costs, according to Korean reports on the vote. The credit applies to costs incurred from 1 January 2027, and it is deducted from income tax or corporate tax in the tax year when the game is first made available to players.\n\nIt is the first time that games have been given the kind of production tax support that Korean film, broadcast and webtoon makers already receive. The industry has been asking for it for years, and TalkEsport reported last month that culture minister Choi Hwi-young had promised to persuade other ministries on a game production tax credit at the Korea Game Awards. Less than two weeks later, the National Assembly’s finance committee approved the measure on 30 November, and the full chamber passed it two days after that.\n\nThe credit is limited to small and medium-sized enterprises as defined in Korean tax law, so mid-sized and large publishers are not eligible. Reports on the bill say an eligible company can claim 10% of the game production costs it spends in Korea. Labour and outsourcing are among the costs named, and the exact scope will be set by an enforcement decree. A studio that spends 2 billion won a year on domestic production would get a credit of 200 million won.\n\nTiming is the catch for studios already in development. Costs spent up to the end of 2026 do not qualify, although games that are already in production can claim for what they spend from 2027 onwards. A company with a December year end that launches a game in 2027 would make its first claim in its corporate tax filing in March 2028.\n\nLive service work is the biggest gap in the new credit. Post-launch updates and maintenance are excluded, which matters in a market built on online and mobile games that are updated for years after release. Companies that grow out of the small business category keep the benefit for a grace period under the existing tax rules, five years in most cases or seven years for listed firms.\n\nThe credit was not part of the government’s original tax plan for the year. It was added during the National Assembly’s review, based on bills from lawmakers of both the ruling and opposition parties, including one from Democratic Party lawmaker Cho Seung-rae in June. Cho, who chairs the finance committee, said after the committee vote that the scope and rate were “somewhat disappointing”, but that it was significant for tax support to reach the game industry for the first time.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "All Midway of Madness rewards in Dota 2 and how to get them",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-all-rewards-and-their-requirements/",
+    "published": "2026-12-04T04:12:40Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/the-puppet-king-bundle-dota-2-cosmetic-for-ringmaster.webp",
+    "logo": null,
+    "content": "As you play Dota 2’s new co-op game mode, Midway of Madness, you can complete various achievements in addition to surviving each level and defeating the final boss. Each achievement, although not easy to do, will give you certain rewards like emoticons, a cosmetic item, and seasonal sprays.\n\nThis article covers the complete and updated list of rewards available in Dota 2 Midway of Madness, which is part of Dark Carnival Act 2 , along with general tips on how to unlock most of the rewards.\n\nThe new cosmetic for Ringmaster (Image credit: Valve) All rewards in Dota 2 Midway of Madness game mode Make sure to check out our tips so you can complete and claim all of the rewards.\n\nNote: All TBAs will be revealed after a certain number of days.\n\nThis giant Cogliacci is the game mode’s final boss (Image credit: Valve) Tips to collect rewards in the new co-op game Keep these in mind while playing multiple runs so you can complete all the achievements one-by-one and claim rewards without actually trying.\n\nPlayers can earn various rewards, including the Puppet King Bundle for Ringmaster, Cogliacci emoticons, chat wheel lines, seasonal sprays, the Dark Carnival Ward, the Completionist Trophy, and more.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Overwatch Season 5 Competitive Drives 2026: Rewards, checkpoints, and how the event works",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch/overwatch-season-5-competitive-drives-2026/",
+    "published": "2026-12-04T03:58:52Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/overwatch-season-5-competitive-drives-article-by-esportsgg-screenshot-by-esportsgg-overwatch-competitive-drives-rewards-1024x576.webp",
+    "logo": null,
+    "content": "Overwatch players can duke it out in the Season 5 Competitive Drives event for a slew of rewards.\n\nBetween Dec. 3 and just before the launch of Season 6 on Dec. 8 , Overwatch players can complete ranked matches and increase their Drive Score for Competitive Points and new Drive Signatures.\n\nWhile Competitive Points are used to unlock weapon variants, Drive Signatures are fancy borders that surround your in-game name.\n\nBelow are all of the different Drive Score checkpoints and rewards for Overwatch Season 5. This time around, the Drive Signatures are red and purple, referencing Doctrine and the Grímsvötn map’s aesthetic.\n\nThe special insignias, which are those orange-ish diamonds to the left of a Drive Signature, can be earned after completing a seventh checkpoint as well.\n\nTo increase your Drive Score in the Overwatch Season 5 Competitive Drives event, win ranked matches in either “Competitive Play Role Queue” or “6v6 Competitive Play Open Queue.”",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Overwatch Quick Play Drives explained: How Unranked 5v5 Role Queue Drives work",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/overwatch/overwatch-quick-play-drives/",
+    "published": "2026-12-04T03:25:57Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/overwatch-quick-play-drives-article-by-esportsgg-screenshot-by-esportsgg-overwatch-unranked-drives-explained-1024x576.webp",
+    "logo": null,
+    "content": "Overwatch’s Quick Play Drives event is now live, allowing players to earn points for in-game rewards. Here’s our guide to how Quick Play Drives work in Overwatch.\n\nStarting Dec. 3 and before the launch of Season 6 on Dec. 8 , Overwatch players can participate in the Quick Play Drives event. Think of it as a low-pressure mode. Unlike the regular ranked mode, Quick Play Drives don’t feature hero bans at all. You duke it out in teams of five as usual.\n\nTo get started, select Overwatch’s “Unranked” tab and choose the “Quick Play Role Queue” game mode. There should then be a meter under the “Unranked 5v5 Role Queue” text. This meter indicates your current Drive Score from 0 to 4,000.\n\nWinning a match in solo queue increases your Drive Score by 210, and if you play in a group and win, then you receive 50 bonus Drive Score for a total of 260. Losing a match does not subtract from your Drive Score, so the only way to go is up.\n\nThe higher your Drive Score, the more Legacy Weapon Points you’re rewarded. Just make sure to reach certain checkpoints to unlock them.\n\nBelow are all of the reward checkpoints for Overwatch’s Quick Play Drives event:",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Best heroes for Midway of Madness in Dota 2",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-best-heroes/",
+    "published": "2026-12-04T03:15:26Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/legion-commander-dota-2.webp",
+    "logo": null,
+    "content": "In the Dota 2 Midway of Madness game mode, Legion Commander, Lina, Sniper, Gyrocopter, and Muerta are among the best heroes for quickly clearing hordes of enemies with their attacks and abilities. Largo is arguably the best support pick, as he can help teammates escape when Roshan and his marching forces become overwhelming.\n\nTo save you some time, we tried every hero that you can currently unlock in the game and ranked them up in a tier list so you can give them a try and see which one best fits your playstyle.\n\nRemember that apart from the hero choice, other factors like your item build and equipped souvenirs also matter in your overall capability to survive mobs of enemies and high-damage boss abilities.\n\nSo, this list of the best Midway of Madness heroes in Dota 2 is mainly based on their abilities, which already gives them a kind of advantage, especially in the grand finale against Cogliacci.\n\nRemember that any hero in Midway of Madness can become overpowered with the right item build and Souvenirs. Prioritize Souvenirs that further boost your AoE damage or improve your survivability against hordes of enemies and their constant attacks.\n\nAlso read: Dota 2 Dark Carnival Act 2 finally arrives with a new co-op game mode",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "How many Fortnite Seasons are there? All Seasons in order",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/fortnite/all-fortnite-season-start-and-end-dates/",
+    "published": "2026-12-04T01:59:33Z",
+    "game": "fortnite",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2023/03/Fortnite-chapter-1-1024x576.jpeg",
+    "logo": null,
+    "content": "Fortnite is currently in Chapter 7 Mini-Season: Treasure Hunters. The Mini-Season began on Nov. 1, 2026, and will end on Dec. 5, 2026 ET. As of Nov. 1, Fortnite has had 44 seasons overall, including three Mini-Seasons. Here is a complete outline of the start and end dates of every Fortnite season.\n\nFortnite is currently in Chapter 7 Mini-Season: Treasure Hunters with a start date of Sunday, Nov. 1, 2026. It will end on Saturday, Dec. 5, 2026 ET. Details about the next season, called Fortnite Infinite, include a new map, mechanics, and more.\n\nThere have been 44 Fortnite seasons spread across seven Chapters since the game launched back on Sept. 26, 2017. That total includes three Mini-Seasons, which some may or may not consider a true season.\n\nGoing by that logic, there have been 41 full Fortnite seasons and three Mini-Seasons. Of all Fortnite seasons, the majority occurred in Chapter 1, which saw the release of ten seasons.\n\nThe table above lists all Fortnite seasons in order, from Chapter 1 Season 1 through the current Chapter 7 Mini-Season: Treasure Hunters.\n\nFrom start date to end date, each Fortnite season lasts roughly two to four months. That ultimately depends on the season, though, as the Chapter 7 Showdown season lasted just under three full months. Conversely, the Pacific Break season lasted almost four months.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Fortnite Drake concert confirmed to happen on December 5",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/fortnite/drake-fortnite-concert/",
+    "published": "2026-12-04T00:57:26Z",
+    "game": "fortnite",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Fortnite Champion Series",
+      "tag": "FNCS",
+      "color": "#a855f7",
+      "bg": "#2e084d"
+    },
+    "content": "Fortnite will host a concert headlined by rapper and Grammy Award winner Drake on Saturday, Dec. 5, as confirmed earlier today. The news came via a co-stream by creators Lacy and Clix, who said Drake will perform at 2 p.m. on Saturday.\n\nAlthough there’s more to expect beyond a Drake concert, it’s all but confirmed that the rapper is the mysterious Captain X character. Here’s everything to know about the live event and concert.\n\n🚨 DRAKE x FORTNITE CONCERT OFFICIALLY CONFIRMED! Fortnite just announced on Clix and Lacy's stream that Drake will be performing in-game this Saturday at 2 PM EST 🔥 pic.twitter.com/CQeHmrRBiR\n\nYes, Drake will headline a Fortnite concert at 2 p.m. on Saturday, Dec. 5. This news arrived mere hours after the rapper publicly teased that he was, in fact, the mysterious Captain X character .\n\nAlthough many teasers over the past few days have certified that, when asked on stream whether he was the character, Drake responded with a smiley face in a Kick chat. Like Travis Scott and Eminem before him, Drake will soon have his own performance in-game.\n\nFortnite's Captain X, who’s rumored to be Drake, just appeared on Lacy’s stream 👀 He gifted Lacy & StableRonaldo red Moncler jackets like the one Drake wore in the “Hotline Bling” video… 🤔 pic.twitter.com/VDIOdBEZE2",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "DETONATE upset LAG as CROSSFIRE S7 reaches top six",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/80641/detonate-upset-lag-as-crossfire-s7-reaches-top-six",
+    "published": "2026-12-03T23:33:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "DETONATE will face Without a Roof next.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "G2 release Ares academy project citing \"significantly impacted\" buyout market",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/80638/g2-release-ares-academy-project-citing-significantly-impacted-buyout-market",
+    "published": "2026-12-03T22:29:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "G2 Esports",
+      "tag": "G2",
+      "color": "#ef4444",
+      "bg": "#380606"
+    },
+    "content": "G2 are the latest European org to drop their academy team.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "OWCS World Finals 2026 schedule, matches, teams, results",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch/owcs-2026-world-finals-schedule-matches-teams-results/",
+    "published": "2026-12-03T22:23:41Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/owcs-world-finals-2026-results-article-by-esportsgg-image-via-blizzard-entertainment-overwatch-esports-results-1024x576.webp",
+    "logo": null,
+    "content": "The Overwatch Champions Series (OWCS) 2026 World Finals event has officially kicked off, bringing the top 12 Overwatch esports teams across multiple regions to Guangzhou, China. Read on for the OWCS World Finals 2026 schedule, matchups, teams, results, and details on where to catch all of the esports action!\n\nOWCS World Finals 2026 goes from Dec. 1 to Dec. 6. The event features a double-elimination bracket, and the action kicks off with first-to-two (Ft2) and first-to-three (Ft3) matches before a first-to-four (Ft4) grand final.\n\nThe opening match had Team Peps duking it out against Spacestation. This was followed by more Round 1 matches such as Crazy Raccoon versus VARREL, Team Liquid versus 1234, and All Gamers versus ZETA DIVISION . Day 1 of the esports tournament saw Team Peps, Crazy Raccoon, Team Liquid, and All Gamers sweep their opponents 2-0. This advanced them further into the upper bracket for the Day 2 matches against Dallas Fuel , Twisted Minds , Weibo Gaming, and T1.\n\nAt the end of Day 2, T1 and Weibo Gaming swept Team Liquid and Team Peps, respectively. ZETA DIVISION also bested Twisted Minds 3-1 while Crazy Raccoon went 3-2 against Dallas Fuel.\n\nHere are all of the matchups and OWCS World Finals 2026 results. Bookmark this page and check back daily for the latest updates.\n\nOverwatch News Interview: Talking OWCS 2026 with Sean Miller \"My hope is that the momentum will continue helping players achieve that dream of going from a ranked player all...",
+    "first_seen": "2026-12-03T11:07:30Z"
+  },
+  {
+    "title": "Overwatch Hudson voice actor revealed: It’s Liam O’Brien!",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch/overwatch-hudson-voice-actor-revealed-its-liam-obrien/",
+    "published": "2026-12-03T22:12:14Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/overwatch-hudson-voice-actor-article-by-esportsgg-image-via-blizzard-entertainment-overwatch-hudson-va-1024x576.webp",
+    "logo": null,
+    "content": "Overwatch dropped the full hero trailer for Hudson today, and some players easily recognized his voice. It’s none other than Liam O’Brien! Here’s what the voice actor had to say about his performance as Hudson plus a look at some of his other roles in gaming and beyond.\n\nLiam O’Brien is the voice actor behind Hudson in Overwatch. When the trailer for Hero 55 dropped on Dec. 3 at 9 a.m. PT, some players noticed a distinctive chuckle. Since O’Brien is already a well-established voice actor as well, some Illidan Stormrage fans and World of Warcraft players recognized him from that role, too.\n\nAnother iconic character in gaming voiced by O’Brien is Yasuo from League of Legends. Meanwhile, fans of The Mighty Nein TV and Critical Role may recognize him as Caleb. In Critical Role, O’Brien works alongside folks such as Matt Mercer and Taliesin Jaffe. Mercer, in particular, is known to Overwatch fans as the voice of Cassidy .\n\nOverwatch News Overwatch's Hudson cinematic is a lore enthusiast's dream Hudson arrives in Overwatch Season 6 on Dec. 6, but players are already intrigued by his hair, abilities, and conspiracy...\n\nLiam O’Brien voices Hudson in Overwatch Shortly after the launch of Hudson’s hero trailer, the official Overwatch account on social media confirmed O’Brien’s performance as the omnic detective. O’Brien himself then shared his thoughts on the role.\n\n“The name’s Hudson, kiddo,” O’Brien said . “I am so incredibly stoked to join the Overwatch family! Catch me in these city streets.”",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "laxiee and co. seek new home as Alter Ego drop team",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/80631/laxiee-and-co-seek-new-home-as-alter-ego-drop-team",
+    "published": "2026-12-03T21:43:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "They are currently #94 in the VRS rankings.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "All Overwatch voice actors (2026)",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch/overwatch-2-voice-actors-list-revealed/",
+    "published": "2026-12-03T21:12:03Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/10/overwatch-hudson-voice-actor-article-by-esportsgg-image-via-blizzard-entertainment-overwatch-hudson-liam-obrien-1024x576.webp",
+    "logo": null,
+    "content": "Here’s our updated list of every Overwatch voice actor and some of their past roles across entertainment. The latest addition to this list is Liam O’Brien.\n\nOverwatch News Interview: Feodor Chin on portraying Zenyatta in Overwatch 2 and the power of human connection esports.gg interviewed Feodor Chin, the voice actor of Zenyatta in Overwatch 2, about bringing Zenyatta's story to life and more.\n\nNewest Overwatch voice actor The latest addition to the Overwatch roster is Hudson, who is a damage hero and omnic detective. Hudson is voiced by Liam O’Brien.\n\nOverwatch News Overwatch's Hudson cinematic is a lore enthusiast's dream Hudson arrives in Overwatch Season 6 on Dec. 6, but players are already intrigued by his hair, abilities, and conspiracy...\n\nOverwatch voice actors FAQs Who voices Hudson in Overwatch? Hudson’s Overwatch voice actor is Liam O’Brien. He also voices Illidan Stormrage in World of Warcraft and Yasuo in League of Legends.\n\nJennifer Hale voices both Ashe and Jetpack Cat in Overwatch. Jonathan Lipow and Dee Bradley Baker also both voice Wrecking Ball.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Marsborne and EXODIA top ESEA Advanced S59 to claim NA Finals spots",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/80630/marsborne-and-exodia-top-esea-advanced-s59-to-claim-na-finals-spots",
+    "published": "2026-12-03T18:02:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "Two more spots are available through the lower bracket.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "The Witcher 4 Teased for The Game Awards 2026",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/the-witcher-4-game-awards-2026/",
+    "published": "2026-12-03T18:00:41Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "CD Projekt Red might finally be ready to show off more of its next big RPG, as hinted by Game Awards host Geoff Keighley on December 3rd.\n\nIn an X post just over an hour ago, Keighley said that Witcher fans should keep watch on next week’s show, while also sharing a brief clip of a clockwork mechanism in motion.\n\nWitcher fans, you might want to keep an eye on #TheGameAwards Streaming live in one week – next Thursday, December 10 at 7:30p ET / 4:30p PT / 12:30a GMT. pic.twitter.com/jEtNZMx9eO\n\nBut that’s not all. The official Witcher account then proceeded to reply to the aforementioned post with a GIF of Ciri, which strongly suggests the clip is directly connected to the franchise’s upcoming title.\n\nWhile neither Keighley nor CD Projekt Red has explicitly confirmed what is coming, the hints point to the much-anticipated The Witcher 4 reveal happening at this year’s ceremony.\n\nFor the unaware, The Game Awards 2026 is all set to take place on Thursday, December 10 , where the biggest games of the year will compete for top honors, including the Game of the Year award. In addition to a potential reveal trailer for The Witcher 4, the ceremony will also feature several highly anticipated game announcements, trailers, and world premieres.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "LCS : FlyQuest boucle son roster et met un terme au mercato nord-américain",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/transferts/lcs-flyquest-boucle-son-roster-et-met-un-terme-au-mercato-nord-americain-778015.shtm",
+    "published": "2026-12-03T17:00:00Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/12/C9_Tactical_Worlds_2026-1024x732.jpg",
+    "logo": null,
+    "content": "Le mercato des LCS touche enfin à sa fin ! Selon les informations de Sheep Esports , Edward « Tactical » Ra sera le nouvel ADC de FlyQuest pour la saison 2027. La structure nord-américaine était à la recherche d’un remplaçant depuis le revirement de situation de Jesper « Zven » Svenningsen, qui avait rompu son accord verbal avec FlyQuest pour rejoindre OpTic Gaming. L’arrivée de Tactical vient ainsi boucler la constitution des huit rosters des LCS pour la saison prochaine.\n\nAvant de jeter son dévolu sur l’ancien joueur de Cloud9, FlyQuest avait néanmoins étudié de nombreuses pistes. Elias « Upset » Lipp était notamment considéré comme le candidat idéal, mais des complications logistiques liées à sa situation familiale auraient empêché l’opération d’aboutir. Parmi les autres joueurs envisagés figuraient notamment Rekkles, Danny, Aetinoth, Mobility, Sushee, About et Enosh. Tactical aurait finalement bénéficié du soutien des autres membres du nouvel effectif de FlyQuest.\n\nÀ 26 ans, Tactical s’apprête à représenter la cinquième organisation de sa carrière en LCS, après Team Liquid, TSM, Immortals et Cloud9. Après deux saisons particulièrement difficiles chez Immortals en 2023 et 2024, l’ADC américain avait dû repasser par le deuxième échelon de la scène nord-américaine. Vainqueur des trois splits de NACL auxquels il a participé, il avait finalement retrouvé l’élite à l’été 2026 en remplaçant Zven chez Cloud9.\n\nMalgré une fin de saison décevante, marquée par une troisième place en LCS et une élimination prématurée aux Worlds, Tactical a su convaincre qu’il avait encore sa place au plus haut niveau nord-américain. Son expérience sera particulièrement précieuse au sein d’un effectif largement remanié, composé notamment de trois rookies sur la topside : Zamudo, Yukino et Hwichan. Cryogen sera quant à lui le seul rescapé du roster de 2026.\n\nFlyQuest aurait également profité de l’intersaison pour renforcer son coaching staff. Kim « Olleh » Joo-sung épaulera Thomas « Thinkcard » Slotkin la saison prochaine. Éloigné de la compétition depuis son départ d’Immortals à la fin de l’année 2024, l’ancien support sud-coréen de 32 ans s’apprête à relever un nouveau défi. Double champion des LCS avec Team Liquid en 2018, il avait déjà brièvement intégré le coaching staff de Golden Guardians en 2020.\n\nLe président de FlyQuest, Christopher « PapaSmithy » Smith, a notamment mis en avant sur X le niveau individuel d’Olleh, toujours capable d’évoluer dans les hauteurs du classement Challenger en Corée du Sud, ainsi que sa maîtrise de l’anglais et du coréen. Un atout non négligeable pour accompagner l’intégration de Hwichan et préparer les nombreux changements attendus sur League of Legends en 2027",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "FULL SENSE shakes things up with ara and Kr1stal",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797182/full-sense-shakes-things-up-with-ara-and-kr1stal",
+    "published": "2026-12-03T16:49:05Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "The Thai squad calls in its first-ever imports from outside of Asia.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "NIP send Aurora to 0-2 with 11 straight rounds on Nuke",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/nip-aurora-2-1-nuke-stage-3/",
+    "published": "2026-12-03T16:45:12Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-de-valorant.png",
+    "logo": null,
+    "content": "xKacpersky’s four-kill spray at 10-6 summed up a perfect CT half for NIP, after Aurora had levelled the series on Dust2.\n\nNinjas in Pyjamas were 6-2 down on Nuke in the decider against Aurora Gaming and did not lose another round. They took the map 13-6 and the series 2-1 (Mirage 13-9, Dust2 7-13, Nuke 13-6) to move to 1-1 in Stage 3 of the PGL Major Singapore 2026 . Seven weeks earlier, Aurora had beaten the same NIP lineup 2-0 at the Thunderpick World Championship.\n\nAurora were invited straight to Stage 3 and have now lost to two sides that came through Stage 2, THE ONE and NIP. They are 0-2 alongside Astralis, BB Team and 100 Thieves, and a third defeat ends their Major in ninth to 16th place. HLTV’s VRS result box has the loss costing Aurora 24 points and two places, down to ninth. NIP gain 34 points, and HLTV’s invite simulation had the win lifting their chance of an ESL Pro League Season 25 place from 38.1% to 51.5%.\n\nAurora could hardly have started better on NIP’s map pick. Ali “ Wicadia ” Haydar Yalçın aced the pistol round, Jimi “ Jimpphat ” Salo followed with four kills on the MP9, and NIP were soon 4-1 down. Karim “ Krimbo ” Moussa answered by speeding the T side up, calling rushes straight onto the sites, and won a 1v3 of his own on the way to 14-7 and 117.6 ADR for the half. Only a 1v3 from Wicadia, with the AWP and then a Desert Eagle, kept Aurora level at 6-6.\n\nAfter the switch, NIP’s defence took over. They won one round with pistols alone against Aurora’s rifles, and Adam “adamb” Ångström won two retakes before taking the last two kills of the map himself, on his way to 14-3 on the CT side. It was NIP’s third Mirage win out of three at this Major.\n\nAurora answered on their own pick, the map on which they had beaten NIP 13-7 in October. They won the first seven rounds on the T side, led 9-3 at the break and closed Dust2 out 13-7. Jimpphat was the best player on the server with 23-9 and 119.0 ADR, while adamb, so decisive on Mirage, managed seven kills.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "LEC : Riot Games dévoile le programme complet du Winter Split 2027",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/news/lec-riot-games-devoile-le-programme-complet-du-winter-split-2027-778030.shtm",
+    "published": "2026-12-03T16:00:00Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/12/LEC-Winter-Split-2025-scaled.jpg-1024x631.webp",
+    "logo": null,
+    "content": "À un peu plus d’un mois de la reprise du LEC, Riot Games a levé le voile sur les derniers détails du premier segment de la saison 2027. Exit le LEC Versus et les BO1, le championnat européen adoptera désormais un format identique pour ses trois splits. Les dix équipes engagées s’affronteront toutes à une reprise en BO3 lors de la saison régulière, soit un total de neuf rencontres par formation et de 45 séries.\n\nLes six meilleures équipes du classement se qualifieront pour les playoffs, intégralement disputés en BO5, tandis que les quatre dernières seront directement éliminées. Une refonte du format qui s’accompagne d’un calendrier particulièrement dense, avec jusqu’à cinq jours consécutifs de compétition par semaine. La saison régulière du Winter Split se déroulera ainsi du 15 janvier au 21 février, avant trois semaines de playoffs.\n\nPour permettre la tenue de l’ensemble des rencontres dans un calendrier relativement similaire à celui des précédentes saisons, Riot Games a considérablement augmenté le nombre de jours de compétition. Après une première semaine de quatre jours, les trois semaines suivantes proposeront cinq journées consécutives de LEC, du jeudi au lundi. Trois BO3 seront même disputés lors des journées des 24 et 31 janvier, ainsi que du 7 février.\n\nAprès une pause d’une dizaine de jours, la saison régulière s’achèvera les 20 et 21 février à l’occasion du premier LEC Roadtrip de l’année. Quatre BO3 seront disputés durant ce week-end délocalisé, dont le lieu et les équipes participantes restent à déterminer. En contrepartie, l’intégralité de la quatrième semaine de compétition, ainsi que certaines journées des autres semaines, se dérouleront à huis clos à Berlin. Riot Games souhaite ainsi concentrer ses ressources sur les événements délocalisés et la mise en place de son nouveau format.\n\nLe calendrier de la saison régulière du Winter Split 2027 :\n\nLes journées comprenant deux BO3 débuteront à 17h, tandis que celles proposant trois rencontres commenceront dès 14h (heure française).",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Google Play Becomes Official PMGC 2026 Partner",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/pubgm/pubg-mobile-google-play-partnership-pmgc-2026-play-points/",
+    "published": "2026-12-03T15:53:41Z",
+    "game": "val",
+    "category": "news",
+    "image": "https://www.talkesport.com/wp-content/uploads/pubg-mobile-google-play-official-sponsor-pmgc-2026-poster.webp",
+    "logo": null,
+    "content": "PUBG MOBILE and Google Play announced an ecosystem partnership on 3 December that makes Google Play an official partner of the 2026 PUBG MOBILE Global Championship and puts $1,000,000 worth of Google Play Points up for grabs. Players of PUBG MOBILE and PUBG MOBILE FLASH can earn a share of those points through in-game events, but only in regions where Google Play Points are available, and the announcement gives no dates for the events yet.\n\nThe deal covers esports, player rewards and access to the game. Google Play says it has 2.5 billion monthly users, and both companies pitched the partnership as a way to bring more players into mobile esports. It also arrives in the middle of PMGC 2026, which runs until 13 December in Istanbul with a $3,000,000 prize pool.\n\nGoogle Play will have an on-site presence at the PMGC Grand Finals at Turkcell Basketbol Gelişim Merkezi in Istanbul, Türkiye, from 11 to 13 December. It will also appear in official broadcast segments and offer exclusive PMGC rewards for players watching from home. PUBG MOBILE says details of those rewards will be shared closer to the finals.\n\nThe tournament itself started on 26 November and follows the Smash Rule format in its final. India’s Team SouL are among the teams in Istanbul.\n\nPUBG MOBILE FLASH, the lighter app in the PUBG MOBILE family, is the first product of the deal and is available on Google Play. It comes with Erangel installed and lets players download other maps and modes separately, which keeps the first download small for low and mid range phones. The app launched worldwide in November and shares friends and progress with the main game.\n\n“PUBG MOBILE’s focus on accessibility matches our own,” said Hyunse Chang, Google Play Points Global Lead for VIP Members. Oliver Ye, Senior Director of PUBG MOBILE Global Esports, said the partnership will help bring PUBG MOBILE Esports to more players in more places than before.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Crazy Raccoon returns, unveiling roster led by Meiy",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797165/crazy-raccoon-returns-unveiling-roster-led-by-meiy",
+    "published": "2026-12-03T15:53:06Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Plenty of DFM, NORTHEPTION, ZETA, and FENNEL alumni line the new-look Crazy Raccoon.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "VCT EMEA Kickoff : les playoffs en direct avec Mandatory et F9 EICAR",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/live/vct-emea-kickoff-les-playoffs-en-direct-avec-mandatory-et-f9-eicar-778018.shtm",
+    "published": "2026-12-03T15:45:00Z",
+    "game": "val",
+    "category": "tournament",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/01/600px-KCBS_Yohpa_at_Challengers_Day_2025-1024x683.jpg",
+    "logo": null,
+    "content": "17h : Eintracht Francfort Mandatory NAVI Junior F9 EICAR\n\n19h30 : MIR CGN Esports UCAM Esports Barça eSports\n\nPour suivre les qualifications en direct, rendez-vous sur l’un des liens ci-dessous :",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Esports World Cup Club Program Grows to 100 Clubs for 2027, but Only 32 Can Get $1 Million",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/ewc-club-program-2027-100-clubs-esports-foundation/",
+    "published": "2026-12-03T15:37:18Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "The Esports Foundation, which runs the Esports World Cup, has expanded its Club Program to as many as 100 esports clubs for 2027, up from 40 in 2026. The organiser announced the change from Riyadh on 3 December. Up to 32 clubs will be picked as Club Program Partners and can receive up to $1 million each, while every member can earn up to $100,000 through a new Rewards Pool.\n\nA place in the program does not guarantee a spot at EWC 2027, and every club still has to qualify through each game’s own pathway. The dollar figures are also ceilings, not fixed payments. The Foundation has not said how much money it is putting into the 2027 program in total, after budgets of $20 million in both 2025 and 2026.\n\nThe program now has two tiers and three ways to earn. All members can earn from the Rewards Pool by contributing to the Esports World Cup and the Esports Nations Cup , for example through community events, player activations, broadcast promotion and content. The Foundation has not explained how each contribution is scored.\n\nPartners get the larger Club Campaigns payment to promote their brands, players and fans before and during EWC and ENC 2027, plus extra bounties tied to audience growth and fan engagement. Under Shared Commerce, clubs can also earn from products and deals built with the Foundation, such as co-branded merchandise, sponsored player campaigns, digital content, hospitality and premium fan experiences. No revenue split has been published.\n\nThe Super Fan Program also returns in 2027. The Foundation says it has already brought more than 2,000 fans to the Esports World Cup, but it has not shared next year’s allocation for each club.\n\nWhy the Expansion Changes the Math for Clubs",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "FURIA sink NAVI 2-1 from 5-10 down on Inferno",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/furia-navi-2-1-inferno-comeback-stage-3/",
+    "published": "2026-12-03T14:27:27Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-br-valorant.png",
+    "logo": null,
+    "content": "molodoy went 23-4 on Mirage as FURIA took 21 of the last 23 rounds to reach 2-0.\n\nFURIA were 10-5 down on their own map pick and three rounds from a 0-2 series defeat against NAVI . They won the next eight rounds, took Inferno 13-10 and then gave NAVI two rounds on Mirage, 13-2. After losing Ancient 11-13, the world’s top-ranked side are 2-0 in Stage 3 of the PGL Major Singapore 2026 , alongside FUT, Team Spirit and THE ONE. One more series win puts any of them in the playoffs.\n\nNAVI, who had beaten The MongolZ and Legacy in their two previous series, drop to 1-1. HLTV’s VRS result box has the win lifting FURIA from second to first, worth 8 points, while NAVI lose 10 and stay eighth.\n\nNAVI had already taken Ancient, their own pick, for the third time against FURIA since October, after 13-10 at PGL Masters Bucharest and 16-12 in overtime at IEM Beijing. FURIA led 4-0 and 9-6 on the map, but NAVI won five rounds in a row on their CT side, three of them on retakes, and closed it out 13-11. Drin “makazze” Shaqiri led them with 21-16 and 94.3 ADR, and the defeat ended a run of nine straight map wins for FURIA.\n\nInferno started the same way. NAVI’s CT side kept FURIA’s T rounds short and their money low, and only clutches from Gabriel “ FalleN ” Toledo and Kaike “ KSCERATO ” Cerato kept the half to 7-5. NAVI then took the first three rounds of the second half for a 10-5 lead, with Valeriy “ b1t ” Vakhovskiy on his way to 19-16 and 95.6 ADR, the best numbers on his side.\n\nThat was the last round NAVI won on the map. FURIA’s CT side won eight in a row, with KSCERATO picking up a triple kill on the way, and FalleN ended Inferno 21-14. NAVI’s own account summed it up:",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "DFM announces post-partnership roster, welcoming back three",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797161/dfm-announces-post-partnership-roster-welcoming-back-three",
+    "published": "2026-12-03T14:25:27Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Lakia, Suggest, and gyen headline DFM's post-partnership era.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Arc Raiders Joins Xbox Game Pass: Tiers, Platforms and More",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/arc-raiders-xbox-game-pass/",
+    "published": "2026-12-03T14:24:59Z",
+    "game": "val",
+    "category": "official",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Arc Raiders Xbox Game Pass access went live on December 3, 2026. Embark Studios announced that the extraction shooter is now available to subscribers. The game joins Game Pass Premium, Game Pass Ultimate and PC Game Pass, so members can play it without a separate purchase. It runs on Xbox Series X|S, PC and cloud. Microsoft did not list it in its December lineup.\n\nBelow, you will find the tiers that include it, what the game offers and what comes next.\n\nEmbark Studios confirmed the addition on the official Arc Raiders X account . The post said the game is now available on Xbox Game Pass. The studio did not give advance notice.\n\nThe Arc Raiders Game Pass tiers are Premium, Ultimate and PC Game Pass. Xbox Series X|S, PC and cloud players can all access it. Game Pass is a paid subscription, so the game is not free. It does remove the cost of buying it.\n\nARC Raiders is now available on XBOX Game Pass. See you Topside! pic.twitter.com/yl5OLUChSd\n\nArc Raiders was not in the December lineup Microsoft published on December 1. Neither Embark nor Microsoft has said how long the game will stay on the service.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Warzone Season 1 Reloaded Reworks Buy Stations, Adds Holiday Event",
+    "source": "The Loadout",
+    "url": "https://theloadout.com/warzone-season-1-reloaded-reworks-buy-stations-adds-holiday-event",
+    "published": "2026-12-03T14:00:00Z",
+    "game": "cod",
+    "category": "news",
+    "image": "https://theloadout.com/wp-content/uploads/2026/12/warzone-season-1-reloaded-reworks-buy-stations-adds-holiday-event.jpg",
+    "logo": null,
+    "content": "Warzone Season 1 Reloaded puts all three Weapon Augments into Buy Stations at a flat $6,000 each and takes the Zipline Launcher and Bomb Glider off the shelves. It also brings the War on Christmas event, a Snowballs lethal and two new Resurgence modes.\n\nWarzone Season 1 Reloaded puts all three Weapon Augments into Buy Stations at a flat $6,000 each and takes the Zipline Launcher and Bomb Glider off the shelves. It also brings the War on Christmas event, a Snowballs lethal and two new Resurgence modes.\n\nThe update is live on all platforms, and Raven Software built it around the Call of Duty: Warzone economy as much as the holidays. Our Call of Duty: Warzone hub has more on the game, and the Season 1 launch covers where this season started.\n\nThe event runs through Scheduled Operations, with new features rolling out over the holidays. Players who earn XP through an Event Pass unlock free rewards, including the ZLR Talonhawk melee weapon and the JAK 12 shotgun. The Premium Track adds the Klaus Operator and more items.\n\nPatches of melting snow now dot Hajin, and Snowball Coolers scattered around hold Snowballs, a limited-time lethal that works like Throwing Knives but with a bigger reserve.\n\nSlay Drop is the headline public event. A festively wrapped aircraft drops Holiday Gift Crates holding a Specialist, Classified Weapons or a Weapon Camo. Some crates contain naughty surprises instead, and more than one Specialist can appear in a match. Slay Drop is not live yet and switches on two weeks after the Reloaded launch.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Weibo parts ways with AcMe, adds Lysoar and Erv",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797154/weibo-parts-ways-with-acme-adds-lysoar-and-erv",
+    "published": "2026-12-03T13:51:48Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Weibo makes three moves, seemingly wrapping up its rebuild.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "MW4 players can’t meet in the middle over CoD’s new Hallway map",
+    "source": "Dexerto US",
+    "url": "https://www.dexerto.com/call-of-duty/mw4-players-cant-meet-in-the-middle-over-cods-new-hallway-map-3433657/",
+    "published": "2026-12-03T13:37:33Z",
+    "game": "cod",
+    "category": "news",
+    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/03/MW4-players-are-divided-over-new-CoD-map-thats-literally-a-hallway.jpg?width=1080&quality=75&format=auto",
+    "logo": null,
+    "content": "Modern Warfare 4’s new Hallway map is already dividing players before its multiplayer release, with some dubbing it a “maximum brainrot” experience.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Fayde named head coach of All Gamers in big offseason",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797148/fayde-named-head-coach-of-all-gamers-in-big-offseason",
+    "published": "2026-12-03T13:21:38Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "All Gamers' 2027 rebuild is complete.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Vitality win two overtimes to push Astralis to 0-2",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/vitality-astralis-2-0-stage-3/",
+    "published": "2026-12-03T13:21:04Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-fr.png",
+    "logo": null,
+    "content": "Both maps ended 16-13, and ZywOo finished the series 59-39 after opening it with a pistol-round quad.\n\nTeam Vitality are off the mark in Stage 3 of the PGL Major Singapore 2026 . A 2-0 win over Astralis , 16-13 in overtime on Cache and again 16-13 in overtime on Dust2, puts them on 1-1 and ends a run of three straight series defeats that began in November against FURIA and MOUZ and continued against G2 Esports on Wednesday. Astralis, beaten by Team Spirit in their opener, are 0-2 alongside 100 Thieves and BB Team, and a third loss would end their Major.\n\nVitality came in as clear favourites and fourth in the VRS, and the win is worth 11 points without moving them. Astralis drop five points and stay 17th. The gap on the server was far smaller than that: Astralis were level at 12-12 after regulation on both maps, and on Dust2 they had a 5v4 in round 23 that would have put them on map point.\n\nMathieu “ ZywOo ” Herbaut opened Astralis’ own Cache pick by winning the pistol round with four kills, and he was 10-1 early in the half.\n\nZywOo is not wasting time 😳 pic.twitter.com/sqjFYA7mqS\n\nVitality closed their CT half 9-3, but the T side was a problem again. Love “ phzy ” Smidebrant won the second pistol round in a 1v2, and Vitality took only three rounds after the switch, one of them off a double headshot with Dan “ apEX ” Madesclaire’s P250 and only one on a full buy. Astralis drew level at 12-12.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Billyo leaves TYLOO's coaching staff after two seasons",
+    "source": "VLR.gg",
+    "url": "https://www.vlr.gg/797146/billyo-leaves-tyloos-coaching-staff-after-two-seasons",
+    "published": "2026-12-03T12:42:09Z",
+    "game": "val",
+    "category": "official",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "After two seasons behind TYLOO, Billyo leaves.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "PS5 14.40 Update Patch Notes, Size, and Jailbreak Impact",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/ps5-14-40-update-patch-notes-jailbreak/",
+    "published": "2026-12-03T12:24:04Z",
+    "game": "val",
+    "category": "patch",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "The PS5 14.40 update is now live for PS5 and PS5 Pro consoles. Sony released the firmware, officially listed as version 26.08-14.40.00. The patch notes mention performance and stability improvements and some security fixes, but give no details. It arrives a little over 2 weeks after update 14.23, which Sony required for GTA 6 . Some jailbreak community members have told users not to update.\n\nThis article covers the update size, patch notes, how to install it, and what it means for the jailbreak scene.\n\nSony released PS5 system software 26.08-14.40.00 for the PS5 and PS5 Pro. The update is available to download automatically or manually.\n\nThe official patch notes list two items. Sony says it improved system software performance and stability. It also says it made some security fixes to the system software.\n\nSony does not say which vulnerabilities it fixed. The update adds no new features.\n\nThe file is about 1.267 GB. Console owners need to install the latest firmware to use PlayStation Network and the online features of newer games.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Rainbow Six Siege Doc Rework Swaps Stim Pistol for E-HEAL Monitor",
+    "source": "The Loadout",
+    "url": "https://theloadout.com/rainbow-six-siege-doc-rework-swaps-stim-pistol-for-e-heal-monitor",
+    "published": "2026-12-03T11:43:22Z",
+    "game": "cod",
+    "category": "news",
+    "image": "https://theloadout.com/wp-content/uploads/2026/12/rainbow-six-siege-doc-rework-swaps-stim-pistol-for-e-heal-monitor.jpg",
+    "logo": null,
+    "content": "Doc's Stim Pistol is gone from Rainbow Six Siege, replaced by the E-HEAL Monitor, a gadget that heals and revives teammates anywhere on the map. The change arrived with Operation Vital Signal, the season that adds no new operator.\n\nDoc's Stim Pistol is gone from Rainbow Six Siege , replaced by the E-HEAL Monitor, a gadget that heals and revives teammates anywhere on the map. The change arrived with Operation Vital Signal, the season that adds no new operator.\n\nOperation Vital Signal is Year 11 Season 4. The Doc remake is the headline, alongside a new submachine gun, two Ranked playlists and a Bank update. Our Rainbow Six Siege guides and news cover the rest of the game.\n\nLine of sight no longer matters. Ubisoft's Y11S4 Designer's Notes lay the gadget out like this.\n\nBecause the gadget works at any range, its main weakness is Doc himself. If he is eliminated, the team loses all of this support.\n\nUbisoft's patch notes addendum lists fixes from the Y11S4 Season Test Server, and several touch Doc. The E-HEAL Monitor model was too small in the side screen preview, Doc's updated image was missing from the thumbnail and vignette, and multiple Doc items under Appearance showed stand-in images and error text. None of the fixes change how the gadget plays.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "Dota 2 Adds Roguelike PvE Mode Similar to Aghanim’s Labyrinth With Dark Carnival Act 2",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/dota2/dota-2-dark-carnival-act-2-midway-of-madness/",
+    "published": "2026-12-03T11:41:20Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "On December 2nd, Valve released the second and final act of the Dark Carnival event in Dota 2 , and with it, we’re finally getting the much-anticipated successor to Aghanim’s Labyrinth.\n\nThe brand-new game mode, Midway of Madness , is a roguelike PvE mode where players can queue with up to three friends.\n\nGet ready for COSMIC CHAOS, the conclusion to Dota’s Dark Carnival event with a four-player co-op game mode, new terrain, and new personas and cosmetics. pic.twitter.com/ohxRmFjMI6\n\nAs you traverse the various chambers filled with eldritch horrors and unspeakable abominations, you’ll grow stronger as you collect Souvenirs with unique, game-breaking effects. Similar to Aghanim’s Labyrinth, you’ll face various kinds of enemies and hunt incredibly strong bosses in this event, and the higher difficulty levels will definitely put your skills to the test.\n\nBetween each run, you’ll also be able to unlock new characters and permanent upgrades for your heroes. This means every round you play will be a little easier than the last, but don’t expect to breeze through the levels.\n\nAlongside the Midway of Madness game mode, there’s plenty more for you to explore in the Dark Carnival Act 2 update. Cosmic Chaos has added a new story to the event, which concludes the ongoing story, alongside new terrain and a series of new cosmetics for players to get.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "FULL SENSE sign Pacific Stage 2 champion Kr1stal and ara for 2027",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/valorant/full-sense-sign-pacific-stage-2-champion-kr1stal-and-ara-for-2027/",
+    "published": "2026-12-03T11:35:42Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/11/flag-th.png",
+    "logo": null,
+    "content": "The Russian and the Romanian join four Thais who were confirmed for 2027 in November.\n\nFULL SENSE will play the 2027 VCT season with JitboyS, killua, seph1roth, Leviathan, Savva “Kr1stal” Fedorov and Eduard-George “ara” Hanceriuc, after the Thai club announced the Russian and the Romanian on X on 3 December. Crws, who played for the team in 2026, is head coach. The two signings confirm what Sheep Esports first reported about Kr1stal in October and about ara in November, as we covered at the time .\n\nFULL SENSE are one of the partner teams Riot confirmed for VCT Pacific in 2027 and 2028. The club welcomed Kr1stal as “a key pillar of our roster”, pointing to his title in Pacific Stage 2 this season and saying his arrival “will elevate our gameplay, bring sharper decision-making, and push our team to conquer every goal we have set.”\n\nWELCOME TO FULL SENSE, KR1STAL We are thrilled to officially welcome Kr1stal to the FULL SENSE VALORANT family as a key pillar of our roster. Bringing the title of VCT 2026 Pacific Stage 2 Champion along with extensive international experience, Kr1stal’s arrival will elevate… pic.twitter.com/vRhSWAVAQn\n\nKr1stal is a free agent because Global Esports left esports in October, after missing out on a partner place for the next cycle. The 23-year-old had just had the best year of his career there. Global finished third in Pacific Stage 1, reached Masters London and then won Stage 2, beating Nongshim RedForce 3-2 in the grand final on 6 September. At Champions Shanghai, they went out in the group stage after losses to Team Vitality and LOUD.\n\nHe knows FULL SENSE well from that season. The Thai side swept Global 2-0 in the Stage 1 upper final, and Global won 2-1 when the two met in the Swiss stage in London. Sheep described Kr1stal as an initiator in October and reported in November that he would arrive as in-game leader, the job Crws did as captain after joining the lineup in April 2026. FULL SENSE moved Crws to head coach on 17 November and have not named their new caller.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
+    "title": "THE ONE back up their trash talk to drop Falcons to 1-1",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/the-one-falcons-2-0-stage-3/",
+    "published": "2026-12-03T11:07:16Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-ru.png",
+    "logo": null,
+    "content": "m0NESY went 53-30, but the defending champions lost both maps by two rounds, Anubis in overtime.\n\nTHE ONE beat Team Falcons 2-0 in round two of Stage 3 at the PGL Major Singapore 2026 , 13-11 on Mirage and 16-14 in overtime on Anubis. At their organisation’s first Major, THE ONE are 2-0 and one series from the playoffs at the Singapore Indoor Stadium. The defending champions, clear favourites going in, drop to 1-1.\n\nTHE ONE had set the tone on X a couple of hours before the start:\n\nFalcons will finish 1-3. What's the point of attending the tournament when the whole team knows a roster change is coming and nobody is willing to play? PGL Major Singapore 2026 | Stage 3 Round 2 vs Falcons at 10:00 CET pic.twitter.com/2JvbZrTiwH\n\nThe roster change they meant was reported by KRL and confirmed by HLTV ‘s sources on 25 November: Nikola “ NiKo ” Kovač is to take over the calling after Singapore, with Finn “ karrigan ” Andersen moving to the bench. Falcons have not commented. karrigan used the broadcast after the opening win over 100 Thieves to say he has no intention of retiring .\n\nMirage was THE ONE’s pick, and for a half it looked like a poor one. Falcons, who had lost the same map to 100 Thieves a day earlier, defended it well. Ilya “ m0NESY ” Osipov and NiKo combined for a last-second defuse on A, karrigan won a retake with three kills at the stairs, and Falcons went into the break 8-4 up.",
+    "first_seen": "2026-12-04T07:39:33Z"
+  },
+  {
     "title": "Rookie ksloks ends Legacy’s losing run and leaves BB Team 0-2",
     "source": "Pley.gg",
     "url": "https://pley.gg/cs2/legacy-bb-team-2-1-ksloks-stage-3/",
@@ -162,6 +720,18 @@
     },
     "content": "Teamfight Tactics (TFT) Set 19, Prismatic Tour, is now live! Read on for the TFT patch 19.1 notes and details.\n\nRiot Games has released the patch notes for the launch of TFT Set 19: Prismatic Tour . The TFT 19.1 update welcomes 94 champions, more than 20 music genres, the return of the unlock mechanic, plus new traits galore.\n\nAlthough this is a brand-new set, there are already some early balance changes. According to Rodger “Riot Prism” Caudill and Katie “Riot Ukime” Guo, the team usually waits for the meta to settle before making adjustments. However, thanks to the TFT’s move to Unreal Engine, the team can more easily implement balance changes and bug fixes.\n\n“We’ve also got more power to patch here with Unreal giving us the ability to change the same piece of content multiple times,” Riot Prism and Riot Ukime explained. “So, with that in mind, we’ve got a few balance changes to make sure Prismatic Tour kicks off with the best possible opening weekend meta.”\n\nHere are all of the patch notes for TFT Set 19: Prismatic Tour, courtesy of Riot Games .\n\nBoxing Lessons, Hold the Line, and Group Hug now work on all allies, not just champion units.",
     "first_seen": "2026-12-03T11:07:30Z"
+  },
+  {
+    "title": "PGL Major Singapour : MOUZ – 100 Thieves en direct",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/live/pgl-major-singapour-mouz-100-thieves-en-direct-777988.shtm",
+    "published": "2026-12-03T03:45:00Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/11/Rain_at_Roman_Imperium_Cup_V.jpg",
+    "logo": null,
+    "content": "Pour suivre le match MOUZ – 100 Thieves en direct, rendez-vous sur le lien ci-dessous :",
+    "first_seen": "2026-12-04T07:39:33Z"
   },
   {
     "title": "Dota 2 Dark Carnival Act 2 finally arrives with a new co-op game mode",
@@ -618,18 +1188,6 @@
     "image": "https://media.esports.gg/uploads/2026/12/league-recap-0.webp",
     "logo": null,
     "content": "Ready to see a rewind of your year as a Summoner? Here’s how you can get your League of Legends 2026 recap.\n\nThe official League of Legends 2026 recap is set to launch on Dec. 17 . You can do the following steps below to make sure you receive your annual summary.\n\nLast year , League of Legends partnered with YearIn.LoL to bring the 2025 recap. It’s currently unconfirmed whether the partnership has persisted to 2026, but the YearIn.LoL website has a countdown that ends on Dec. 17.\n\nWe can expect most, if not all, of the statistics from the 2025 recap to return this year.\n\nThis year saw the rise of ARAM: Mayhem and the start of League Classic , so we might get statistics specially tailored to those game modes. Moreover, there might be career-wide stats and account trivia, given that this is the final full year of this version of League of Legends with New Dawn going live in 2027.\n\nThis article will be updated as more information about the 2026 LoL recap is confirmed.",
-    "first_seen": "2026-12-03T11:07:30Z"
-  },
-  {
-    "title": "OWCS World Finals 2026 schedule, matches, teams, results",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/overwatch/owcs-2026-world-finals-schedule-matches-teams-results/",
-    "published": "2026-12-02T12:38:10Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/11/overwatch-owcs-world-finals-2026-results-article-by-esportsgg-image-via-blizzard-entertainment-owcs-2026-world-finals-schedule-1024x576.webp",
-    "logo": null,
-    "content": "The Overwatch Champions Series (OWCS) 2026 World Finals event has officially kicked off, bringing the top 12 Overwatch esports teams across multiple regions to Guangzhou, China. Read on for the OWCS World Finals 2026 schedule, matchups, teams, results, and details on where to catch all of the esports action!\n\nOWCS World Finals 2026 goes from Dec. 1 to Dec. 6. The event features a double-elimination bracket, and the action kicks off with first-to-two (Ft2) and first-to-three (Ft3) matches before a first-to-four (Ft4) grand final.\n\nThe opening match had Team Peps duking it out against Spacestation. This was followed by more Round 1 matches such as Crazy Raccoon versus VARREL, Team Liquid versus 1234, and All Gamers versus ZETA DIVISION . Day 1 of the esports tournament saw Team Peps, Crazy Raccoon, Team Liquid, and All Gamers sweep their opponents 2-0. This advanced them further into the upper bracket for the Day 2 matches against Dallas Fuel , Twisted Minds , Weibo Gaming, and T1.\n\nHere are all of the matchups and OWCS World Finals 2026 results. Bookmark this page and check back daily for the latest updates.\n\nOverwatch News Interview: Talking OWCS 2026 with Sean Miller \"My hope is that the momentum will continue helping players achieve that dream of going from a ranked player all...\n\nOWCS World Finals 2026 teams Throughout the year, Overwatch esports teams from Asia, North America (NA), Europe, the Middle East, and Africa (EMEA), and China vied for spots in OWCS World Finals 2026. In the end, only 12 made it to the very top, earning invitations to the Guangzhou Gymnasium.",
     "first_seen": "2026-12-03T11:07:30Z"
   },
   {
@@ -1220,18 +1778,6 @@
     "first_seen": "2026-12-02T08:36:30Z"
   },
   {
-    "title": "LEC : le patron de G2 dévoile les raisons du départ de Perkz",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/news/lec-le-patron-de-g2-devoile-les-raisons-du-depart-de-perkz-777863.shtm",
-    "published": "2026-12-01T11:00:00Z",
-    "game": "lol",
-    "category": "official",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/09/G2_Perkz_MSI_2026-1024x683.jpg",
-    "logo": null,
-    "content": "Le départ de Luka « Perkz » Perković de G2 Esports a suscité de nombreuses réactions au sein de la communauté League of Legends. Invité du podcast HopEUm , Alban Dechelotte est revenu sur cette décision, sans toutefois pouvoir dévoiler l’intégralité des détails en raison d’une situation juridique en cours. Le dirigeant français a notamment expliqué que G2 reprochait au Croate de ne pas s’être concerté avec l’organisation avant de prendre publiquement position sur un sujet sensible. Au-delà de la polémique suscitée par ses propos, c’est aussi le risque de voir Perkz multiplier ce genre de prises de parole à l’avenir qui aurait motivé la décision du club.\n\n« Lorsque nos joueurs ou les membres de notre staff souhaitent communiquer sur un sujet délicat, nous leur demandons toujours, et nous l’avons fait dans ce cas précis, de se concerter avec nous afin de trouver le bon moment et la bonne manière de s’exprimer. Si quelqu’un se place au-dessus de l’organisation et représente un risque parce qu’il peut dire n’importe quoi à n’importe quel moment, nous devons parfois prendre des décisions difficiles, car notre rôle est avant tout de protéger l’organisation » , a expliqué Alban Dechelotte.\n\nFace aux nombreuses spéculations entourant cette séparation, le CEO de G2 a également tenu à démentir l’hypothèse d’une intervention des partenaires commerciaux du club. Selon lui, la décision a été prise rapidement en interne, après avoir découvert la publication controversée du Croate sur les réseaux sociaux. Les différents partenaires de l’organisation n’ont été informés qu’une fois la décision arrêtée.\n\n« Dans ce cas précis, nous n’avons reçu aucune pression de la part des sponsors, des éditeurs, des actionnaires ou des créateurs de contenu. Malheureusement, lorsque nous nous sommes réveillés et que nous avons découvert son long tweet, j’étais à la fois triste et déçu. Nous avons pris une décision en interne » , a-t-il poursuivi. Le dirigeant a également balayé les rumeurs selon lesquelles certaines personnalités féminines de l’industrie esportive auraient réclamé le départ de Perkz.\n\nFigure historique de G2 Esports, Perkz a largement contribué à bâtir la réputation de l’organisation sur League of Legends. Huit fois champion d’Europe sous les couleurs des Samouraïs, vainqueur du MSI en 2019 et finaliste des Worlds la même année, le Croate occupe une place particulière dans l’histoire du club. Un héritage qu’Alban Dechelotte ne cherche aucunement à remettre en question, malgré les circonstances de cette séparation.\n\n« Il ne fait aucun doute que Luka a joué un rôle incroyable dans l’écriture de certaines des plus glorieuses pages de l’histoire de G2. C’est un fait. Mais dans le même temps, l’organisation a des responsabilités envers ses fans et doit respecter certaines exigences. Il y avait un G2 avant moi et il y aura probablement un G2 après moi. Je ne suis que le gardien temporaire de cette institution » , a rappelé le dirigeant français. Au-delà de la polémique elle-même, c’est donc avant tout la volonté de protéger l’organisation face au risque de nouvelles prises de parole incontrôlées qui ressort des explications du patron de G2.",
-    "first_seen": "2026-12-02T08:36:30Z"
-  },
-  {
     "title": "FalleN Reverses Retirement and Will Play for FURIA in 2027",
     "source": "The Loadout",
     "url": "https://theloadout.com/fallen-reverses-retirement-and-will-play-for-furia-in-2027",
@@ -1241,6 +1787,18 @@
     "image": "https://theloadout.com/wp-content/uploads/2026/12/fallen-reverses-retirement-and-will-play-for-furia-in-2027.jpg",
     "logo": null,
     "content": "FalleN will keep playing Counter-Strike 2 for FURIA in 2027. The Brazilian veteran had planned to retire at the end of this year, but he said he is not ready to stop.\n\nFalleN will keep playing Counter-Strike 2 for FURIA in 2027. The Brazilian veteran had planned to retire at the end of this year, but he said he is not ready to stop.\n\nFalleN, whose full name is Gabriel Toledo, announced earlier this year that he would step back from pro play at the end of the season. He said on stage at IEM Rio that he planned to move into other roles within Counter-Strike.\n\nFURIA revealed the change in a video. His wife Leticia appeared in it. She said the couple had been anxious about the retirement, that she always told him the choice was his to make, and that he should follow his own heart.\n\nFalleN then joked that he had good news for some people and bad news for others. He said he could not stop playing, that he loves playing with his teammates and that he believes the team can do plenty next year. He also feels his own gameplay has improved, and he said support from the community gave him fresh drive.\n\nHe apologized to fans as well. He said he never meant to mislead anyone and that he really did want to stop at the time, but that competing had been stressful for his family, who had made sacrifices. He closed by saying life is good and he is not ready to step away.",
+    "first_seen": "2026-12-02T08:36:30Z"
+  },
+  {
+    "title": "LEC : le patron de G2 dévoile les raisons du départ de Perkz",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/news/lec-le-patron-de-g2-devoile-les-raisons-du-depart-de-perkz-777863.shtm",
+    "published": "2026-12-01T11:00:00Z",
+    "game": "lol",
+    "category": "official",
+    "image": "https://e.sport.fr/wp-content/uploads/2026/09/G2_Perkz_MSI_2026-1024x683.jpg",
+    "logo": null,
+    "content": "Le départ de Luka « Perkz » Perković de G2 Esports a suscité de nombreuses réactions au sein de la communauté League of Legends. Invité du podcast HopEUm , Alban Dechelotte est revenu sur cette décision, sans toutefois pouvoir dévoiler l’intégralité des détails en raison d’une situation juridique en cours. Le dirigeant français a notamment expliqué que G2 reprochait au Croate de ne pas s’être concerté avec l’organisation avant de prendre publiquement position sur un sujet sensible. Au-delà de la polémique suscitée par ses propos, c’est aussi le risque de voir Perkz multiplier ce genre de prises de parole à l’avenir qui aurait motivé la décision du club.\n\n« Lorsque nos joueurs ou les membres de notre staff souhaitent communiquer sur un sujet délicat, nous leur demandons toujours, et nous l’avons fait dans ce cas précis, de se concerter avec nous afin de trouver le bon moment et la bonne manière de s’exprimer. Si quelqu’un se place au-dessus de l’organisation et représente un risque parce qu’il peut dire n’importe quoi à n’importe quel moment, nous devons parfois prendre des décisions difficiles, car notre rôle est avant tout de protéger l’organisation » , a expliqué Alban Dechelotte.\n\nFace aux nombreuses spéculations entourant cette séparation, le CEO de G2 a également tenu à démentir l’hypothèse d’une intervention des partenaires commerciaux du club. Selon lui, la décision a été prise rapidement en interne, après avoir découvert la publication controversée du Croate sur les réseaux sociaux. Les différents partenaires de l’organisation n’ont été informés qu’une fois la décision arrêtée.\n\n« Dans ce cas précis, nous n’avons reçu aucune pression de la part des sponsors, des éditeurs, des actionnaires ou des créateurs de contenu. Malheureusement, lorsque nous nous sommes réveillés et que nous avons découvert son long tweet, j’étais à la fois triste et déçu. Nous avons pris une décision en interne » , a-t-il poursuivi. Le dirigeant a également balayé les rumeurs selon lesquelles certaines personnalités féminines de l’industrie esportive auraient réclamé le départ de Perkz.\n\nFigure historique de G2 Esports, Perkz a largement contribué à bâtir la réputation de l’organisation sur League of Legends. Huit fois champion d’Europe sous les couleurs des Samouraïs, vainqueur du MSI en 2019 et finaliste des Worlds la même année, le Croate occupe une place particulière dans l’histoire du club. Un héritage qu’Alban Dechelotte ne cherche aucunement à remettre en question, malgré les circonstances de cette séparation.\n\n« Il ne fait aucun doute que Luka a joué un rôle incroyable dans l’écriture de certaines des plus glorieuses pages de l’histoire de G2. C’est un fait. Mais dans le même temps, l’organisation a des responsabilités envers ses fans et doit respecter certaines exigences. Il y avait un G2 avant moi et il y aura probablement un G2 après moi. Je ne suis que le gardien temporaire de cette institution » , a rappelé le dirigeant français. Au-delà de la polémique elle-même, c’est donc avant tout la volonté de protéger l’organisation face au risque de nouvelles prises de parole incontrôlées qui ressort des explications du patron de G2.",
     "first_seen": "2026-12-02T08:36:30Z"
   },
   {
@@ -1999,146 +2557,6 @@
     "first_seen": "2026-11-30T21:00:26Z"
   },
   {
-    "title": "LPL : Knight en dit plus sur la succession de Viper chez BLG",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/transferts/lpl-knight-en-dit-plus-sur-la-succession-de-viper-chez-blg-777807.shtm",
-    "published": "2026-11-30T13:00:00Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/11/7c11e8cf35493642ead89350dbb1a29815ccb608-1920x1080-1-1024x576.webp",
-    "logo": null,
-    "content": "Bilibili Gaming s’active en coulisses pour trouver le successeur de Park « Viper » Do-hyeon, annoncé avec insistance du côté de DRX pour la saison 2027. Interrogé par son ancien coéquipier 369 lors d’un stream, Zhuo « Knight » Ding a confirmé que la structure chinoise rencontrait actuellement plusieurs candidats au poste d’ADC. « Tout ce que je peux dire, c’est qu’ils sont tous là. Nous les rencontrons tous, donc c’est difficile à dire. »\n\nLe toplaner de Top Esports a alors tenté de soutirer quelques informations supplémentaires au MVP des Worlds 2026, évoquant trois candidats, dont deux joueurs chinois et un Sud-Coréen. « Je ne sais pas, mais tu n’es pas loin » , lui a répondu Knight, sans pour autant confirmer cette hypothèse. Le midlaner a également ironisé sur les nombreuses rumeurs qui circulent actuellement, estimant que « tout le monde sur Internet sait déjà tout » .\n\nSans grande surprise, la discussion s’est rapidement orientée vers Yu « JackeyLove » Wen-Bo et Zhao « Elk » Jia-Hao, tous deux libres de tout contrat et annoncés dans le viseur de Bilibili Gaming. Knight connaît particulièrement bien les deux joueurs, pour avoir évolué aux côtés du premier chez Top Esports et du second chez BLG. Interrogé sur celui qu’il préférerait affronter, le midlaner s’est toutefois gardé d’afficher une quelconque préférence. « J’ai joué contre les deux, j’adorerais affronter l’un comme l’autre » , a-t-il répondu avec le sourire.\n\nSi l’identité du troisième candidat reste un mystère, le nom de Diable a également circulé ces derniers jours parmi les pistes étudiées par la structure chinoise. Bilibili Gaming devra toutefois composer avec une importante concurrence sur le marché des ADC, notamment dans le dossier JackeyLove, également courtisé par JD Gaming, Anyone’s Legend et Invictus Gaming. Un choix particulièrement important pour les champions du monde en titre, qui ambitionnent de poursuivre leur domination en 2027 malgré le probable départ de Viper.\n\n369 presses Knight on his stream about who will be Bilibili Gaming's AD Carry in 2027 following their World Championship victory: \"I'm thinking [the options are] two Chinese players and a Korean. I'm guessing you've had meetings with three people.\" Original clip and… pic.twitter.com/N17ywqg5f1",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "GTA 6 Update 1.003.000 Patch Notes, Size, and Rollout Time",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/gta-6/gta-6-update-1-003-000-patch-notes-size-rollout/",
-    "published": "2026-11-30T12:33:05Z",
-    "game": "val",
-    "category": "patch",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "GTA 6 update 1.003.000 is rolling out now on PS5 and Xbox Series X|S. Rockstar Games started the release today, and it arrives exactly one week after the November 23 patch. The update reaches players in 3 waves, and it is about 1.178GB on PS5. Rockstar has also published patch notes covering crashes , weather bugs, black screens, audio problems, and story mission issues.\n\nBelow, you can find the rollout schedule, download sizes, and a breakdown of the confirmed fixes.\n\nRockstar began releasing GTA 6 update 1.003.000 on November 30, 2026. It follows update 01.002.002 , which arrived on November 23. Rockstar now seems to push a new patch about every 7 days.\n\nAround 33% of players get the update first. 66% receive it within 3 hours, and all players get it within 6 hours. Xbox Series X|S follows the same schedule, but that is not confirmed.\n\nGTA 6 – Update 01.003.000 33% of Users : Now Available. 66% of Users : in 3h All Users : in 6h pic.twitter.com/VnDvjzDwkI\n\nThe GTA 6 update size is 1.178GB on PS5 . However, the update is around 2.34GB on Xbox Series X|S. The version shows as 01.003.000 on PlayStation and 1.0.3.0 on Xbox.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Astralis bounce back from FUT loss to edge The MongolZ 2-1",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/astralis-mongolz-2-1-stage-3/",
-    "published": "2026-11-30T12:23:27Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://pley.gg/app/uploads/2026/10/flag-lt-valorant.png",
-    "logo": null,
-    "content": "The MongolZ ran away with Ancient, but had no answer to Astralis’ early fights on Cache.\n\nAstralis are through to Stage 3 of the PGL Major Singapore 2026 after a 2-1 win over The MongolZ (Inferno 13-10, Ancient 6-13, Cache 13-9) on Monday. A day after FUT swept them , they finish Stage 2 at 3-1 and join FUT, G2 and THE ONE in the next stage. MongolZ drop into the do-or-die 2-2 pool.\n\nThis lineup was not built for a run like this. Anton “Anlelele” Huynh, on loan from Sashi, got the call about 30 minutes before the roster lock when cmtry had to stay on FUT’s Major roster. MongolZ arrived as favourites after finishing second at IEM Beijing.\n\nSTAGE 3!!!! 🔥 #PGLmajor pic.twitter.com/47FUtBspom\n\nInferno was the MongolZ’ pick, and for most of the first half it looked nothing like their map. They won the pistol round, but Astralis took the force-buy battle that followed, and the MongolZ did not get a full buy on the T side until around the eighth round. Astralis went in 8-4 up.\n\nThe man behind most of it was Love “ phzy ” Smidebrant. Against FUT the Swedish AWPer had been Astralis’ quietest player, 19-30 with 58.5 ADR over two maps. On Inferno he picked off the MongolZ’ openers on their way into the sites and ended the map 25-17 with 127.0 ADR.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Senzu’s X account vanishes during the Singapore Major",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/senzus-x-account-vanishes-during-the-singapore-major/",
-    "published": "2026-11-30T12:08:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Neither the Mongolian rifler nor BC.Game have said why the account is gone.\n\nAzbayar “Senzu” Munkhbold no longer has an X account. When we checked on 30 November, his profile @Senzucs returned “This account doesn’t exist”, and his old posts no longer load. Dust2 Brasil reported on 29 November that he had deactivated it, and connected the move to criticism of his English that followed GOSH’s 0-3 exit from the PGL Major Singapore 2026. Neither Senzu nor BC.Game, who play as GOSH in Singapore, have commented, and the reason has not been confirmed.\n\nThe Instagram account listed on his Liquipedia profile, senzucs, was set to private when we looked, while his Twitch channel, senzucs, was still up.\n\nOne of the critics was American analyst Alex “Mauisnake” Ellenberg. On 24 November, the day GOSH lost both of their opening Bo1s, he wrote on X:\n\nSenzu does NOT understand English well enough to be here. Take 10% of his salary and invest in a one on one tutor, NOW. pic.twitter.com/mzqE9vg6tZ\n\nTwo days later, on the Snake & Banter podcast with Thorin and Skriv, Mauisnake went further. He said he had heard from people near the team that Ayush “mzinho” Batbold, the other Mongolian on the roster, “might have to translate things live in games for Senzu”. He made clear it was not something he had seen himself. He also said that in BC.Game’s communication videos Senzu mostly calls “nice”, “drop gun” and some positions.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "LFL : Galions boucle son mercato avec une botlane turque",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/transferts/lfl-galions-boucle-son-mercato-avec-une-botlane-turque-777831.shtm",
-    "published": "2026-11-30T12:00:00Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/08/1200x680-2-1024x580.jpg",
-    "logo": null,
-    "content": "Après avoir exploré de nombreuses pistes durant le mercato, Galions serait enfin parvenu à boucler son effectif. Selon les informations de Sheep Esports , la structure française aurait jeté son dévolu sur İlker « Ruep » Bilen (23 ans) et Mustafa « Carry » Selim Yılmaz (26 ans). Les deux joueurs arrivent en provenance de Bushido Wildcats et présentent l’avantage de parfaitement se connaître, après avoir évolué ensemble au sein de cinq organisations différentes depuis leurs débuts en Turkey Academy League en 2021.\n\nLe duo reste notamment sur deux titres consécutifs en TCL, remportés en 2026 sous les couleurs de Misa Esports puis de Bushido Wildcats. Habitués des EMEA Masters, les deux Turcs n’ont toutefois jamais réussi à dépasser le stade des quarts de finale de la compétition. Leur arrivée chez Galions marquera leur première expérience en LFL, mais également la première aventure de Ruep en dehors de la scène turque.\n\nMalgré son statut de double champion en titre des EMEA Masters et de demi-finaliste du WSCI, Galions a rencontré de nombreuses difficultés pour reconstruire sa botlane. Après le départ de HARPOON vers le LEC, la structure française avait notamment tenté de recruter le jeune Exofeng, qui a finalement rejoint G2 NORD en Prime League, tout comme l’ancien support de Galions, Zoelys.\n\nLe club avait également trouvé un accord verbal avec l’ancien ADC de Solary, Aetinoth, lui laissant la possibilité de rejoindre le LEC en cas d’opportunité. Finalement resté sans place dans l’élite européenne, le joueur turc est néanmoins revenu sur son engagement auprès de Galions. Si Ruep et Carry ne constituaient donc pas les premiers choix de la direction, les deux recrues apporteront une solide expérience et des automatismes précieux à une équipe qui aura la lourde tâche de défendre sa couronne européenne en 2027.\n\nCarl Ulsted « Carlsen » Carlsen Duncan « Skeanz » Marquet Tolga « Serin » Ölmez İlker « Ruep » Bilen Mustafa « Carry » Selim Yılmaz\n\n[SOURCES] L'ADC Ruep et le support Carry vont rejoindre Galions , pour la saison 2027 de LFL. Le duo a remporté deux titres consécutifs en TCL en 2026 avec MISA Esports et Bushido Wildcats. Infos via @LEC_Wooloo https://t.co/pqV9cnPBsY",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Best Apex Legends setup 2026: mouse, monitor and gear the pros use",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/apex-legends/best-apex-legends-setup/",
-    "published": "2026-11-30T11:58:44Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://pley.gg/app/uploads/2026/11/razer-deathadder-v3-hyperspeed-cutout.webp",
-    "logo": null,
-    "content": "Apex Legends stops at 300 FPS, however fast your PC is, and that changes what is worth paying for. This guide has three complete setups: the cheapest one we would recommend, the one we would buy ourselves, and one built on what the pros use. Move the slider and untick what you already own.\n\nPro shares come from 87 Apex Legends pros tracked by ProSettings on 26 November 2026. FPS numbers are lab measurements. As an Amazon Associate we earn from qualifying purchases.\n\n'; h+=' '+im+' '+esc(p.label)+' '+esc(x.name)+' '+esc(x.spec)+' Check price '; s+=' '+im+' '+esc(p.label)+' '+esc(x.name)+' Check price '} grid.innerHTML=h?h:' Tick at least one part above. '; var f=pc?pc.fps:null,v=''; if(f){v=f.avg?'The PC measures '+f.avg+' FPS in '+D.game+' at '+f.at+'.':f.text; if(f.avg)if(mon)v+=f.avg>=mon.hz?' That fills the '+mon.hz+' Hz monitor.':' The monitor shows up to '+mon.hz+' Hz, so lower the settings to use all of it.'; info.innerHTML=' '+esc(v)+' '+(f.avg?'Measured by ':'Source: ')+' '+esc(f.by)+' '+(f.note?'. '+esc(f.note):'')+' '} else info.innerHTML=''; if(box)box.innerHTML=s} (function(){var g=r.closest('.grid');if(!g)return;var c=g.firstElementChild;if(!c)return;if(c.contains(r))return;box=c.firstElementChild;if(box){box.classList.add('pgx-sidebox');box.classList.add('pgx-skit')}})(); r.addEventListener('input',draw);r.addEventListener('change',draw);q('.pgx-ctl').hidden=false;draw()} function all(){[].forEach.call(document.querySelectorAll('.pgx[data-kit]'),init)} if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);else all()})(); ProSettings tracks 87 Apex pros, far fewer than in CS2 or Valorant, so one player moves a share by more than a point. Read the lists below as a direction, not a ranking. This guide is for mouse and keyboard players.\n\nLogitech’s Superlight leads the list. The original G Pro X Superlight is the most used mouse at 9.20%, and the Superlight 2 shares second place at 6.90%. The streamer and former pro Faide plays on the Superlight 2, and it is our pro pick. It weighs 60 grams and has a symmetrical shape.\n\nThe Razer DeathAdder V3 HyperSpeed is the mid-range pick if you want a mouse shaped for the right hand. The Corsair Sabre V2 Pro weighs 36 grams and is the budget way into a light wireless mouse.\n\nThe most used monitor in pro Apex is not a 24.5-inch ZOWIE, as in CS2 and Valorant. It is the Sony INZONE M10S, a 27-inch 1440p OLED, at 22.99%.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Sony India Responds to CE-108255-1 Crash Error, Offers Refund",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/gta-6/gta-6-refund-ps5-ce-108255-1-error-sony/",
-    "published": "2026-11-30T11:52:27Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "GTA 6 refund guidance has come from Sony India for PS5 players who face the CE-108255-1 error. Sony India told one affected player that it recommends a refund under PlayStation’s policy for faulty digital content. The company also said its technical teams are investigating the crashes. No extra troubleshooting steps are available right now, and no permanent fix has been announced.\n\nThis article covers what Sony said, how the PlayStation refund policy works, what Rockstar’s first update changed, and which player workarounds have been shared so far.\n\nA Reddit user shared an email from Sony India. The email says the player’s complaint went to the relevant PlayStation Network (PSN) team in London. After an assessment, that team told Sony India that no additional troubleshooting steps are currently available.\n\nSony India then recommended a refund. It did so under PlayStation’s policy for faulty digital content. The player had not asked for a refund or agreed to one.\n\nThe company also said multiple users have reported the CE-108255-1 error . Its technical teams are actively investigating the issue.\n\nUnder the PlayStation Store cancellation policy, players are generally not eligible for a refund once they start downloading or streaming a game. Faulty content is the exception.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "FlyQuest’s two-rifle buy at 11-11 knocks Eternal Fire out",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/flyquest-two-rifle-buy-knock-out-eternal-fire/",
-    "published": "2026-11-30T11:39:30Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://pley.gg/app/uploads/2026/11/flag-nz.png",
-    "logo": null,
-    "content": "Eternal Fire had FlyQuest broke at 10-8 on Anubis, and nettik and INS found the rounds that kept them in Singapore.\n\nFlyQuest knocked Eternal Fire out of the PGL Major Singapore 2026 with a 2-1 win (Ancient 13-8, Inferno 9-13, Anubis 13-11) in the 1-2 pool on Monday. They join MIBR and Nemiga at 2-2 and play once more for a Stage 3 place on Tuesday. Eternal Fire leave at 1-3, six days after FlyQuest beat them on Dust2 on the opening day of the Major.\n\nNEVER COUNT US OUT 2-2 AND FULLY ALIVE pic.twitter.com/9U5XJ3xpvb\n\nFor most of the first half, the decider belonged to Eternal Fire. FlyQuest took the pistol round, then lost seven in a row. Gareth “MisteM” Ries, the South African in-game leader, kept winning late-round duels, and soulfly opened site after site on the T side. Declan “Vexite” Portelli, so good on Ancient, began the map with no kills and six deaths.\n\nHe recovered with a double in a 3v5 hold on B, and FlyQuest reached the break only 5-7 down. Eternal Fire still went 10-8 up in the second half, with FlyQuest out of money and short of loss bonus. Justin “ jks ” Savage took three kills on the next force-buy. Corey “nettik” Browne followed with a triple entry on a full buy, and Joshua “INS” Potter had to rescue a round against an Eternal Fire eco.\n\nAt 11-11 FlyQuest called their last timeout with two rifles in the whole team. They hit B anyway and won it. In the final round nettik slipped in behind the Eternal Fire defence, and when regali was the last man left in the B retake, nettik finished him off.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Cheaters Continue to Run Rampant on Rob Run Despite Anti-Cheat Measures",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/rob-run-cheaters-200000-bans/",
-    "published": "2026-11-30T11:23:48Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Over the past few days, Kefir, the studio behind Rob Run, has taken a number of measures to tackle the ever-increasing population of cheaters plaguing the crime sandbox. From restricting servers based on jail time and in-game purchases to implementing hardware bans for repeat offenders, the devs behind Rob Run have taken several measures to ensure fair play and keep cheaters at bay, but how effective have these measures actually been?\n\nGoing by player reports, not very. Despite the recent changes, cheaters remain a common sight in Rob Run, with players across social media repeatedly posting clips of exploiters speeding or teleporting around the map and gunning down unsuspecting players through bushes.\n\nIs Rob Run gunna be the next big game to be ruined by aimbotters and speed hackers? Feels like it's only gunna get worse pic.twitter.com/LWOxPJv1gH\n\nIn case you missed it, we’ve already talked about the cheater problem in Rob Run and the anti-cheat measures that the devs implemented to combat it in a prior article . Kefir has banned over 200,000 players within the span of the past few days. However, being a free-to-play title, Rob Run makes it remarkably easy for banned players to come right back.\n\nWith no upfront purchase required, a new account costs nothing but a few minutes of setup. Even with hardware bans in place, cheaters have found workarounds to spoof their HWID and get back into the game.\n\nThe community has voiced widespread frustration over the current state of Rob Run and Kefir’s handling of the cheater problem.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Crazy Raccoon sign DFM’s Pacific core, DFM answer with Lakia",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/valorant/crazy-raccoon-sign-dfms-pacific-core-dfm-answer-with-lakia/",
-    "published": "2026-11-30T11:23:34Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://pley.gg/app/uploads/2026/10/flag-jp.png",
-    "logo": null,
-    "content": "Crazy Raccoon build their VCT return around DFM’s 2026 core, while DFM restart with Lakia.\n\nFour of the seven names Crazy Raccoon announced on Monday spent 2026 at DetonatioN FocusMe. Duelist Ibuki “Meiy” Seki, initiator Yu “Akame” Gwang-hui, head coach Kakeru “Vorz” Ikarashi and coach Tsubasa “NorthernLights” Ando all move across, and Shota “SugarZ3ro” Watanabe, Hikaru “CLZ” Mizutani and Souta “Aace” Itou complete the list. DFM, who lost their VCT partner seat in October, posted their own 2027 roster earlier on Monday: three returning players and two newcomers, led by Masters champion Kim “Lakia” Jong-min.\n\n【Valorant Div.】 Crazy Raccoon Roster – Meiy ( @meiyfps ) – SugarZ3ro ( @SugarZ3roVL ) – CLZ ( @Cluzqhi_3 ) – Aace ( @Aaceful ) – Akame ( @Akame_o3 ) – Vorz ( @v6rzu ) – NorthernLights ( @Lights_vl ) #CRWIN #VCTPacific #VALORANT pic.twitter.com/at9uRJkiJO\n\nCrazy Raccoon are one of eight Pacific partners for 2027 and 2028, and the seat brings them back to Valorant for the first time since 2023, as we covered when Riot named all 32 partners . Every new player is either Japanese or, in Akame’s case, Korean.\n\nMeiy goes back to the club he left in November 2023, after three years at DFM. NorthernLights also returns: he coached Crazy Raccoon from 2022 to 2024 before joining DFM. SugarZ3ro, a controller player, comes from ZETA DIVISION, who released him on 24 November after almost five years. CLZ and Aace arrive together from FENNEL, who finished second in Challengers 2026 Japan Split 1, fourth in Split 2 and third to fourth in the Season Finals. CLZ has VCT Pacific experience from a 2025 season with ZETA.\n\nThe group also knows each other from national team duty. Meiy, SugarZ3ro and Aace played for Japan when it won the Esports Nations Cup 2026 Asia Qualifier, with Vorz as coach.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
     "title": "NickEh30 Gets GTA 6's Worst Ending After 12 Days Played",
     "source": "The Loadout",
     "url": "https://theloadout.com/nickeh30-gets-gta-6-worst-ending-after-12-days-played",
@@ -2151,190 +2569,6 @@
     "first_seen": "2026-11-30T21:00:26Z"
   },
   {
-    "title": "GTA 6 Update 930.087.001 Patch Notes: 117 Fixes for Story Blockers, Crashes, Weather and Blurry Roads",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/gta-6/gta-6-title-update-930-087-001-patch-notes/",
-    "published": "2026-11-30T11:15:05Z",
-    "game": "val",
-    "category": "patch",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Rockstar Games has released GTA 6 Title Update 930.087.001 on PS5 and Xbox Series X|S, and its patch notes are the longest the game has had so far. The official notes on Rockstar’s support site , dated 30 November, run to 117 entries across ten sections. By comparison, the notes for the 23 November update listed seven fixes.\n\nThe new update goes after the problems players have complained about most since launch, including story missions that would not progress, crashes, black screens and weather that refused to change. It also fixes blurry road textures, flickering shadows and a frame rate problem on Xbox after resuming the game. Rockstar’s notes do not give a download size or an in-game version number, and they list fixes only, with no new content.\n\nPlayStation Game Size, an account that tracks PS5 update data, lists the patch as version 01.003.000 on PS5. It says the update reached 33% of players first, with 66% due within three hours and everyone within six, the same phased schedule it reported for the previous patch. Neither Rockstar nor the tracker has published a download size, and no official Xbox version number has been confirmed. Our best GTA 6 settings guide explains what the patch’s graphics fixes mean on each console.\n\nGTA 6 – Update 01.003.000 33% of Users : Now Available. 66% of Users : in 3h All Users : in 6h pic.twitter.com/VnDvjzDwkI\n\nThe patch is going out to an enormous audience on PlayStation alone. An unofficial tracker of the Community Activity figures on the PS5 Welcome Hub showed 43,829,941 players in GTA 6 over the seven days to 29 November, more than double the 19,394,842 it recorded for Fortnite. Sony has not published that number itself, though it did confirm that more than 39 million unique players played the game on PS5 between 19 and 22 November, as our PlayStation launch record report covers.\n\nProgression problems sit at the top of Rockstar’s list of headline fixes. Rockstar says it has fixed “a significant number of issues across all chapters that were blocking progress”, along with optional missions getting stuck and story missions not becoming available. Specific fixes cover the Chapter 3 mission Missing Tourists, after which some players could not switch characters, and the blip for It’s a Date disappearing from the map.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Best GTA 6 Settings for PS5, PS5 Pro and Xbox After the 30 November Update",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/gta-6/gta-6-best-settings-ps5-pro-xbox-graphics/",
-    "published": "2026-11-30T11:13:25Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Grand Theft Auto VI does not give PS5 or Xbox players a graphics menu full of presets. The best settings for the game are about how it looks and feels at 30 frames per second, not how fast it runs. Rockstar has confirmed that every console version targets 30fps, and that only the PS5 Pro gets extra visual features. What players can change sits in the Settings menu, where motion blur, camera movement, brightness and aiming options make a real difference to how the game plays.\n\nThose settings matter even more after the 30 November patch. Rockstar released Title Update 930.087.001 for PS5 and Xbox Series X|S on 30 November. It adds no performance mode or new options, but its long list of visual fixes changes how the game looks on every console. Installing it is the first step before changing anything else, and the rest of this guide covers what to adjust once it is on.\n\nRockstar’s pre-load announcement said the game was built “from the ground up” for current consoles and is “targeting 30 frames per second” on both platforms. The PS5 Pro adds “improved clarity” through PlayStation Spectral Super Resolution, along with ray-traced shadows that Rockstar says are “only available on PlayStation 5 Pro”. Our report on that announcement has the full feature table, and Rockstar has still not added a 60fps or performance mode on any console.\n\nDigital Foundry found that the Xbox Series X and the base PS5 share the same key settings at around 1440p, with the PS5 dropping more frames during fast driving, as our console comparison covered. The PS5 Pro is the best version of all, while the Series S is the hardest to recommend.\n\nThe new update fixes “a series of issues that resulted in incorrect shadow behavior, including graphical corruption, pixilation, flickering, or popping”, according to Rockstar’s patch notes . It also deals with blurry road textures, ghosting and jagged artefacts around characters, low-detail vehicles with “LOD pop-ins”, and grass, water and lighting that appeared late. On Xbox Series X and S, it fixes an “incorrect framerate” after resuming the game, which is worth knowing for anyone who tried the Quick Resume trick in our 60fps glitch guide .\n\nRockstar’s guide to the game’s accessibility options lists every relevant setting, and says all of them can be set at first launch and changed later in the Settings menu. The most useful for picture quality are the visual effect controls, which include motion blur during fast actions, along with the camera options for shake, bobbing and sway. The table below sums up what each one does, according to Rockstar, and how we would set it.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "BLAST Shakes Up Competitive Dota 2 With Lockout Draft Format",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/dota2/blast-dota-2-lockout-draft-format/",
-    "published": "2026-11-30T10:57:59Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "BLAST is implementing a fresh twist to the drafting system in Dota 2 , and it’s certain to put even the best teams in the current landscape to the test.\n\nThe newly revealed Lockout Draft format is all set to debut in the upcoming BLAST SLAM X event, scheduled for February 2027. The official announcement came just ahead of the grand final of BLAST SLAM IX, where Team Liquid took down Team Yandex to claim the trophy.\n\nBLAST SLAM X will be the first tournament in Dota 2 history to feature the Lockout Draft format. Seemingly taking inspiration from League of Legends’ Fearless Draft mode, Lockout Draft restricts players from picking the same heroes across multiple games in a series.\n\nTo put it simply, under the new rule, any hero picked or banned in a game is unavailable for the rest of that series. Once a hero has been picked or banned by any team, neither team can touch it again. This means teams will need to have much deeper hero pools heading into the tournament, and they can no longer lean on a few comfortable favorites.\n\nSomething new is coming to BLAST SLAM X… LOCKOUT is about to shake up the Dota 2 drafting game pic.twitter.com/ccRLw0veoP\n\nIn LoL, the Fearless Draft format only restricts picks made by either team. BLAST takes it up a notch by restricting bans too. Its reasoning is that Dota’s hero pool is large enough that locking picks alone would barely move the needle.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "PGL Major Singapour : 100 Thieves – PARIVISION en direct",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/live/pgl-major-singapour-100-thieves-parivision-en-direct-777799.shtm",
-    "published": "2026-11-30T10:45:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/05/pic-20260119-2048x1152-2737271088-1024x576.jpeg",
-    "logo": null,
-    "content": "Pour suivre le match 100 Thieves – PARIVISION en direct, rendez-vous sur le lien ci-dessous :",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "HexT expects tier-two pay cuts after Major sticker slump",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/hext-expects-tier-two-pay-cuts-after-major-sticker-slump/",
-    "published": "2026-11-30T10:36:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "device asked fans to buy stickers, and Lynn Vision’s owner says the team never made money from them.\n\nThe PGL Major Singapore 2026 is the second Major under Valve’s capsule-free sticker system, and players and owners are now talking openly about what it pays. Wildcard ‘s Jadan “HexT” Postma expects lower salaries in tier two, device asked fans on PGL’s broadcast to buy stickers, and Lynn Vision ‘s owner is shutting the team down after a year of putting in money that never came back.\n\nSince the IEM Cologne Major in June, stickers are sold one by one for tokens in a Major shop. Valve shares 45% of the revenue from the shop and the pass among the 32 teams, based on their VRS rank and how far they go, and half of each team’s share goes to its five players. Low seeds that go out early get the smallest cut.\n\nIn a July investigation by HLTV , one team that went out in Stage 1 put its Cologne income at about $60,000, or $120,000 including the players’ share. At the Budapest Major, Contender capsules had made around $600,000 before any split with the players.\n\nSingapore could be lower. SAW team manager Bruno “Marinhas” Marinheiro claimed last week that a team at the event had told him sales were running below Cologne. He gave no figures, and Valve has not published any.\n\nHexT does not expect the top teams to notice much. HLTV’s Harry “NER0” Richards asked him on 27 November how it feels to be a North American pro with the Majors and stickers changing. Here is HexT’s full answer:",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "G2 first into Stage 3 at PGL Major Singapore after unbeaten Stage 2 run",
-    "source": "Esports Insider",
-    "url": "https://esportsinsider.com/2026/11/g2-first-into-stage-3-at-pgl-major-singapore-after-unbeaten-stage-2-run",
-    "published": "2026-11-30T07:33:26Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "G2 Esports",
-      "tag": "G2",
-      "color": "#ef4444",
-      "bg": "#380606"
-    },
-    "content": "G2 Esports are the first team through to Stage 3 of the PGL Major Singapore after a 3-0 Stage 2 without dropping a map. One of Europe's leading clubs now has a perfect record from Stage 2, while the remaining Stage 3 places are still being decided.\n\nThe European side opened its Stage 2 campaign with a 13-8 win over Team Liquid. Ninjas in Pyjamas were next, falling 13-10. Against The One, G2 controlled both maps. Guy ‘NertZ’ Iluz led the way with 38 kills, 23 deaths and a 1.67 rating in the series.\n\nThe result stands out against G2’s recent form: they had won only two of their previous 12 series before the Major. HLTV said the unbeaten run reversed a poor spell. The timing helps too, with the next phase days away.\n\nPGL invited G2 straight to Stage 2 when it announced the field on 9 November. Eight teams went directly to Stage 3. They were MOUZ, Team Vitality, Aurora, Team Spirit, BB Team, Team Falcons, FURIA and Legacy. Those sides join the Stage 2 qualifiers in the next round.\n\nFUT Esports’ route ran through FlyQuest 13-10 and 100 Thieves 13-8, before a 2-0 win over Astralis.\n\nThe One had started well before meeting G2. They beat Eternal Fire and then The MongolZ, both 13-10. The team is 1win playing under another name. BC.Game, 1win, BETBOOM and PARIVISION are all competing under other names in Singapore. None of those firms holds a Singapore licence, which is why the brands were swapped for the event.",
-    "first_seen": "2026-12-03T11:07:30Z"
-  },
-  {
-    "title": "KRX signs XoNs, apeX, NGen in new team to be led by glow, xeta",
-    "source": "VLR.gg",
-    "url": "https://www.vlr.gg/795874/krx-signs-xons-apex-ngen-in-new-team-to-be-led-by-glow-xeta",
-    "published": "2026-11-30T07:27:38Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "A new, youthful KRX looks set to take on the Korean Qualifier gauntlet.",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "VCT EMEA : Mandatory revient de loin, Joblife tombe de haut",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/resultats/vct-emea-mandatory-revient-de-loin-joblife-tombe-de-haut-777819.shtm",
-    "published": "2026-11-30T07:00:00Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/11/HYJ8X3SXEAAnClC-1024x842.jpg",
-    "logo": null,
-    "content": "Du 14 janvier au 7 février prochain, le Kickoff donnera le coup d’envoi de la saison 2027 du VCT EMEA. Aux huit équipes partenaires du circuit viendront s’ajouter quatre formations issues des qualifications, dont deux en provenance du tournoi européen, une de la région MENA et une de Turquie. Plusieurs représentants tricolores étaient engagés cette semaine dans le Swiss Stage des qualifications européennes, avec des fortunes bien différentes.\n\nDos au mur après deux défaites face au Barça eSports (0-2) et à MIR (0-2), Mandatory n’avait plus le droit à l’erreur. Et le tirage n’avait pas épargné la structure de ZeratoR, opposée à Aurora Gaming et son roster XXL dans un premier affrontement couperet. Loin de se laisser impressionner, les Français ont arraché la victoire (2-1) en remportant deux cartes en prolongations, avant d’éliminer leurs compatriotes de La Masia (2-0). Ce dimanche soir, Mandatory a parachevé sa remontée en venant à bout d’Enterprise Esports (2-1), validant ainsi son ticket pour la deuxième étape des qualifications.\n\n13 – 6 ET C'EST WIIIINNNNNNNNNNNNN SZLKFZKLRFT pic.twitter.com/UbvwTNB4Ex\n\nLe scénario a malheureusement été tout autre pour Joblife. Idéalement lancés après deux victoires face à WIP Esports (2-0) et La Masia (2-0), les JL n’étaient plus qu’à un succès de la qualification. Mais la machine s’est complètement enrayée… Battus successivement par NAVI Junior (1-2) et le Barça (0-2), ils ont définitivement dit adieu à leurs espoirs de disputer le Kickoff ce dimanche face à MIR (0-2), avec notamment un cinglant 13-2 encaissé sur Sunset. Une terrible désillusion pour Joblife, qui termine le Swiss Stage sur trois défaites consécutives.\n\nLa dernière journée nous a également offert un duel 100 % francophone entre WIP Esports et F9 EICAR. Au terme d’une rencontre disputée, TITOUNE et ses coéquipiers ont pris le meilleur sur leurs adversaires (2-0) pour rejoindre Mandatory parmi les huit dernières équipes en lice.\n\nON EST EN PLAYOFFS ! Ils l'ont fait, l'équipe est inarrêtable, le niveau est exceptionnel. Rendez-vous la semaine prochaine… #TheLastSet #CrossTheLine pic.twitter.com/JclJHGUsNU",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "Thorin on adamb: “One of the pickups of the season”",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/thorin-on-adamb-one-of-the-pickups-of-the-season/",
-    "published": "2026-11-30T06:33:24Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://pley.gg/app/uploads/2026/11/pgl-singapore-major-2026-adamb-29-11-vrjhdrf.webp",
-    "logo": null,
-    "content": "Pimp calls NIP’s Bo3 against NAVI the test of how good they really are.\n\nNo Ninjas in Pyjamas player has more kills in Stage 2 of the PGL Major Singapore 2026 than Adam “adamb” Ångström. The Swede is 54-43 with 85.9 ADR over three maps, ahead of xKacpersky on 49 kills, and Duncan “Thorin” Shields thinks the quiet September signing, more than the change of in-game leader, is what has lifted NIP before their Bo3 against NAVI at 12:00 CET .\n\nThorin and Jacob “Pimp” Winneche turned to NIP on the latest episode of Counter-Points , Last Free Nation’s podcast, recorded on Sunday during Stage 2. Thorin said adamb had been flagged by the machine-learning numbers behind Roster Mechanic, his show on his own YouTube channel, and that the demos backed it up:\n\nI’ll tell you what’s crazy. He’s actually one of the pickups of the season. I’m not even trolling.\n\nHe described a player who holds three anchor positions on the CT side and still gets far more kills from them than those spots usually give, then plays as a semi-lurker on the T side.\n\nNIP moved Snappi off the active roster on 31 August and brought in Krimbo two days later, on loan from BIG until the end of the year, as their new in-game leader. adamb followed from OG on 14 September, replacing n0te. For the 21-year-old it was a return: he played for Young Ninjas, NIP’s academy side, in 2022 and 2023.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "PGL Major Singapour : Team Liquid – MIBR en direct",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/live/pgl-major-singapour-team-liquid-mibr-en-direct-777797.shtm",
-    "published": "2026-11-30T05:45:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "https://e.sport.fr/wp-content/uploads/2025/10/G4VycFFX0AAPc7Z-1024x683.jpg",
-    "logo": null,
-    "content": "Pour suivre le match Team Liquid – MIBR en direct, rendez-vous sur le lien ci-dessous :",
-    "first_seen": "2026-11-30T21:00:26Z"
-  },
-  {
-    "title": "Revenant XSpark Win the VCT 2027 South Asia Qualifier, Beating Kryon 3-1 for a Pacific LCQ Spot",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/valorant/revenant-xspark-win-vct-2027-pacific-kickoff-south-asia-qualifier-kryon/",
-    "published": "2026-11-30T03:52:26Z",
-    "game": "val",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Revenant XSpark are the champions of the VCT 2027 Pacific Kickoff South Asia Qualifier after beating Kryon Esports 3-1 in the Grand Final on 29 November. The win sends RNTX to the Pacific Kickoff Last Chance Qualifier as South Asia’s first seed, with Kryon joining them as the second team from the region. Only one team from that four-team qualifier will reach Kickoff itself in Bangkok in January.\n\nVALORANT Esports India and South Asia confirmed the result shortly after the final map ended, and RNTX called themselves “Champions of South Asia” in their own post . It is the first title for the five-player roster the organisation announced on 12 November , barely two and a half weeks earlier. Hoax, hellff, DcRulz, venka and Lightningfast went through the playoffs without dropping a series.\n\nRevenant Esports Are Your Champions of #VCTSA Kickoff Open Qualifiers! @RevenantGGWP defeat @KryonEsportsGG 13-11 and win the series with a 3-1 scoreline! Both teams will now represent the region in the #VCTPacific Kickoff LCQ! pic.twitter.com/pWiUrJj62i\n\nThe final did not start well for RNTX. They picked Abyss and lost it 13-7, handing Kryon a one-map lead in the best-of-five series. RNTX answered on Kryon’s pick, Lotus, edging a tight map 13-11 to level the series at one map each.\n\nHaven, RNTX’s second pick, was the most one-sided map of the final. They took it 13-5 to go 2-1 up, with venka posting an average combat score of 324 on the map, the best single-map figure of the series for RNTX. They then closed it out on Sunset, Kryon’s second pick, with another 13-11 win, and DcRulz led the team on that map with 253. Summit was left as the deciding map after the veto but was never needed, according to the match data published on VLR.gg.\n\nKryon had earned their place in the final the hard way, with a lineup of Dpwhyyy, Kohliii, Rinsat, r1seN and Trinity. After losing 2-0 to RNTX in the upper bracket semi-final, they won three straight series in the lower bracket, against Trigger Point Esports, SIGN Esports and GodLike Esports. Their 3-1 win over GodLike’s new roster in the lower bracket final on 28 November left GodLike third and SIGN fourth.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "PS Plus December 2026 Games: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/gaming/ps-plus-december-2026-games-tony-hawk-dragon-ball-xenoverse-2-amnesia/",
-    "published": "2026-11-30T03:51:22Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Sony has confirmed the PlayStation Plus Monthly Games for December 2026, and the line-up mixes a skateboarding remake, an anime brawler and a survival horror game. Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker will be available to every PlayStation Plus member from Tuesday 1 December to Monday 4 January. Adam Michel, senior director of game services at Sony Interactive Entertainment, announced the three games on the PlayStation Blog on 25 November.\n\nYour PlayStation Plus Monthly Games for December: Tony Hawk’s Pro Skater 3+4 Dragon Ball Xenoverse 2 Amnesia: The Bunker Full details play.st/4tmvFhl\n\nBecause they are Monthly Games, all three come with the Essential tier as well as Extra and Premium. Members who add them to their library during the window can keep playing them for as long as their PlayStation Plus subscription stays active. Sony also notes that the line-up may differ by region, so it is worth checking the store in your own country before the month starts. The window runs for just under five weeks, which gives members until early January to add all three games to their library.\n\nThe headline game is Tony Hawk’s Pro Skater 3+4 , which arrives in its Cross-Gen Edition on both PS5 and PS4. It remakes parks from both original games, adds new parks and more skaters, and keeps the series’ two-minute run format with streamlined goals. Sony says the PS5 version runs at native 4K and 60 frames per second in Fidelity Mode, and the expanded Create-A-Park mode now lets players build custom goals and share them with friends.\n\nDragon Ball Xenoverse 2 is also included on both PS5 and PS4. Players create their own character, explore the hub of Conton City and team up with famous faces from the series to protect the flow of history. It also has online modes, including battles against players around the world and Raid Battles in which groups take on giant enemies together.\n\nThe third game is Amnesia: The Bunker from Frictional Games , the studio behind SOMA and the earlier Amnesia games. Players take the role of the French soldier Henri Clément, trapped alone in a First World War bunker with a revolver, a noisy dynamo torch and very few supplies. Only the PS4 version is part of the offer, though PS5 owners can play PS4 games through backward compatibility.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
     "title": "Fortnite leaks confirm Drake is the mysterious Captain X character",
     "source": "Esports.gg",
     "url": "https://esports.gg/news/fortnite/drake-x-fortnite/",
@@ -2345,156 +2579,6 @@
     "logo": null,
     "content": "Drake is coming to Fortnite after a billboard in the rap artist’s home city of Toronto connected the dots. There was much mystery around the identity of the villainous character, Captain X, and it turns out he is Drake.\n\nHere’s everything we learned from the latest leaks and all the details that pointed toward Captain X’s identity.\n\nA Citytv billboard in Toronto Canada appears to be advertising a custom 1 of 1 Rolex owned by Drake alongside the Out of Time Fortnite live event Spotted by @itstigerr pic.twitter.com/FlJqVkNALh\n\nAlthough Epic Games has not formally confirmed it, Drake is Captain X in Fortnite. These rumors began a few days ago, when this character appeared at a Lil’ Wayne concert. He and Drake have a longstanding friendship, and Lil’ Wayne joined the Fortnite Icon Series earlier this year.\n\nThe most notable piece of evidence appeared on a Citytv billboard in Toronto posted by X user itstigerr . It displayed a virtual version of Drake’s custom Rolex beneath text reading “ Out of Time Live in Fortnite.”\n\nThat provided everything we need to know with just under a week remaining until the Chapter-ending Fortnite live event takes place.",
     "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "No, Google Did Not Admit YouTube Bans Channels Without Watching Them",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/streaming/youtube-ai-termination-claim-google-s-cts-paper-fact-check/",
-    "published": "2026-11-30T03:19:10Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "A viral post claims Google’s own engineers have admitted that YouTube terminates channels without watching their videos, using an AI that scans text tags with zero human review. The Google paper it links to is real, but the post misquotes it and leaves out the parts that matter most. The research describes a system aimed at coordinated networks of AI spam accounts, and it sends ambiguous cases to human experts.\n\nThe claim comes from How To Guys, a creator account whose own channel was terminated for spam in October after 13 years, according to its pinned post . That post says the channel had 152,000 subscribers and that its appeal was rejected within minutes. The new post, shared on 29 November, links a four-page PDF on Google’s research storage and pairs it with a graphic headlined “How a 14-Year Human Channel Gets Deleted Without Anyone Watching a Single Frame”.\n\nYoutube EXPOSED: Google’s own engineers admitted YouTube isn't even watching your videos before Terminating your entire career. > An AI scans text tags, assigns a score, and Terminates your channel with ZERO human review (Check PROOF). > Proof: storage.googleapis.com/gweb-research2…\n\nThe PDF is titled “Scalable Detection of Adversarial Synthetic Slop and Coordinated Media Abuse: A LoRA-Enabled Multimodal Defense System”. Its four authors, Abhinav Mathur, Claire Liu, Kelvin Tan and Yifei Liu, are listed as working at Google. The file’s own metadata dates it to May 2026, and Search Engine Journal wrote about it in June, so this is not a fresh leak.\n\nThe paper describes the Scalable Cluster Termination System, or S-CTS, which the authors say identifies “coordinated account clusters” where a share of channels show “demonstrable synthetic patterns”. It never names YouTube and refers only to “online video platforms (OVP)” throughout. Google researchers writing about video platforms is a strong hint, but the paper does not say whether, where or at what scale S-CTS is actually in use.\n\nIts target is also narrower than the viral post suggests. The system looks for networks of accounts flooding a platform with mass-produced AI “slop”, and the paper lists synthetic impersonation, procedural gore and AI-generated scams as examples. Nothing in it is about judging a long-running human channel on its own.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "S8UL Win PUBG India Challenge 2026, Edging HAVK by Six Points With a Brand-New Roster",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/pubg/s8ul-win-pubg-india-challenge-2026-pic-grand-finals-results/",
-    "published": "2026-11-30T03:14:09Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "S8UL have won the PUBG India Challenge 2026, KRAFTON’s new PUBG PC tournament for India, with 104 points from ten Grand Finals matches on 28 and 29 November. HAVK finished six points behind on 98, and Path to Graveyard (POG) took third with 79.\n\nThe win is worth ₹7,50,000 from a ₹25,00,000 prize pool , the largest single share of the money. It also caps a remarkable month for S8UL, who signed this PUBG PC roster only on 3 November. Our PUBG India Challenge 2026 guide covers the full format, from the open qualifiers through to the Grand Finals.\n\nHAVK controlled Day 1 of the Grand Finals on 28 November. They took the first WWCD of the finals and added a second before the day was out, while S8UL answered with a chicken dinner of their own in Match 4. KRAFTON India Esports had HAVK on top after five matches with 64 points and two WWCDs.\n\nS8UL turned the table around in the very first match of Day 2. Their Match 6 WWCD lifted them into first place, and they were still on top when the tenth and final match ended. HAVK won a third match on the final day, but it was not enough to catch a team that kept collecting eliminations.\n\nThe scoring rewarded aggression as much as survival. Under the published Grand Finals rules, a WWCD was worth 10 placement points and every elimination added one more, with each day split into five matches across Erangel, Miramar, Taego and Rondo. That is why a team with fewer wins could still finish top if it kept picking up kills in every lobby.\n\nThe final numbers show how close it really was. Counting only the ten Grand Finals matches, both teams scored 94 points, with HAVK ahead on placement points by 44 to 28 and S8UL ahead on eliminations by 66 to 50. The difference came from the League Stage, where S8UL finished first and carried a 10-point head start into the finals, against four points for HAVK.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "Payal Gaming Says She Won’t ‘Blindly Support’ a Fellow Gamer, and ScoutOP’s Fans Take It Personally",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/streaming/payal-gaming-blindly-support-post-scoutop-bigg-boss-20/",
-    "published": "2026-11-30T03:09:33Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Payal Gaming has said she will not “blindly support” someone just because they come from the same gaming community, and fans of Tanmay “ScoutOP” Singh have taken the post as a message aimed at him. The BGMI streamer named nobody in the post, which she shared on her X account in the early hours of 30 November. It followed a Bigg Boss 20 weekend in which host Salman Khan confronted Scout over remarks he had made about fellow contestant Love Gill.\n\nIn her post, Payal wrote that being from the same community “doesn’t mean I have to blindly support someone”. She went on to say that how people are treated, and how they are spoken about “in their absence”, matters a lot to her. She added that everyone has their own opinions, but that she cannot overlook certain things just for the sake of community support.\n\nBeing from the same community doesn’t mean I have to blindly support someone. For me, how you treat people and how you speak about them in their absence matters a lot. Everyone has their own opinions, but I can’t overlook certain things just for the sake of community support.\n\nThe row inside the house started with a late-night conversation between Scout and fellow contestant Gullu about Love Gill. According to reports of the episode, Scout called his girlfriend, the gaming creator Kaashvi Hiranandani, a “Ferrari” and described Love as a “lower model cheap car” that was there only for fun and entertainment. Viewers accused him of comparing women to cars, and clips of the conversation spread quickly on X and Reddit.\n\nSalman Khan raised the conversation with Scout on Weekend Ka Vaar, the show’s weekend episode. Reports of the episode quote him telling Scout, “You have destroyed Love’s reputation”, and saying the situation had affected Scout so much that he had “lost the plot”. Bigg Boss 20 streams on JioHotstar and airs on Colors TV, and the confrontation became one of the most discussed moments of the week.\n\nScout’s time on the show has been eventful from the start. He became the first Indian esports star to take part when he entered Bigg Boss 20 in September , and he was reportedly handed four punishments in November after pushing rapper Yung DSA during a captaincy task. Kaashvi has faced her own wave of criticism online, and she told the pages sending her hate that she would speak when she was ready, as our report on her response covered.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "A Wife Asked WoW Players to Hunt Her Husband’s Character at 1am, and It Got Him to Bed by 11",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/gaming/wow-forever-wife-bounty-husband-character-1am/",
-    "published": "2026-11-30T03:03:00Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "A woman in Guangdong, China, has found an unusual way to get her husband off World of Warcraft at a sensible hour. She posted a video asking other players to hunt down his character at 1am, and within days the server had made late nights unplayable for him. Chinese reports say the man, who had been gaming until 3am or 4am, now logs off at around 11pm instead.\n\nThe story spread across Chinese social media in mid-November, and state-run Guangming Online reported it on 19 November . Its report, first carried by a Guangdong television news account, identifies the couple only by their surnames, Chen and Li. Taiwanese site 4Gamers and Korean outlet Inven have since published their own versions of the bounty story.\n\nAccording to those reports, Li had stayed up until 3am or 4am for three nights in a row, each time saying he had one last boss to finish. Chen had already asked him to come to bed, and the noise of his keyboard was keeping her awake. Instead of arguing again, she asked him about the game, learned his character’s name, class and usual haunts, and took all of it online.\n\nHer video on Douyin, the Chinese version of TikTok, gave out the character name 天天开心, which translates as “Happy Every Day”. She asked players to find him at around 1am every night and keep killing him until he gave up and went to sleep. Li appeared near the end of the video with a confident reply: “大家找不到我的”, or “nobody will be able to find me”.\n\nThat one line did more for the bounty than anything his wife said. Players worked out that 天天开心 was a Horde Orc Shaman at around level 25, questing in the Stonetalon Mountains, and some started waiting there hours before 1am. Guangming Online reported that he was found and killed wherever he went, which left him unable to finish quests or play normally.\n\nThe hunt also caught some innocent players along the way. The name 天天开心 is a common one, so several unrelated characters with the same name were killed by mistake. Some hunters began messaging their targets first to ask whether a wife had told them to go to bed, and apologised when the answer was no.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "How big is the map of Leonida in GTA 6? Full map size explained",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/grand-theft-auto-6/how-big-is-the-map-of-leonida-in-gta-6-full-map-size-explained/",
-    "published": "2026-11-30T02:54:26Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/09/TPKEHeftmqtwzDBSPCfgmS-1024x576.webp",
-    "logo": null,
-    "content": "The map of Grand Theft Auto 6 is shaping up to be Rockstar’s biggest open world yet. Set across the fictional state of Leonida, the map includes the return of Vice City alongside beaches, swamps, rural areas, small towns, islands, and wilderness. Rockstar has yet to reveal an official measurement for Leonida’s total size. However, estimates given to us by Rockstar indicate that the map of Leonida in GTA 6 will be significantly larger than both GTA 5 and Red Dead Redemption 2’s maps.\n\nWhile we don’t have any sort of official measurement of Leonida just yet, we do have a solid estimate of its size thanks to Rockstar’s comparisons to the maps in GTA 5 and RDR2. Of course, it should also be noted that we have a leaked image of the entire map in GTA 6 . The developers stated that GTA 6’s map will be roughly 2.5x bigger than GTA 5’s map of Los Santos, which is around 50 square miles. If we do some quick math, that means Leonida will be roughly 120-130 square miles .\n\nHere’s a quick table to showcase GTA 6’s map size compared to Rockstar’s other games:\n\nIf those estimates are accurate, the GTA 6 map could be more than twice the size of GTA 5’s world. That would make Leonida one of Rockstar’s largest open worlds to date.\n\nAnd size isn’t the only thing that makes the GTA 6 map impressive. Vice City is surrounded by a wide variety of locations, including Port Gellhorn, the Leonida Keys, and Mount Kalaga National Park. Of course, we saw something very similar in GTA 5, with downtown Los Santos and its surrounding areas only being a small part of the map, which also included mountain ranges and more rural towns.\n\nHowever, Rockstar has stated that Vice City alone is around 2x larger than Los Santos, which means that you’ll be able to explore even more of the more densely populated areas of Leonida in GTA 6 compared to GTA 5. We also haven’t even seen a majority of Mount Kalaga National Park, which could be massive in scale, or the Leonida Keys and all the islands that it has.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "All mini-games and activities in GTA 6",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/grand-theft-auto-6/all-mini-games-and-activities-in-gta-6-confirmed-in-the-netflix-showcase/",
-    "published": "2026-11-30T02:54:21Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/08/image-5-1024x542.webp",
-    "logo": null,
-    "content": "The Grand Theft Auto 6 extended gameplay showcase has officially taken place on Netflix, and to say it looked good would be a massive understatement. During the gameplay of Jason and Lucia’s interactions with bank robbers, drug cartels, and high-end executives, we also got to see some of the mini-games and activities that GTA 6 players can experience across the map of Leonida.\n\nSo, while there still might be more that Rockstar Games is hiding, let’s take a look at all of the confirmed gameplay activities that are playable in GTA 6.\n\nTo clarify, when we say “mini-games” or “activities,” we’re referring to repeatable side content that doesn’t play a major role in the story. For example, the street races that Franklin could participate in at different points in GTA 5 would be considered a gameplay activity.\n\nAs you might expect, Rockstar Games is really amping things up when it comes to all GTA 6 content, and gameplay activities are included in that as well. Just from the small look at gameplay we’ve received so far, it appears there will be well over a dozen different mini-games and activities available to players in GTA 6.\n\nHere’s a list of every confirmed activity that we saw during the Netflix gameplay showcase, along with another list of unconfirmed, but likely, mini-games and activities.\n\nThe scope of GTA 6 is so incredibly huge that there could be additional mini-games and activities that we haven’t seen across any trailer or leak yet. However, this is what we have so far, and it’s already more than GTA 5 had. Suffice it to say, the story won’t be the only bit of content that keeps you busy in Leonida.",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "Team Liquid triumphs over Team Yandex to lift BLAST Slam 9 trophy",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/dota-2/team-liquid-wins-dota-2-blast-slam-9-trophy/",
-    "published": "2026-11-30T01:00:08Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/11/micke-team-liquid-dota-2.webp",
-    "logo": null,
-    "content": "In an impressive upper bracket run where they only dropped a total of three games, Team Liquid claimed the first place at Dota 2 BLAST SLAM 9 after defeating Team Yandex twice in their upper bracket final and grand final series.\n\nFans witnessed a rare and thrilling grand final that went all the way to Game 5. Despite Team Yandex fighting back in Games 3 and 4 to prevent Team Liquid from securing the championship, the newly assembled Liquid roster held its ground and eventually closed out the series with a narrow 3-2 victory.\n\nTeam Liquid’s win over Team Yandex marks the team’s first Tier 1 trophy since 1win Essence 2 and also the first time they won a tournament with their newest players, Stanislav “Malr1ne” Potorak and Adrián “Wisper” Dobles.\n\nThroughout the competition, Team Liquid fought and defeated several of the toughest teams, including 1w Team, PARIVISION, and, of course, Team Yandex. Their most effective hero pick so far is arguably Earthshaker, which allowed Marl1ne to roam early and help his team score multiple pickoffs.\n\nDuring the post-game interview, Team Liquid captain Erik “tOfu” Engel credited the new patch and the team’s first bootcamp for helping the roster develop its own identity. He explained that meeting and playing together in person allowed the players to get to know each other better, express themselves, and build confidence.\n\n“It’s our first bootcamp, so it’s also the first time being in person with the guys and getting to know them. I think especially for them, having to get used to five other people, [the bootcamp] helped them a lot to express themselves, be comfortable, and be confident. The new patch also helped us get our own ideas and create our own identity.”",
-    "first_seen": "2026-11-30T07:24:57Z"
-  },
-  {
-    "title": "Lynn Vision CEO disbands team following elimination from Singapore Major",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80460/lynn-vision-ceo-disbands-team-following-elimination-from-singapore-major",
-    "published": "2026-11-29T19:23:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "It was results, not the changes to Major sticker revenue, that drove their decision.",
-    "first_seen": "2026-11-29T23:51:36Z"
-  },
-  {
-    "title": "Cloud9, LYON… tous les rosters des LCS pour 2027",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/transferts/cloud9-lyon-tous-les-rosters-des-lcs-pour-2027-777792.shtm",
-    "published": "2026-11-29T19:00:00Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/01/rpeVNoCD-1024x683.jpg",
-    "logo": null,
-    "content": "Lee « Frog » Min-hoi Robert « Blaber » Huang Lee « Loki » Sang-min Sean « Yeon » Sung Jo « CoreJJ » Yong-in\n\nJett Michael « Srtty » Joye Juan Arturo « Contractz » Garcia Kolby « PhyMini » Ashby Darius « Yakkey » Eduard Bistrian Eric « Mixtsure » Yin\n\nKaan « Naak Nako » Okan Kacper « Inspired » Słoma Kang « Saint » Sung-in Kim « Berserker » Min-cheol Jeong « Impact » Eon-young\n\nNiship « Dhokla » Doshi Christian « KryRa » Rahaian Victor Alexander « Toasty » Chea Jesper « Zven » Svenningsen Jonah « Isles » Rosario\n\nChris « Horder » Feng Ham « HamBak » Yoo-jin Isaac « DARKWINGS » Chou Cho « Rahel » Min-seong Choi « huhi » Jae-hyun\n\nSong « Clear » Hyeon-min Johnson « Gryffinn » Le Song « Quad » Su-hyeong Fahad « Massu » Abdulmalek Philippe « Vulcan » Laflamme",
-    "first_seen": "2026-11-29T23:51:36Z"
-  },
-  {
-    "title": "Almost Nuts add Noot as coach",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80457/almost-nuts-add-noot-as-coach",
-    "published": "2026-11-29T18:27:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "",
-    "first_seen": "2026-11-29T23:51:36Z"
   },
   {
     "title": "Fortnite Out of Time: Chapter 7 Finale Brings Free Skins and Captain X Reveal",
@@ -3114,30 +3198,6 @@
     "first_seen": "2026-11-17T11:37:32Z"
   },
   {
-    "title": "GTA 6 Has Already Made $1.5 Billion, and Nobody Has Played It Yet",
-    "source": "The Loadout",
-    "url": "https://theloadout.com/gta-6-has-already-made-1-5-billion-and-nobody-has-played-it-yet",
-    "published": "2026-11-16T16:18:18Z",
-    "game": "cod",
-    "category": "news",
-    "image": "https://theloadout.com/wp-content/uploads/2026/11/gta6-lucia-pistol-rain.jpg",
-    "logo": null,
-    "content": "GTA 6 is not out yet, and it has already pulled in about $1.5 billion. Sensor Tower's tracker counts close to 15 million pre-orders on PS5 and Xbox Series X|S with three days to go.\n\nSensor Tower's live tracker now shows $1.45 billion in revenue and 14.94 million copies sold for GTA 6 as of November 16. That covers PS5 and Xbox Series X|S only, across the Standard and Ultimate Editions. Round it up and you get 15 million copies and roughly $1.5 billion, with the game not out until November 19.\n\nThese are estimates. Rockstar and Take-Two have not published a pre-order total, and tracker figures can miss sales or count some twice, so treat the exact numbers with care.\n\nThe jump is the real story. When we last checked the tracker , it counted 9.69 million pre-orders and about $942 million. Since then it has added around 5.25 million copies and roughly $508 million. That is about a million extra copies every day.\n\nOur own math on the new totals gives about $97 per copy. The base game lists at $79.99 on Amazon, so a lot of that money is likely coming from buyers who picked the pricier Ultimate Edition.\n\nThe latest split is 74% PS5 and 26% Xbox Series X|S. PlayStation alone has brought in just over a billion dollars. Xbox is holding a bigger share than many expected, and it has crept up a point since our last report.",
-    "first_seen": "2026-11-16T18:11:38Z"
-  },
-  {
-    "title": "Cryogen Staying at FlyQuest Is Only Half the Story",
-    "source": "The Loadout",
-    "url": "https://theloadout.com/cryogen-staying-at-flyquest-is-only-half-the-story",
-    "published": "2026-11-16T12:53:13Z",
-    "game": "cod",
-    "category": "rumor",
-    "image": "https://theloadout.com/wp-content/uploads/2026/11/cryogen-flyquest-lcs-2027-featured-flyquest.jpg",
-    "logo": null,
-    "content": "A year ago most fans had never heard of him. Now FlyQuest are reportedly building around him. Sheep Esports sources say Rookie of the Year Cryogen is staying for LCS 2027, but the rest of the roster is still a mystery.\n\nSheep Esports reports, citing sources, that support Michael \"Cryogen\" Luu will stay with FlyQuest for the 2027 LCS season. He is coming off a debut year that earned him Rookie of the Year. Sheep Esports lists him at 19 years old, with a contract that runs until November 2028.\n\nA year ago, most fans had never heard his name. Now he is one of the few players FlyQuest have chosen to build around, after a season that ended without a trip to Worlds.\n\nThis was not FlyQuest's first choice. They wanted to keep Alan \"Busio\" Cwalina, but he turned down an extension and signed with Karmine Corp, as Sheep Esports reported at the time. FlyQuest then looked at several options, and Cryogen was their main target.\n\nThey already knew him. The organization had followed him through combines and scouting, and he had impressed in tryouts. That led to a spot as a substitute for FlyQuest NZXT in North America Challengers, and Sheep Esports reported he joined the main roster's preparation before the LTA North Split 2 Finals, which FlyQuest went on to win.\n\nWhen the LCS chance came, the former DarkZero Dragonsteel support also had an offer to play in the ERLs for G2 NORD, G2 Esports' academy team. He decided to stay in North America.",
-    "first_seen": "2026-11-16T18:11:38Z"
-  },
-  {
     "title": "How to check how many Chests you’ve opened in Fortnite",
     "source": "Esports.gg",
     "url": "https://esports.gg/guides/fortnite/fortnite-chest-counter/",
@@ -3174,35 +3234,6 @@
     "first_seen": "2026-11-15T20:55:30Z"
   },
   {
-    "title": "Fortnite Treasure Hour explained: Pirate Token odds and more",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/fortnite/fortnite-pirate-hour-explained/",
-    "published": "2026-11-14T23:30:05Z",
-    "game": "fortnite",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Fortnite Champion Series",
-      "tag": "FNCS",
-      "color": "#a855f7",
-      "bg": "#2e084d"
-    },
-    "content": "The Fortnite Treasure Hour events give you the best chance to find the elusive Pirate Shop Token, which grants you 14 days of free Item Shop cosmetics. One week has already passed, and only a few Treasure Hours remain before the season ends.\n\nHere is everything you need to know, including the increased odds of finding the rare Pirate Shop Token or the weekly Gold Outfit.\n\nEpic Games previously released the full odds of finding the various Treasures available this season. The Weekly Gold Outfit, previously A$AP Rocky and now Lil’ Uzi Vert , has by far the highest odds at over 1 in 1.5 million.\n\nHowever, the Pirate Shop Access Token has snatched most of the headlines, despite the lower odds. Players of all skill levels have spent thousands of hours searching Chests in hopes of finding it.\n\nThat’s where the Fortnite Treasure Hour events come into play, since they cut those odds significantly, from 1 in 137,500 to as low as 1 in 68,750. It’s worth taking advantage of these two-hour time windows to increase your chances.\n\n~10,000,000 PLAYERS ARE ON FORTNITE RIGHT NOW Battle Royale peaked at nearly ~7 MILLION Players pic.twitter.com/ICzDP2ULXU",
-    "first_seen": "2026-11-15T00:54:34Z"
-  },
-  {
-    "title": "Can you gift the Music Pass in Fortnite? Here’s the latest",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/gift-music-pass-fortnite/",
-    "published": "2026-11-14T00:53:02Z",
-    "game": "fortnite",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/11/Music-Pass-1-1.webp",
-    "logo": null,
-    "content": "The latest Fortnite Music Pass added popular virtual singer Kasane Teto as a playable skin. This is the first Music Mini-Pass, which unfortunately launched with issues that prevents players the ability to gift it to others.\n\nThis article outlines everything we know about the current status of gifting the Music Pass and when Epic Games expects the function to return to normal.\n\nYes, you can normally gift the Music Pass in Fortnite. Unfortunately, players are currently unable to gift it to other players. If you go to the Music Pass tab in-game, you will find the ‘Gift Pass’ option grayed out.\n\nThis is an unintended error that Epic Games has addressed in the Fortnite FAQ section . “We are aware that the Music Mini-Pass can’t be gifted, due to a technical issue. Other passes aren’t affected,” it reads.\n\nHey Vanessa – this Music Mini Pass can’t be gifted due to a technical issue. Other Passes aren’t affected.\n\nThe Fortnite Status account is usually a helpful resource for game issues. However, Epic Games has not provided any information about gifting the Music Mini-Pass.",
-    "first_seen": "2026-11-14T01:21:29Z"
-  },
-  {
     "title": "Rocket League ranks explained (2026): All ranks, MMR, and rank distribution",
     "source": "Esports.gg",
     "url": "https://esports.gg/news/rocket-league/rocket-league-ranking-system/",
@@ -3213,18 +3244,6 @@
     "logo": null,
     "content": "Rocket League’s ranked system matches players against opponents of similar skill levels across competitive playlists. This guide goes over every Rocket League rank in order, MMR, rank distribution, and more.\n\nHere are the MMR charts for Ranked Duel 1v1, Ranked Doubles 2v2, and Ranked Standard 3v3, according to rocketleague.tracker.network .\n\nRocket League players can now display their MMR if they wish to do so. Enabling this option shows their MMR in competitive playlists and the scoreboard after a ranked match.\n\nRocket League content creator Americas_F1nest also explained how MMR works in a video. According to him, players usually gain around 9 to 10 MMR per game. However, this can be higher during placement matches and vary slightly based on rank differences between teammates.\n\nAt the start of a season, players can also gain around 25 to 30 MMR during their first 10 placement matches before gains gradually return to normal.\n\nRocket League has 22 competitive ranks, starting with Bronze 1 and ending at SSL. SSL is the highest rank in the game and the only rank without divisions. According to data from rocketleague.tracker.network, the SSL MMR for Ranked Duel 1v1, Ranked Doubles 2v2, and Ranked Standard 3v3 are 1,353 to 1,606, 1,863 to 2,002, and 1,868 to 1,894, respectively.",
     "first_seen": "2026-11-14T01:21:29Z"
-  },
-  {
-    "title": "Former Call of Duty producer says older games were “more fun” with less SBMM",
-    "source": "Dexerto US",
-    "url": "https://www.dexerto.com/call-of-duty/former-call-of-duty-producer-says-older-games-were-more-fun-with-less-sbmm-3428002/",
-    "published": "2026-11-13T12:47:12Z",
-    "game": "cod",
-    "category": "news",
-    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/05/28/modern-warfare-4-ghost.jpg?width=1080&quality=75&format=auto",
-    "logo": null,
-    "content": "Former Call of Duty producer Mark Rubin has criticized skill-based matchmaking, saying it makes casual matches feel repetitive.",
-    "first_seen": "2026-11-13T12:57:32Z"
   },
   {
     "title": "Déjà un trophée pour le Gentle Mates de zen et Vatira",
@@ -3374,29 +3393,5 @@
     "logo": null,
     "content": "The Rocket League Championship Series 2027 (RLCS 2027) introduces a brand-new system compared to previous years.\n\nEpic Games has invited 20 esports organizations to become official partners in the Club Championship ecosystem. These teams enjoy direct invitations to major LAN events and will compete for a share of an impressive $1,300,000 club points prize pool.\n\nCheck out the new competitive format for Rocket League esports, all 20 partner teams with their roster updates, and essential details for the upcoming RLCS season.\n\nHere is a brief summary of the RLCS 2027 Club Championship.\n\nRocket League News Falcons win Rocket League World Championship 2026: All matches, full results One event hosts three finals: classic Rocket League 3v3 esports alongside 1v1 and 2v2 competitions.\n\nSchedule of RLCS 2027 tournaments The tournament schedule for the Rocket League Championship Series (RLCS) 2027 season is highlighted below.",
     "first_seen": "2026-10-25T14:22:59Z"
-  },
-  {
-    "title": "La Coupe de France Slash est de retour sur Rocket League",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/news/la-coupe-de-france-slash-est-de-retour-sur-rocket-league-775957.shtm",
-    "published": "2026-10-24T18:00:00Z",
-    "game": "rl",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/10/unnamed.png",
-    "logo": null,
-    "content": "La Coupe de France Slash de Rocket League s’apprête à faire son grand retour pour une deuxième édition. Après avoir attiré 1,8 million de vues en direct cumulées en 2025, l’événement renouvelle son partenariat avec France Télévisions et sa plateforme Slash. L’an dernier, Gentle Mates avait remporté le trophée face à la Karmine Corp lors de la finale organisée à la Paris Games Week. Cette fois, la compétition se déroulera entièrement en ligne et permettra aux nouvelles compositions de se mesurer avant la reprise du circuit professionnel.\n\nLe tournoi se tiendra du 28 octobre au 12 novembre, avec une diffusion exclusive des phases de poule du 2 au 11 novembre, avant les demi-finales et la grande finale programmées le 12 novembre. L’ensemble des rencontres sera accessible gratuitement sur les chaînes Twitch et YouTube de Slash, ainsi que sur ses comptes X et TikTok. Les commentaires seront assurés par RocketBaguette, collectif incontournable de la scène francophone Rocket League.\n\nAvec cette deuxième édition, France Télévisions confirme sa volonté de renforcer la visibilité de l’esport auprès du grand public. La Coupe de France Slash constituera également un premier rendez-vous intéressant pour observer les nouveaux effectifs de la scène française, dans un mercato particulièrement mouvementé à l’approche des RLCS 2027.\n\nOn est trop content de vous annoncer le retour de la Coupe de France Slash avec Rocket League pour une 2e édition RDV du 2 au 12 novembre sur notre chaine Twitch, YouTube, TikTok et X Inscriptions à l'Open Qualifier ici : https://t.co/3yJl2YO8mE @RocketBaguette pic.twitter.com/TkIxTnn8XY",
-    "first_seen": "2026-10-24T18:24:09Z"
-  },
-  {
-    "title": "RLCS : ExoTiiK va rebondir avec yujin et Rezears",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/transferts/rlcs-exotiik-va-rebondir-avec-yujin-et-rezears-775905.shtm",
-    "published": "2026-10-24T16:00:00Z",
-    "game": "rl",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/10/Design-sans-titre-2-1024x614.png",
-    "logo": null,
-    "content": "Le mercato Rocket League continue de s’agiter en Europe. Brice « ExoTiiK » Bigeard a officialisé ce vendredi la création d’une nouvelle équipe avec Liam « yujin » Daillac et David « Rezears » Wünsch. Les trois joueurs, actuellement libres de tout contrat, disputeront les qualifications ouvertes du RLCS Kick-Off Open avec l’ambition de décrocher l’unique place disponible pour le London Kick-Off Weekend. Le Français Thomas « Ekon » Chenel, ancien sélectionneur de l’équipe de France lors des FIFAe Continental Championships, accompagnera le trio en tant qu’entraîneur. Dans son annonce, ExoTiiK a également précisé que l’effectif était toujours à la recherche d’une organisation pour la saison prochaine.\n\nCe nouveau projet marque un rebond rapide pour ExoTiiK, dont le départ de Vitality a été officialisé le 20 octobre. Après deux saisons chez les Abeilles, le champion du monde 2024 avait notamment atteint la finale du Major de Boston aux côtés de zen et stizzy, avant de participer aux Worlds 2026. Son départ intervient alors que Vitality prépare une reconstruction autour de nass, Oski et diaz, un trio qui aurait déjà trouvé un accord verbal avec l’organisation française.\n\nSes deux nouveaux coéquipiers ont également des raisons de vouloir se relancer. Âgé de 18 ans, yujin avait été envisagé par la Karmine Corp durant ce mercato, avant que le club ne privilégie finalement bibbaba pour accompagner M0nkey M00n et reyyn. De son côté, Rezears a multiplié les expériences au sein d’équipes sans structure en 2026, sans parvenir à se qualifier pour un événement international. L’Allemand était néanmoins passé tout près des championnats du monde, terminant dans le top 4 des qualifications de la dernière chance en Europe.\n\nAvec l’expérience internationale d’ExoTiiK et le potentiel de ses deux partenaires, ce nouvel effectif s’annonce comme l’un des principaux prétendants à la qualification pour Londres. Reste à savoir si ses performances permettront également de convaincre une organisation de soutenir le projet pour les RLCS 2027.\n\nAnnouncing our roster for next RLCS Season: @exotiikrl @YujinRl @rezears (C) @EkonRL We are still looking for an organization to represent so feel free to reach out.",
-    "first_seen": "2026-10-24T16:23:19Z"
   }
 ]
