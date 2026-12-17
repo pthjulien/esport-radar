@@ -1,5 +1,216 @@
 [
   {
+    "title": "Breaking: BLAST drops hint at Vegas Major in teaser video",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81108/breaking-blast-drops-hint-at-vegas-major-in-teaser-video",
+    "published": "2026-12-17T00:26:00Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "Austin hosted BLAST's most recent Major.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Valve release PGL Major Singapore Champions stickers; all stickers now 75% off",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81107/valve-release-pgl-major-singapore-champions-stickers-all-stickers-now-75-off",
+    "published": "2026-12-16T23:55:00Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "Now is the time to stock up on Singapore stickers.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "CS2 update 17 December adds FURIA champion stickers",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/cs2-update-17-december-adds-furia-champion-stickers/",
+    "published": "2026-12-16T23:27:48Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "FURIA Esports",
+      "tag": "FURIA",
+      "color": "#cbd5e1",
+      "bg": "#1e293b"
+    },
+    "content": "Valve also put the Singapore Major stickers on sale, fixed spots on Cache, Mirage and Inferno and set the end date for Premier Season Five.\n\nFURIA’s Major win is now in the game. Valve released a CS2 update on Thursday 00:09 CET , and the release notes add the Champions Autograph Stickers to the Major Shop four days after FURIA beat NAVI 3-1 in the Singapore final . It is the first update since the 24 November patch for Cobblestone .\n\nFURIA, Champions of Singapore: https://t.co/PFqCudlVTM\n\nThe announcement also confirms that Premier Season Five ends on 11 January. To get the Season Five coin, an account needs 25 wins and must be in good standing when the season ends.\n\nValve has marked the current Armory collections as last chance in the game. They will be replaced in January, and Valve has not named the new collections.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Three NA youngsters move up in December HLTV Prospects ranking",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81104/three-na-youngsters-move-up-in-december-hltv-prospects-ranking",
+    "published": "2026-12-16T23:27:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "H0NeST, WUMBO, and ogwizard all improved on their November placing.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Team USA dominated by Team Kazakhstan in day two of IESF 2026",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81102/team-usa-dominated-by-team-kazakhstan-in-day-two-of-iesf-2026",
+    "published": "2026-12-16T22:36:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "Fortunately, the team are still on track to secure a spot in playoffs.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Breaking: fl0m's Mythical LAN 3 announced with an increased prizepool of $50,000!",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81101/breaking-fl0ms-mythical-lan-3-announced-with-an-increased-prizepool-of-50000",
+    "published": "2026-12-16T22:18:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "With an improved prizepool and club share, FML 3 will hopefully attract the best of the Americas!",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Riot promise Act 1 nerfs: “cough, looking at you, Neon”",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/valorant/riot-act-1-nerfs-neon-buffs-initiators-sentinels-controllers/",
+    "published": "2026-12-16T21:04:03Z",
+    "game": "cs2",
+    "category": "patch",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "Key initiators, sentinels and controllers will get buffs early in 2027 after Riot saw a shift away from coordinated team play.\n\nRiot Games will buff “some key agents” in the initiator, sentinel and controller roles and nerf Neon during Act 1 of 2027, the Valorant dev team wrote in its end-of-year post on 16 December. Game director Joe Lee opened the post, and each game team wrote its own section.\n\nThe agents, maps and weapons team said the goal is better “pick diversity in each role” and explained why:\n\nIn particular, we’ve noticed that there’s been a shift away from coordinated team-play, and we think buffing some key agents in the Initiator, Sentinel and Controller roles will open up more options based on their strengths and weaknesses to round out team compositions. In that same spirit, you can also expect some nerfs… cough, looking at you, Neon. You’ll see these changes slowly take place across Act 1 in the new year.\n\nNeon is the only agent named, and the team promised more details soon: “We’ll be back in a few weeks to share more in the new year!” The same team is “taking a chill pill on new weapons for a while” after adding the Bandit pistol and the Warden rifle in 2026.\n\nNeon was picked in 22% of team compositions at Champions 2025 . That rose to 32% at Masters London 2026 and 65% at Champions Shanghai , where only Omen (77%) was picked more often. Riot had already cut her air mobility and made High Gear more expensive to use in patch 12.09 on 12 May.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "All Fortnite Winterfest 2026 presents revealed: Here’s what you can get",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/fortnite/fortnite-winterfest-presents-2026/",
+    "published": "2026-12-16T20:38:30Z",
+    "game": "fortnite",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/Fortnite-Winterfest-2026-presents.webp",
+    "logo": null,
+    "content": "Fortnite Winterfest 2026 kicks off on Thursday, Dec. 17. When the update goes live, you can begin unwrapping free presents for 14 days. These presents include Fortnite cosmetics such as skins, Backblings, Gliders, Sprays, and more.\n\nThis article breaks down all Fortnite Winterfest presents and how the system works!\n\nWinterfest presents (Image credit: Epic Games) You can progressively unlock 14 presents starting on Dec. 17. Unfortunately, you can unlock only one per day, and the skins are usually the last items Epic Games allows you to open.\n\nRegardless, these rewards are completely free, so you don’t need to spend anything to participate in Fortnite Winterfest 2026 and claim the presents. If you’re wondering about the skins, Epic Games already revealed them in the image below.\n\nWinterfest cabin (Image credit: Epic Games) Although we don’t know the names of each item yet, here’s a list of what’s available:\n\nThe tree's up, the presents are wrapped, Crackshot's Cabin is back and decked out 🎁 Log in each day starting tomorrow through January 8 to unwrap one of 14 presents under the tree. Miss a few days? Don’t sweat it. You can skip up to 8 and still open them all! pic.twitter.com/qTmxeXB4Vi",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Riot Banned says it banned 2.5 Million Valorant Accounts in 2026",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/valorant/valorant-2027-plans-2-5-million-bans-neon-nerf-radiant/",
+    "published": "2026-12-16T20:11:19Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Riot Games banned about 2.5 million Valorant accounts in 2026 for cheating, boosting, smurfing and stream sniping, according to the game’s developers. The figure comes from Riot’s end-of-year message from the Valorant dev team , published on 16 December. Game director Joe Lee and each of the game’s core teams used the post to look back on 2026 and set out what players should expect in 2027.\n\nThe biggest takeaways for regular players are agent balance and ranked play. Riot plans to buff several Initiators, Sentinels and Controllers to widen the agent pool, and it confirmed that Neon is among the agents getting nerfs. Rank and matchmaking changes arrive in January, including updates aimed at players in Radiant.\n\nThe balance changes will roll out across the first Act of the new year, rather than in one big patch. Riot said the goal is better pick diversity, so that more agents become viable choices in ranked and pro play. The team also said there are no new weapons planned for a while, after a year that already added the Bandit pistol and the Warden rifle.\n\nThe Warden has already had another round of buffs in Patch 13.11 , and Riot said it will keep watching how the newer weapons fit the game. The 2026 roster additions also included Miks and Hush, who arrived in Patch 13.09 . Players can see the full line-up on Valorant’s official agents page .\n\nRiot also pointed to Summit, the map it added in 2026, as one of the year’s biggest content drops. It sits in the rotation listed on the official Valorant maps page , and the team did not announce a new map for early 2027. Joe Lee said the developers read player comments, both positive and negative, and called an ongoing dialogue “the sign of a healthy game.”\n\nFor ranked players, the top priority for the competitive team is Competitive Flex, which Riot calls V27 Competitive Flex. Rank and matchmaking upgrades land in January, and the team directly addressed its highest-ranked players. “Yes, we see you and we’re bringing some updates to Radiant that we hope you’ll love,” the competitive team wrote.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Patrik “f0rest” Lindberg Gets Flagged by VAC in His First CS2 Premier Match of the Season",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/cs2/f0rest-vac-flagged-cs2-premier-cooldown/",
+    "published": "2026-12-16T19:58:42Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "https://www.talkesport.com/wp-content/uploads/f0rest-vac-flagged-cs2-premier-1024x977.webp",
+    "logo": null,
+    "content": "Patrik “f0rest” Lindberg, one of the most decorated players in Counter-Strike history, has been flagged by Valve’s anti-cheat in a CS2 Premier match. The Swedish legend posted a screenshot on 16 December showing a “Global Cooldown 20 Hours” warning, with the message “VAC has flagged your gameplay as irregular.” He tagged the official Counter-Strike account and wrote “HELP,” adding that it was his first Premier match of the season.\n\nThe cooldown hit while f0rest was live on stream, and his reaction spread quickly across CS2 social media. “I’VE BEEN PLAYING THIS GAME FOR 22 YEARS,” he shouted on stream, in a clip shared by community account Ozzny . The warning appeared on the CS2 main menu, next to the Singapore Major hub and a Cache mission card. He was set to play his first Premier match of the season, and it ended with a lockout instead.\n\nThe warning f0rest received is a cooldown, not a VAC ban, and it does not put a permanent mark on his Steam profile. CS2 uses cooldowns to block players from matchmaking for a set time, and a 20-hour lock is one of the longer steps. A full VAC ban is different, because it is permanent and shows publicly on the account, as Valve explains in its Steam Support guide to VAC .\n\nThe “irregular gameplay” message comes from CS2’s live anti-cheat checks, which can end a match and hand out a cooldown when something looks suspicious. Valve has not explained exactly what triggers it, and it has not commented on f0rest’s case. Even so, the same warning has caused confusion for ordinary players for months. CS2 cooldowns generally grow longer for repeat offences, which is why an unexplained flag worries regular Premier players more than a one-off lockout would.\n\nThreads on Valve’s own Steam forums show players asking why they got the same 20-hour cooldown during Premier. One Counter-Strike 2 discussion thread is titled with the exact wording f0rest saw. Another post in the VAC discussion forum describes a cooldown for irregular gameplay during a Premier match, with the player insisting they were not cheating.\n\nThat is why the f0rest clip landed so hard with fans. A player with his record is about as far from a suspected cheater as Counter-Strike gets, so the flag reads as a false positive to most viewers. Valve rarely reverses cooldowns publicly, and f0rest has not said whether he contacted Steam Support about it.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "BLAST CS2 Major in Las Vegas, $2mn pool maybe on the cards",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/cs2/blast-las-vegas-cs2-major-2028-teaser/",
+    "published": "2026-12-16T19:38:19Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "BLAST has teased its next Counter-Strike Major with a short video that starts at a “Greetings from Austin” roadside sign and heads out across the desert. The clip, posted on 16 December, follows a Terrorist character on a 1,286-mile journey away from the city that hosted BLAST’s last Major in 2025. That distance matches the trip from Austin to Las Vegas, and BLAST has set up an announcement for 17 December.\n\nBLAST has not named the city yet, and Valve has not confirmed any Major beyond its current schedule. The hint is hard to miss, though, because Las Vegas has already agreed to pay for one. In November, the city’s tourism authority approved a $2 million sponsorship with BLAST for a Counter-Strike Major in 2028.\n\nThe Las Vegas Convention and Visitors Authority board approved the deal with BLAST ApS on 10 November, according to the LVCVA board’s agenda book . The package covers a 2028 Counter-Strike Major and a separate summer BLAST event at the Las Vegas Convention Center . The game and dates for that summer event have not been named.\n\nThe agenda places the Major on the weekend between Thanksgiving and the National Finals Rodeo, which it describes as a key need period for the city. That points to late November or early December 2028, when Las Vegas usually has fewer big events to fill its hotels. The LVCVA estimates the two BLAST events together will generate about 130,000 hotel room nights.\n\nIn return, the authority gets host city status for both events, along with digital, broadcast and destination marketing. It also receives hospitality and ticket allocations, and the full $2 million is budgeted in its 2028 financial year. The agenda did not name a venue for the Major, so no arena or stadium has been confirmed.\n\nThe BLAST deal is small next to the city’s other sports spending. In July, the same board approved $100 million for the Formula 1 Las Vegas Grand Prix, at $10 million a year from 2028 to 2037. Esports is a much cheaper bet by comparison, and the LVCVA is clearly treating it as a way to fill quieter weeks on the calendar.",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Team USA fe continue perfect IESF group stage with wins over Portugal, Indonesia",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81096/team-usa-fe-continue-perfect-iesf-group-stage-with-wins-over-portugal-indonesia",
+    "published": "2026-12-16T19:21:00Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
+    "title": "Dune x Fortnite Wave 2 to launch new skins on December 17",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/fortnite/new-dune-fortnite-skins/",
+    "published": "2026-12-16T19:01:33Z",
+    "game": "fortnite",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Fortnite Champion Series",
+      "tag": "FNCS",
+      "color": "#a855f7",
+      "bg": "#2e084d"
+    },
+    "content": "The Lisan al-Gaib returns to Fortnite on Dec. 17 as part of the latest Dune collaboration. Epic Games has teased new Dune skins for Fortnite, one based on Dune: Part Three’s rendition of Paul Atreides. This article covers everything you need to know about Dune x Fortnite Wave 2!\n\nEmperor. Atreides. pic.twitter.com/EguCgWlvs8\n\nAfter skipping a Dune: Part Two collaboration, Epic Games reached another deal with Warner Bros. for an official Wave 2. With that, actor Timothée Chalamet will get his second Fortnite skin, once again based on the character Paul Atreides.\n\nEpic Games released a brief teaser trailer alongside the caption “Emperor. Atreides.” This references Chalamet’s character’s arc in Dune: Part Three. Unfortunately, the other skin is currently unconfirmed.\n\nHere is the complete lineup you can expect on Dec. 17:\n\nThe first Dune collaboration, which launched in 2021, featured nine total cosmetics, including the original Paul Atreides skin. The other skin featured Zendaya’s character Chani, which became a go-to option for competitive players .",
+    "first_seen": "2026-12-17T00:48:59Z"
+  },
+  {
     "title": "NSTLGA Black Pearl Cup reaches semifinals",
     "source": "Dust2",
     "url": "https://www.dust2.us/news/81093/nstlga-black-pearl-cup-reaches-semifinals",
@@ -47,7 +258,7 @@
       "color": "#ff4655",
       "bg": "#3d0a14"
     },
-    "content": "Roblox RIVALS Esports Nations Cup plans are official. The first-person shooter will compete at the inaugural Esports Nations Cup (ENC) in November 2027. Roblox and the Esports Foundation announced the partnership on December 16, 2026. The Road to ENC for RIVALS starts today. RIVALS is the first Roblox game to compete at an organized global esports event. The 1v1 tournament will have 32 players and a $250,000 prize pool.\n\nHere is how qualification works, who can enter, which age rules apply, and what the ENC is.\n\nThe Esports Foundation (EF) named Roblox an official partner of the EF and the Esports Nations Cup . RIVALS is the first step of that partnership. Roblox says the move builds on the growth of competitive play among its players.\n\nThe ENC is the first global, recurring, multi-title esports tournament where players represent countries or territories instead of clubs. The first edition takes place in November 2027.\n\nEF CEO Ralf Reichert said a player who starts climbing the leaderboard today could be on stage next November. Roblox Co-Founder and CEO David Baszucki said RIVALS is a social multiplayer game built for competition, which suits the inaugural ENC.\n\nThe RIVALS competition uses the game’s 1v1 mode. 32 players will compete for a $250,000 prize pool.",
+    "content": "Roblox RIVALS Esports Nations Cup plans are official. The first-person shooter will compete at the inaugural Esports Nations Cup (ENC) in November 2027. Roblox and the Esports Foundation announced the partnership on December 16, 2026. The Road to ENC for RIVALS starts today. RIVALS is the first Roblox game to compete at an organized global esports event. The 1v1 tournament will have 32 players and a $250,000 prize pool.\n\nThe global stage has a new title. Roblox RIVALS joins ENC27. pic.twitter.com/XSaDO5mOYo\n\nHere is how qualification works, who can enter, which age rules apply, and what the ENC is.\n\nThe Esports Foundation (EF) named Roblox an official partner of the EF and the Esports Nations Cup . RIVALS is the first step of that partnership. Roblox says the move builds on the growth of competitive play among its players.\n\nThe ENC is the first global, recurring, multi-title esports tournament where players represent countries or territories instead of clubs. The first edition takes place in November 2027.\n\nEF CEO Ralf Reichert said a player who starts climbing the leaderboard today could be on stage next November. Roblox Co-Founder and CEO David Baszucki said RIVALS is a social multiplayer game built for competition, which suits the inaugural ENC.",
     "first_seen": "2026-12-16T18:47:42Z"
   },
   {
@@ -134,7 +345,7 @@
     "category": "news",
     "image": "https://www.talkesport.com/wp-content/uploads/Team-Vitality-2-1024x576.webp",
     "logo": null,
-    "content": "The CS2 season reached its last big stop on 13 December, when FURIA won the PGL Major Singapore, and that leaves the 2026 prize money table close to final. Liquipedia has tracked $40,524,337 paid out across Counter-Strike tournaments this year. That money was shared among hundreds of teams, but a small group at the top took a very large slice of it. The order of that group also tells the story of the season, because the team that earned the most did not win either Major.\n\nTeam Vitality are the highest-earning CS2 team of 2026 with $4,360,020, according to Liquipedia’s 2026 statistics page as of 16 December. FURIA, Team Spirit, MOUZ and Team Falcons complete the top five, and they are the only organisations to pass $2 million this year. Natus Vincere lead the next group in sixth, almost $500,000 behind Falcons. Below, we have listed the ten highest-earning teams and where each of the top five found its money.\n\nThese totals cover tournament prize money and bonus payouts only, so salaries, sponsorship deals and Major sticker sales are not part of them. Sticker money has been its own argument this season, and 13 teams at the Singapore Major wrote to Valve to say the current Major revenue model is not sustainable. Liquipedia also adjusts its tables as payouts from smaller events are logged, so the exact figures can still move slightly before the year ends. Even so, the gaps at the top are large enough that the order should hold. When we added up the top five totals, they came to $14,915,562, which is about 36.8% of all the Counter-Strike prize money Liquipedia recorded in 2026.\n\nVitality won seven titles in 2026, starting with IEM Kraków in February and ending with ESL Pro League Season 24 in October, according to the team’s Liquipedia results . The other five were PGL Cluj-Napoca, BLAST Open Rotterdam, IEM Rio, BLAST Rivals Fort Worth and StarLadder StarSeries Fall. The IEM Rio win on 19 April also completed ESL Grand Slam Season 6, which paid a $1,000,000 bonus, and the French side topped the BLAST Frequent Flyers Program for another $580,645. When we added those two payouts together, they made up about 36% of Vitality’s year, while the seven tournament wins brought in $2,190,000, roughly half. The Majors were the weak spot, with quarterfinal exits at the IEM Cologne Major in June and in Singapore, where they went out on 11 December .\n\nFURIA spent much of the first half of 2026 finishing as runners-up, losing the IEM Kraków final to Vitality in February and the IEM Cologne Major final to Falcons in June. The Brazilian team then won four events in under two months: the Thunderpick World Championship on 18 October, PGL Masters Bucharest on 31 October, BLAST Rivals Hong Kong on 15 November and the PGL Major Singapore on 13 December. When we added those four first prizes, they came to $1,700,000, or about half of FURIA’s total for the year. The Singapore title alone was worth $500,000 after FURIA beat NAVI in the final . They finished $991,798 behind Vitality.\n\nTeam Spirit earned most of their money from three titles. They won PGL Astana in May for $512,000, the Esports World Cup 2026 in August for $600,000, and BLAST Open Porto in September for $250,000. Those three wins add up to $1,362,000, about 49% of their total. Spirit also finished second in the BLAST Frequent Flyers Program, which paid them $451,613, and lost the BLAST Rivals Hong Kong final to FURIA in November.",
+    "content": "The CS2 season reached its last big stop on 13 December, when FURIA won the PGL Major Singapore , and that leaves the 2026 prize money table close to final. Liquipedia has tracked $40,524,337 paid out across Counter-Strike tournaments this year. That money was shared among hundreds of teams, but a small group at the top took a very large slice of it. The order of that group also tells the story of the season, because the team that earned the most did not win either Major.\n\nTeam Vitality are the highest-earning CS2 team of 2026 with $4,360,020, according to Liquipedia’s 2026 statistics page as of 16 December. FURIA , Team Spirit , MOUZ and Team Falcons complete the top five, and they are the only organisations to pass $2 million this year. Natus Vincere lead the next group in sixth, almost $500,000 behind Falcons. Below, we have listed the ten highest-earning teams and where each of the top five found its money.\n\nThese totals cover tournament prize money and bonus payouts only, so salaries, sponsorship deals and Major sticker sales are not part of them. Sticker money has been its own argument this season, and 13 teams at the Singapore Major wrote to Valve to say the current Major revenue model is not sustainable. Liquipedia also adjusts its tables as payouts from smaller events are logged, so the exact figures can still move slightly before the year ends. Even so, the gaps at the top are large enough that the order should hold. When we added up the top five totals, they came to $14,915,562, which is about 36.8% of all the Counter-Strike prize money Liquipedia recorded in 2026.\n\nVitality won seven titles in 2026, starting with IEM Kraków in February and ending with ESL Pro League Season 24 in October, according to the team’s Liquipedia results . The other five were PGL Cluj-Napoca, BLAST Open Rotterdam, IEM Rio, BLAST Rivals Fort Worth and StarLadder StarSeries Fall. The IEM Rio win on 19 April also completed ESL Grand Slam Season 6, which paid a $1,000,000 bonus, and the French side topped the BLAST Frequent Flyers Program for another $580,645. When we added those two payouts together, they made up about 36% of Vitality’s year, while the seven tournament wins brought in $2,190,000, roughly half. The Majors were the weak spot, with quarterfinal exits at the IEM Cologne Major in June and in Singapore, where they went out on 11 December .\n\nFURIA spent much of the first half of 2026 finishing as runners-up, losing the IEM Kraków final to Vitality in February and the IEM Cologne Major final to Falcons in June. The Brazilian team then won four events in under two months: the Thunderpick World Championship on 18 October, PGL Masters Bucharest on 31 October, BLAST Rivals Hong Kong on 15 November and the PGL Major Singapore on 13 December. When we added those four first prizes, they came to $1,700,000, or about half of FURIA’s total for the year. The Singapore title alone was worth $500,000 after FURIA beat NAVI in the final . They finished $991,798 behind Vitality.\n\nTeam Spirit earned most of their money from three titles. They won PGL Astana in May for $512,000, the Esports World Cup 2026 in August for $600,000, and BLAST Open Porto in September for $250,000. Those three wins add up to $1,362,000, about 49% of their total. Spirit also finished second in the BLAST Frequent Flyers Program, which paid them $451,613, and lost the BLAST Rivals Hong Kong final to FURIA in November.",
     "first_seen": "2026-12-16T18:47:42Z"
   },
   {
@@ -155,7 +366,7 @@
     "first_seen": "2026-12-16T18:47:42Z"
   },
   {
-    "title": "mONESY Ends 2026 With More EVPs than ZywOo and Molodoy",
+    "title": "m0NESY Ends 2026 With More EVPs Than ZywOo and molodoy",
     "source": "TalkEsport",
     "url": "https://www.talkesport.com/news/cs2/monesy-2026-evp-rankings/",
     "published": "2026-12-16T15:24:25Z",
@@ -168,7 +379,7 @@
       "color": "#f59e0b",
       "bg": "#382003"
     },
-    "content": "Touted as the best player in the world, Ilya ‘ m0NESY ’ Osipov has concluded the 2026 competitive season atop the EVP rankings, bagging more Exceptionally Valuable Player titles than any other player.\n\nThe Russian superstar has secured a highly impressive 8 EVP titles, establishing himself as one of the most dominant forces in tier-1 Counter-Strike throughout the 2026 season. Having won a major this year, m0NESY has outshone the likes of ZywOo, donk, and molodoy despite playing for a team that has failed to impress in most tournaments.\n\nm0NESY finishes 2026 with more EVPs than anyone else Most EVPs in 2026 m0NESY: 8 ropz: 6 ZywOo: 6 donk: 6 molodoy: 6 He also set the CS2 record for EVPs this year, passing ZywOo and sh1ro 45% on Polymarket that m0NESY is named HLTV Player of the Year 2026 … pic.twitter.com/lLaU3ubJLf\n\nExceptional consistency displayed throughout the season on an individual level has earned m0NESY a career-defining achievement. The numbers he put up across both halves of the season kept him in the conversation about being the best player in the world, and bagging the most EVPs will help build a strong case for him.\n\nThere are not enough fingers on a person’s hands to count the number of times m0NESY has carried Falcons through matches that otherwise could have easily gone sideways. Chart-topping performances from the Russian have kept his team competitive in most tournaments while the individuals on his team failed to find their footing.\n\nAs impressive as he was, Counter-Strike is a team game, and without the necessary support, a single player will find it next to impossible to push their team over the line, which has particularly stopped him from adding more titles to his name this season.",
+    "content": "Touted as the best player in the world, Ilya ‘ m0NESY ’ Osipov has concluded the 2026 competitive season atop the EVP rankings, bagging more Exceptionally Valuable Player titles than any other player.\n\nThe Russian superstar has secured a highly impressive 8 EVP titles, establishing himself as one of the most dominant forces in tier-1 Counter-Strike throughout the 2026 season. Having won a major this year, m0NESY has outshone the likes of ZywOo, donk, and molodoy despite playing for a team that has failed to impress in most tournaments.\n\nm0NESY finished the year with 8 EVPs, two more than ropz , ZywOo , donk and molodoy , who each ended 2026 on 6.\n\nm0NESY finishes 2026 with more EVPs than anyone else Most EVPs in 2026 m0NESY: 8 ropz: 6 ZywOo: 6 donk: 6 molodoy: 6 He also set the CS2 record for EVPs this year, passing ZywOo and sh1ro 45% on Polymarket that m0NESY is named HLTV Player of the Year 2026 … pic.twitter.com/lLaU3ubJLf\n\nExceptional consistency displayed throughout the season on an individual level has earned m0NESY a career-defining achievement. The numbers he put up across both halves of the season kept him in the conversation about being the best player in the world, and bagging the most EVPs will help build a strong case for him.\n\nThere are not enough fingers on a person’s hands to count the number of times m0NESY has carried Falcons through matches that otherwise could have easily gone sideways. Chart-topping performances from the Russian have kept his team competitive in most tournaments while the individuals on his team failed to find their footing.",
     "first_seen": "2026-12-16T18:47:42Z"
   },
   {
@@ -698,23 +909,6 @@
     "image": "https://media.esports.gg/uploads/2026/10/tft-patch-schedule-2026-1024x576.webp",
     "logo": null,
     "content": "Riot Games releases regular Teamfight Tactics (TFT) updates throughout the year. Below is the full TFT patch schedule for 2026, including the confirmed release dates.\n\nAbove is TFT’s full patch schedule for 2026. Patches typically drop on Wednesdays unless otherwise stated. These updates usually roll out with League of Legends ones, however, they do have a different naming convention.\n\nIn TFT’s case, the first number in a patch represents the set. The second number represents the patch. For example, TFT patch 19.2 means it’s TFT Set 19’s second patch.\n\nNote that TFT patch dates may change as well. Riot Games stated that they will let players know if an update gets delayed within 48 hours of its scheduled launch date.\n\nTeamfight Tactics News TFT Set 19 Prismatic Tour hits high note with musical traits and champions Esports.gg got to preview TFT Set 19, and it's a musical experience like no other. Here's what to expect in...\n\nTFT Sets 17, 18, and 19 release dates The TFT patch schedule indicates that players get to experience TFT Sets 17, 18, 19 this year. While TFT Set 17 arrived on April 15, TFT Set 18 became playable for everyone on Aug. 26. As for TFT Set 19, it released on Dec. 2.",
-    "first_seen": "2026-12-16T07:55:39Z"
-  },
-  {
-    "title": "Team USA end Day One of IESF 2026 with 2-0 records in Men's and Women's tournaments",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81067/team-usa-end-day-one-of-iesf-2026-with-2-0-records-in-mens-and-womens-tournaments",
-    "published": "2026-12-15T22:31:00Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "A great day for Team USA against some smaller teams.",
     "first_seen": "2026-12-16T07:55:39Z"
   },
   {
@@ -2591,47 +2785,6 @@
     "first_seen": "2026-12-13T12:44:48Z"
   },
   {
-    "title": "PUBG Mobile 2027 Esports Roadmap: PMGO, PMWC and PMGC Dates and What It Means for BGMI Teams",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/pubgm/pubg-mobile-2027-esports-roadmap-bgmi-slots/",
-    "published": "2026-12-13T09:27:27Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/pubg-mobile-esports-2027-roadmap.webp",
-    "logo": null,
-    "content": "Every December, the PUBG Mobile Global Championship doubles as the place where KRAFTON and Level Infinite set out the next competitive year. The final day of PMGC 2026 in Istanbul followed that pattern, with a producer talk and a 2027 esports announcement slotted in before the last six matches of the Grand Finals. The headline was a familiar four event calendar, and for Indian fans the bigger question is where BGMI teams fit into it.\n\nThe 2027 PUBG Mobile Esports roadmap, shown on the PMGC broadcast on 13 December 2026, lists four global events under the line “A full year of PUBG Mobile esports action”. PUBG Mobile Global Open (PMGO) Season 1 is set for May, the PUBG Mobile World Cup (PMWC) for summer, PMGO Season 2 for October and the PUBG Mobile Global Championship (PMGC) for December. The graphic does not name host cities or prize pools for any of the four events.\n\nThat missing detail matters, because the 2026 roadmap was far more specific when it was revealed a year ago, with a location and a prize pool attached to each stop. Slot allocations for India were also not part of the 2027 graphic, and KRAFTON India has not yet published its BGMI esports calendar for next year. Even so, the shape of the season is now clear, and it lines up closely with how 2026 worked.\n\nWhen we compared the new dates with this year’s calendar, the clearest change is at the start. The 2026 PMGO Season 1 main event was played in Jakarta from 2 to 7 June, so a May slot brings the first global event forward by roughly a month. PMGO Season 2 stays in October, and the PMWC remains a summer event, which in 2026 meant August at the Esports World Cup in Paris.\n\nPMGC also stays in December, where the 2026 Grand Finals ran from 11 to 13 December in Istanbul. The 2026 structure used both PMGO seasons to award PMGC points, with national championships feeding regional qualifiers and then the global opens, as set out in the official 2026 roadmap post . The 2027 graphic keeps the same four event spine, so a similar points race towards PMGC looks likely, although the full rules have not been published yet.\n\nBGMI runs as a separate version of the game for India, so Indian teams do not follow the standard PMGO route. In 2026, India instead received direct places at the two biggest events, with two invited slots at the PMWC and a dedicated PMGC slot, plus two more PMGC places on offer through the BMIC. That made up to five international places available to Indian teams across the year.",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "Valve Confirms New Counter-Strike 2 Content Is Coming in 2027",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/cs2/valve-cs2-updates-2027-confirmed/",
-    "published": "2026-12-13T06:19:10Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Valve has confirmed it is working on Counter-Strike 2 content for 2027, in a rare public reply from the game’s official account. “We are working on things that will release in 2027,” the CS2 account wrote on X early on 13 December. The message gave no details about what is coming, when in 2027 it will land, or how big the changes will be.\n\nThe reply was a response to 3kliksphilip, the long-running Counter-Strike YouTuber, who had asked his followers a pointed question the day before. “Should Valve promise more about the future of Counter-Strike? Would it make you want to play it more?” he wrote. Valve’s answer came on the eve of the PGL Singapore Major grand final, one of the biggest days on the competitive calendar.\n\nValve rarely talks about its plans for Counter-Strike in public, and it usually lets updates arrive without warning. That habit makes even a one-line reply unusual. It also means the community now knows that work for next year is under way, even if it knows nothing else. For a developer that often goes months without a public word, a short confirmation like this is enough to set off a wave of speculation.\n\nThe replies quickly filled with requests, from a new operation to fresh maps and more support for esports. NAVI’s snatchie was one of the professionals who answered. In a quote post of Valve’s message , he said he hoped for “a working anti-cheat” and some ideas on how to revive the tier two and tier three scene. Those two issues come up again and again whenever Valve says anything about the game’s future.\n\nAnti-cheat has been the loudest complaint since CS2 launched, and smaller teams have struggled as the top of the scene has grown more crowded. Other players asked Valve simply to communicate more often, or to share a roadmap. A popular news account argued that Valve should “release an operation in 2027, or don’t release anything at all”, reflecting how long it has been since the last full operation.\n\nSo far, none of those wishes has been confirmed by Valve. Its message does not say whether the work for 2027 includes an operation, anti-cheat changes, new maps or competitive features. Anything beyond “things that will release in 2027” is guesswork until Valve shares more.",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "FURIA beat NAVI 3-1 to win the PGL Major Singapore: the final day as it happened",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/pgl-major-singapore-2026-live-playoffs-day-4/",
-    "published": "2026-12-13T05:40:48Z",
-    "game": "cs2",
-    "category": "tournament",
-    "image": "https://pley.gg/app/uploads/2026/10/flag-il.png",
-    "logo": null,
-    "content": "FURIA won the PGL Major Singapore 2026, beating NAVI 3-1 in the grand final. Our report on the final is here. They took Dust2 13-5 and Ancient 13-7, lost Inferno 8-13 and closed it out 13-4 on Cache, with molodoy the standout player of the series. Earlier on Sunday 13 December, G2 beat THE ONE 2-1 in the third-place match . Our updates from the day are below, newest first.\n\nFollow the full schedule, bracket and results , read how NAVI beat G2 and FURIA beat THE ONE in the semi-finals, or see every Counter-Strike Major winner . Saturday’s semi-finals are in our day three live blog .\n\n16:05 CET, What the title is worth: FURIA take $500,000 and NAVI $170,000 as runners-up, so the final was worth $330,000. In the third-place match, G2 earned $100,000 and THE ONE $60,000. The Major has also reshaped Valve’s global ranking. With Singapore counted, FURIA move from third on 1,912 points to first on 1,995, 94 points clear of MOUZ. NAVI climb from 13th to fifth on 1,834. G2 go from 11th to seventh on 1,809, and THE ONE from 12th to tenth on 1,761. Valve publishes its next official ranking in January. With the Major over, the 2027 season is next: every event is in our CS2 tournament calendar .\n\n16:05 CET, FalleN’s third Major: This is FalleN’s third Major title, after Columbus and Cologne in 2016. There are 10 years and five months between his second and third, the longest wait between two Major wins by any player. His first Major final, in Columbus, was also against NAVI.\n\n16:03 CET, The round that won it: FURIA have shared the last round of the final on X, the one where FalleN’s double kill on Cache sealed the title.\n\nO ROUND QUE TORNOU O BRASIL CAMPEÃO MUNDIAL MAIS UMA VEZ pic.twitter.com/LzB97GQvq6",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
     "title": "‘Weaver’ Answer Today Shark to Tooth: December 13th 2026 Hints and Solution",
     "source": "Fortnite Insider",
     "url": "https://fortniteinsider.com/weaver-answer-today-shark-to-tooth-december-13th-2026-hints-and-solution/",
@@ -2642,110 +2795,6 @@
     "logo": null,
     "content": "Here is the answer to the Weaver puzzle today, shark to tooth, released on December 13th 2026, and some hints to help you solve it.\n\nWeaver is an online puzzle game where players are given two words and the aim of the game is to ‘weave’ your way from the first word to the second word. The way in which you do this is by entering a four-letter word, which only changes one letter from the starter word to get you closer to the bottom word.\n\nYou need to change one letter in each subsequent word to get to the end word, which could be done by changing one letter in the bottom word, making the optimal words four, but this may not be the case for all Weaver puzzles.\n\nDue to the nature of this game, there are multiple solutions as you can use different words. We will be showing you one of the solutions and will try to get the optimum amount of words as possible.\n\nThere are different ways in which you can tackle the puzzle as you could work from the bottom upwards instead to see if that helps you, but you will need to remember the words you choose in your head or write them down, so keep a pen and paper at hand if you would prefer to solve the puzzle like that.\n\nWe will also be giving you some hints for the puzzle first to help you to solve the puzzle as well as the answer at the bottom of the article.",
     "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "Overwatch x MapleStory collab features D.Va, Mercy, Genji, Kiriko, and more",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/overwatch/overwatch-x-maplestory-collab-features-d-va-mercy-genji-kiriko-and-more/",
-    "published": "2026-12-13T01:33:35Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/12/maplestory-overwatch-collab-article-by-esportsgg-image-via-nexon-overwatch-maplestory-skins-1024x576.webp",
-    "logo": null,
-    "content": "Blizzard Entertainment and Nexon have announced a new Overwatch x MapleStory collaboration. This collaboration is exclusive to players in Korea.\n\nDuring the 2026 MapleStory Winter Showcase event, Nexon announced the Overwatch x MapleStory collaboration. In Korean, the presenters talked about how MapleStory is remastering the Mechanic class and how players can expect a new event full of new cosmetics.\n\nThese new MapleStory customization options include Korean hero D.Va and her mech, Tokki, from Overwatch.\n\nThe presenters then noted that Overwatch has many heroes in addition to D.Va. That’s why players can also expect Phase 2 of the MapleStory x Overwatch event to feature heroes such as Juno, Jetpack Cat, Anran, Tracer, Kiriko, Reaper, Mercy, Genji, Winston, Reinhardt, and Wrecking Ball.\n\nWhile the D.Va Mechanic skin arrives in MapleStory on Dec. 17, Phase 2 of the Overwatch x MapleStory collaboration is slated for April 2027.\n\nThis isn’t Overwatch’s first region-exclusive collaboration. In the past, the franchise worked with Naraka Bladepoint to bring about the Wuchen Wuyang, Viper Ning Widowmaker, Yueshan Reaper, Shayol Wei Freja, and Feria Shen D.Va skins for players in China.",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "Lotus reforms with new quintet",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80949/lotus-reforms-with-new-quintet",
-    "published": "2026-12-13T01:07:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "The team will be playing in the new Brace For Impact league next year.",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "FRAG Miami 3 announced with an up to $25,000 prizepool!",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80948/frag-miami-3-announced-with-an-up-to-25000-prizepool",
-    "published": "2026-12-13T00:07:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "FRAG will head back to sunny Miami to start the year.",
-    "first_seen": "2026-12-13T12:44:48Z"
-  },
-  {
-    "title": "ESL Challenger League S52 NA Finals team list set",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80947/esl-challenger-league-s52-na-finals-team-list-set",
-    "published": "2026-12-12T23:41:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Chicken Coop are taking Overtake Sector's spot.",
-    "first_seen": "2026-12-12T23:53:37Z"
-  },
-  {
-    "title": "Beyond the trophies: Faker says esports journey with Razer and fans is filled with meaningful moments",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/interviews/esports/faker-interview-2026/",
-    "published": "2026-12-12T22:04:38Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/12/faker-interview-by-esportsgg-amy-chen-photo-via-amy-chen-esportsgg-faker-interview-razer-1024x576.webp",
-    "logo": null,
-    "content": "Razer and six-time World Champion Lee “Faker” Sang-hyeok recently announced the new Razer Faker Collection during the special Faker Fan Event in Singapore. After the event, the Unkillable Demon King himself sat down with esports.gg and other media for an interview about his esports journey, Razer partnership, and more. Read on for the full Faker interview.\n\nEsports.gg: Thinking about your esports journey, what is a particular moment or achievement that holds special meaning to you beyond the trophies?\n\nFaker: “For me, of course, winning a trophy is important, but to fans, it’s more about the process of practicing and time that we spend overseas and perhaps having a meal together. These are the memorable moments for me. So rather than just one particular moment, every single part of the preparation process is meaningful.”\n\nIn what aspect of being a League of Legends pro player do you think you’ve grown the most, and why?\n\nFaker: “I think I’ve developed ways to communicate with team members and the ability to solve problems together when they arise. I feel that I’ve also learned a lot on my own. And from a development perspective, I feel that I’ve been able to learn a lot about how to continuously manage and improve myself.”\n\nYou have been playing League of Legends for a long time, and the game has a lot of young and new players. How do you keep up with the pace?",
-    "first_seen": "2026-12-12T23:53:37Z"
-  },
-  {
-    "title": "Le calendrier Counter-Strike est-il devenu incontrôlable ?",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/news/le-calendrier-counter-strike-est-il-devenu-incontrolable-778458.shtm",
-    "published": "2026-12-12T19:00:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/12/Qs3mP5oyqHyp6ExODWb5r7-1024x683.jpg",
-    "logo": null,
-    "content": "Rarement la scène compétitive de Counter-Strike aura offert autant de rendez-vous à ses spectateurs. Entre les tournois organisés par ESL, BLAST, PGL ou encore Perfect World, les meilleures formations mondiales disposent désormais de nombreuses opportunités pour s’affronter tout au long de l’année. Une dynamique qui témoigne de la bonne santé du circuit compétitif de CS2, mais qui soulève également de nombreuses interrogations quant à sa capacité à maintenir un rythme aussi soutenu sur le long terme.\n\nAlors que la saison 2026 touche à sa fin avec le PGL Major de Singapour, les annonces se multiplient déjà concernant les compétitions de 2027, voire de 2028. Pour les organisations, la gestion du calendrier est devenue un véritable enjeu stratégique, entre la nécessité de conserver une position favorable au classement mondial, les ambitions sportives et la préservation de leurs joueurs. Car si l’ouverture du circuit a permis de diversifier considérablement l’offre compétitive, elle a également fait émerger de nouvelles problématiques.\n\nPour comprendre cette multiplication des compétitions, il faut revenir à la décision de Valve de mettre fin au système des ligues partenaires à compter de 2025. Pendant plusieurs années, les accords conclus entre certains organisateurs et les grandes structures permettaient à ces dernières de bénéficier d’un accès privilégié à de nombreux tournois. En imposant de nouvelles règles, l’éditeur américain a souhaité rétablir une forme d’équité sportive et favoriser l’émergence d’un circuit plus ouvert, dans lequel les invitations reposent principalement sur les performances des équipes.\n\nCette réforme a également rebattu les cartes entre les organisateurs. Si ESL et BLAST occupaient historiquement une place prépondérante dans le calendrier compétitif, PGL a considérablement renforcé sa présence sur le circuit, tandis que Perfect World, FISSURE, StarLadder ou encore Thunderpick participent également à cette diversification. Une concurrence bénéfique pour les joueurs et les organisations sur le plan financier, mais qui entraîne mécaniquement une multiplication des événements, parfois au détriment de la cohérence du calendrier.\n\nESL have officially revealed their Counter-Strike tournament calendar for 2027! IEM Kraków 2027 ESL Pro League Season 25 IEM USA 2027 IEM Brazil 2027 IEM Cologne 2027 ESL Event #6 (location TBA) IEM Beijing 2027 Which event are you looking forward to the… pic.twitter.com/snjQjLxe7q\n\nLa saison 2027 illustre parfaitement cette problématique. Dès le mois de janvier, le BLAST Bounty et le PGL Bucharest se chevaucheront, avant que les meilleures formations mondiales ne prennent la direction de la Pologne pour l’IEM Kraków. En mars, le BLAST Open de Singapour et le PGL Łódź se dérouleront également sur des périodes communes. Le constat est similaire pour la deuxième partie de saison, avec plusieurs compétitions internationales programmées simultanément au mois d’août, puis en septembre.",
-    "first_seen": "2026-12-12T23:53:37Z"
-  },
-  {
-    "title": "Media: luchov deal falls through as Legacy overstep, target off-limits 9z player",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/80938/media-luchov-deal-falls-through-as-legacy-overstep-target-off-limits-9z-player",
-    "published": "2026-12-12T18:11:00Z",
-    "game": "cs2",
-    "category": "rumor",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "",
-    "first_seen": "2026-12-12T23:53:37Z"
   },
   {
     "title": "How to get your Fortnite Wrapped 2026",
@@ -3087,23 +3136,6 @@
     "first_seen": "2026-12-09T16:14:03Z"
   },
   {
-    "title": "Fortnite Brings Back the Restart for Switching Rendering Modes After a Stability Issue",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/fortnite/fortnite-rendering-mode-switch-disabled-restart-directx-12/",
-    "published": "2026-12-08T14:14:28Z",
-    "game": "fortnite",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Fortnite Champion Series",
-      "tag": "FNCS",
-      "color": "#a855f7",
-      "bg": "#2e084d"
-    },
-    "content": "Epic Games has temporarily disabled the option to switch Fortnite’s rendering mode without restarting the game on PC, three days after adding it in the v44.00 Fortnite Infinite update. “To resolve a stability issue, we’ve temporarily disabled a new feature where rendering modes can be dynamically swapped,” the Fortnite Status account said on X on 8 December. Players who switch between DirectX 12 and Performance Mode in the Video settings will once again need to restart Fortnite before the change takes effect.\n\nEpic has not said what the stability issue was, how many players it affected or when the feature will return, only that it will share an update once the restart is no longer needed. Epic’s note only covers the rendering switch, so the other PC change in v44.00, which cut CPU usage when playing on DirectX 12, remains in the game. Even so, the reversal matters for PC players who had started using the live switch to compare the two modes, because several performance guides published after the update told them they no longer needed to restart.\n\nTo resolve a stability issue, we’ve temporarily disabled a new feature where rendering modes can be dynamically swapped. You will need to restart your game, as before, when switching between DirectX 12 and Performance Mode in the Video settings. We’ll share an update when…\n\nFortnite on PC offers two main rendering modes. DirectX 12 supports the game’s higher-end graphics features, while Performance Mode lowers visual quality to raise frame rates on weaker hardware. Until v44.00, changing between them meant closing and relaunching the game, and Epic’s v44.00 Fortnite Infinite update notes listed the live switch as one of the update’s PC improvements when it arrived on 5 December.\n\nEpic has since added a note to its fixes and improvements list for v44.00 , repeating that the feature is disabled while it fixes the stability problem. When we compared the two dates, the feature lasted three days in the live game before Epic pulled it. The same update also switched on Advanced Shader Delivery for some PC hardware, which provides prepared shader data so supported machines do less compiling during play, and Epic said more devices would follow. That feature is not affected by the rollback.\n\nOn PC, open Settings, go to the Video tab, find Rendering Mode under Display and choose either DirectX 12 or Performance, then apply the change. Fortnite will now ask you to restart, so close the game fully and launch it again for the new mode to load. If you are unsure which to use, Performance Mode is the safer pick for lower-end PCs and laptops, while DirectX 12 suits stronger systems where higher visual quality matters more than the last few frames.",
-    "first_seen": "2026-12-08T16:26:15Z"
-  },
-  {
     "title": "RLCS Club Kick-Off : la Karmine Corp, Vitality et Gentle Mates à l’assaut de Londres",
     "source": "E.SPORT.FR",
     "url": "https://e.sport.fr/news/rlcs-club-kick-off-la-karmine-corp-vitality-et-gentle-mates-a-lassaut-de-londres-778285.shtm",
@@ -3137,23 +3169,6 @@
     "image": "https://e.sport.fr/wp-content/uploads/2026/09/HSonp-AXIAAhex3-1024x683.jpg",
     "logo": null,
     "content": "Il y a encore quelques mois, imaginer zen et Vatira évoluer sous les mêmes couleurs relevait presque du fantasme pour les amateurs de Rocket League. Figures emblématiques de Team Vitality et de la Karmine Corp, les deux Français ont incarné pendant plusieurs années la rivalité entre les deux organisations, se disputant régulièrement les sommets de la scène européenne. Leur association, complétée par la présence d’Atow, constitue désormais la réalité d’un projet particulièrement ambitieux porté par Gentle Mates.\n\nDéjà double vainqueur de Major depuis son arrivée sur Rocket League, le club fondé par Squeezie, Brawks et Gotaga a franchi un nouveau cap dans son développement. En réunissant trois des joueurs les plus talentueux de leur génération, Gentle Mates ne cherche plus simplement à s’imposer parmi les meilleures équipes de la planète. La structure française dispose désormais des armes pour ambitionner de construire une véritable dynastie, à l’image des plus grandes formations de l’histoire de la discipline.\n\nLe pari réalisé par Gentle Mates est d’autant plus spectaculaire que l’organisation disposait déjà d’un effectif compétitif. Le trio composé d’archie, nass et Oski avait notamment remporté le Major de Boston en février 2026, en dominant Vitality (4-2) en finale. Malgré une deuxième partie de saison moins convaincante, cette formation avait démontré sa capacité à rivaliser avec les meilleures équipes du monde. En décidant de renouveler intégralement son effectif, Gentle Mates a donc pris le risque de démanteler une équipe capable de remporter des titres internationaux pour construire un projet au potentiel encore supérieur.\n\nLa particularité de ce mercato réside également dans la volonté des trois joueurs d’évoluer ensemble. Comme l’a notamment expliqué zen dans un entretien accordé à Sheep Esports , le trio était convoité par Gentle Mates, Vitality et la Karmine Corp. Le choix de rejoindre M8 ne relevait donc pas uniquement d’une stratégie de recrutement particulièrement ambitieuse de la part de l’organisation, mais aussi d’une volonté commune des joueurs. Pour zen, qui avait découvert Rocket League grâce aux vidéos de Squeezie, rejoindre Gentle Mates représentait également un choix symbolique. Les trois joueurs ont ainsi décidé de tourner la page de leurs précédentes aventures pour tenter d’écrire ensemble le prochain chapitre de l’histoire de la discipline.\n\nDifficile d’évoquer le potentiel de cette équipe sans revenir sur l’ascension fulgurante d’Alexis « zen » Bernier. Dès ses débuts dans les RLCS en 2023, le Français avait bouleversé la hiérarchie mondiale en remportant les trois régionaux européens du Spring Split, le Major de Boston puis les championnats du monde à Düsseldorf, aux côtés d’Alpha54 et de Radosin. Cinq compétitions, cinq titres : une entrée en matière sans précédent dans l’ère moderne de Rocket League. Si les saisons suivantes n’ont pas été aussi fructueuses sur le plan collectif, zen est resté une référence individuelle, capable de faire basculer une rencontre par sa créativité, sa maîtrise mécanique et sa lecture du jeu.\n\nDe son côté, Axel « Vatira » Touret s’est imposé comme l’un des joueurs les plus accomplis de l’histoire du circuit. Révélé sous les couleurs de Team Queso, puis vainqueur du Spring Major 2022 avec Moist Esports, le Français a poursuivi son ascension à la Karmine Corp, multipliant les succès internationaux sans toutefois parvenir à décrocher le titre mondial en 3v3. À leurs côtés, Tristan « Atow » Soyez est peut-être le moins médiatisé des trois, mais certainement pas le moins important. Révélé chez Team Liquid, le Belge a franchi un nouveau cap à la Karmine Corp, où il évoluait aux côtés de Vatira depuis la saison 2024. Son agressivité, sa vitesse d’exécution et sa capacité à perturber les rotations adverses font de lui bien plus qu’un simple complément aux deux stars françaises.",
-    "first_seen": "2026-12-08T04:09:16Z"
-  },
-  {
-    "title": "Fortnite Winterfest 2026: Countdown, leaks, and what to expect",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/fortnite/when-is-fortnite-winterfest-2026/",
-    "published": "2026-12-07T17:13:58Z",
-    "game": "fortnite",
-    "category": "rumor",
-    "image": "",
-    "logo": {
-      "title": "Fortnite Champion Series",
-      "tag": "FNCS",
-      "color": "#a855f7",
-      "bg": "#2e084d"
-    },
-    "content": "Fortnite’s annual holiday celebration is quickly approaching after the release of Infinite: Season 1. Many reports indicate that Fortnite Winterfest 2026 will begin on Thursday, Dec. 17, and will last roughly three weeks.\n\nThis article outlines everything we know about this year’s Winterfest, including collabs, skins, and more!\n\nAll indications point to Fortnite Winterfest 2026 beginning on Thursday, Dec. 17 . This information comes directly from various leakers within the scene. For reference, Winterfest 2025 began on Dec. 18, so this timing would make sense.\n\nThe leaks allege that the 2026 event will run from Dec. 17 through Jan. 7, giving players three weeks to open presents and enjoy the annual holiday festivities in-game.\n\nWINTERFEST 2026 GIFTS‼️🔥 - 2 Skins - 2 Backblings - 2 Pickaxes - 1 Contrail - 3 Sprays - 1 Emoticon Some of these should be collabs from what I’m aware & theres 2-3 missing (emote/glider likely)! pic.twitter.com/8QA3Cltkbg\n\nThe Winterfest Cabin will likely return for this year's event, according to leaker Loolo. According to the post, the free cosmetics that will be available as presents will be as follows:",
     "first_seen": "2026-12-08T04:09:16Z"
   },
   {
