@@ -1,5 +1,242 @@
 [
   {
+    "title": "NVIDIA App Bug Blamed for High CPU Usage and 7TB of Writes in Under Two Months",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/gaming/nvidia-app-bug-high-cpu-usage-ssd-writes/",
+    "published": "2026-12-23T16:31:17Z",
+    "game": "val",
+    "category": "news",
+    "image": "https://www.talkesport.com/wp-content/uploads/nvidia-overlay-ugctracker-forum-post.webp",
+    "logo": null,
+    "content": "PC gamers have spent recent weeks worrying about what their graphics software does to their drives. In November, a GeForce driver fault was found writing up to 30GB an hour to system drives while PCs sat idle, and it took NVIDIA a hotfix and a full driver release to deal with it. Storage is already under pressure from the games themselves, with Final Fantasy VII Revelation asking for a 250GB SSD. Now a second NVIDIA program is under suspicion, and this time the trigger may be something as ordinary as taking a screenshot.\n\nA GeForce Forums user called JohnB1911 says an NVIDIA App bug makes the NVIDIA Overlay rebuild its entire screenshot gallery index when it starts. On a gallery of about 27,000 files, one rebuild took around 40 minutes and kept the processor busy throughout. Windows usage records on the same PC show the overlay wrote 6,971GB between 28 October and 18 December, according to the first of two forum threads . That is almost 7TB in 52 days, or about 134GB a day.\n\nThe detailed evidence so far comes from one heavily used PC, and NVIDIA has not publicly confirmed the fault. The 7TB figure also counts what the software asked Windows to write, which is far more than what reached the SSD. Even so, the report comes with log entries, timestamps and steps that other users can repeat. Anyone who takes a lot of screenshots with the overlay has good reason to check their own PC.\n\nThe overlay keeps a list of captures in a file called UGCTracker.json, along with a checksum of the gallery folder. A checksum is a short number that changes when the contents of a folder change. When the overlay starts, it compares the saved number with a fresh one. If the two differ, it assumes the gallery has changed and indexes every file again.\n\nJohnB1911 says the saved number is often wrong straight after a screenshot. The overlay calculates it twice, about 0.4 seconds apart, and stores the first result before the folder has settled. In one session, 37 of 41 HDR screenshots produced two different values, a failure rate of about 90 per cent. Deleting a file while the overlay was running caused the same mismatch, while video recordings did not, according to the follow up thread on the cause .\n\nThe rebuild itself is wasteful too. UGCTracker.json is only about 5.3MB, but the overlay appears to rewrite the whole file after each item instead of saving once at the end. A 10 minute trace recorded 20.7GB of writes to that single file, equal to roughly 3,900 full copies. Closing the overlay or shutting down before the job finishes makes it start again at the next launch, and the user saw no notification that it was running.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Microsoft’s 2026 Outage Ledger: 15 Major Failures, 186 Hours, and What AI Had to Do With It",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/tech/microsoft-outages-2026-azure-xbox-microsoft-365-ledger/",
+    "published": "2026-12-23T15:23:43Z",
+    "game": "val",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Microsoft had 15 major outages across Azure, Microsoft 365 and Xbox in 2026, adding up to 186.2 hours of customer impact. That is roughly 7.8 days of something important at Microsoft being broken, spread across a year that ended with Xbox players locked out three days before Christmas.\n\nThe headline count, though, is not the story. Azure published 11 post-incident reviews for broad incidents in 2026, fewer than in 2023, 2024 or 2025. Its total hours of impact also sit inside the range of the last four years. Azure did not fail more often this year. What changed is how it failed, and which services failed with it.\n\nEvery figure in this report comes from Microsoft’s own words. For Azure, that means the impact windows and root causes in each PIR. For Microsoft 365 and Xbox, it means the company’s status posts, its incident reports and statements from Xbox chief technology officer Scott Van Vliet.\n\nStrip the 15 incidents down to their stated causes and a pattern appears quickly. Eleven began with something Microsoft itself shipped, configured or ran. Only two were physical, a failed transformer in West US in February and a thunderstorm over West US 2 in May.\n\nThe February 2 incident is a good example. A remediation workflow meant to disable anonymous access on Microsoft-managed storage accounts hit the wrong targets because of “a data synchronization problem in the targeting logic”, according to PIR FNJ8-VQZ. Those accounts held VM extension packages, so deployments and scaling failed across multiple regions for about 6.5 hours.\n\nJuly brought the starkest case of automation turning on its owner. An automated break-fix job on one optical device in West US was processed “without human engagement or triage”, because single-device repairs are expected to be harmless. A defect in Microsoft’s blast radius analysis system then widened the job to every optical device leaving a datacenter, and routes were withdrawn from all of them at once.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "OnMobile Launches ONMO+ in Spain at €59.99 as a PS5 There Costs €649.99",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/business/onmo-plus-spain-launch-price-cloud-gaming-onmobile/",
+    "published": "2026-12-23T15:18:41Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "OnMobile Global has launched ONMO+, its cloud gaming service, in Spain, with a €59.99 bundle that it says turns any compatible screen into a console.\n\nThe bundle includes the ONMO+ Pro Controller, three months of access to a catalogue of more than 100 cloud games and the option to stream compatible Steam games that players already own. Games run on OnMobile’s servers, so there is nothing to download or install, and the company says there is no monthly limit on playing time.\n\nSpain is ONMO+’s second market. OnMobile launched it in India on Flipkart on 26 June at ₹4,999, its first product sold directly to players after 25 years of selling services to telecom operators. The Spanish launch lands while a PS5 there costs €649.99 after Sony’s April price rise.\n\nThe €59.99 price includes VAT and is a special launch price. The catalogue, called the Essential Pass, includes MotoGP 24, The Forgotten City, Styx: Master of Shadows, Vampire: The Masquerade Swansong, Fort Solis and Art of Rally, along with two games made in Spain, Youtubers Life and Arise: A Simple Story.\n\nA second feature, Install & Play, links a Steam account so players can stream compatible games from their own library. Those games are not part of the bundle and have to be bought on Steam, and neither the press release nor the ONMO+ site lists which titles work. After the free three months, the service costs €4.99 a month with no commitment, according to the ONMO+ Spain site , which puts the first year at €104.90 including the controller and later years at €59.88. Players who do not subscribe after three months are not charged.\n\nGames stream at 1080p and 60 frames per second from servers with AMD graphics cards. ONMO+ runs on Samsung and LG TVs from 2022 onwards, Android TV, Google TV and Fire TV 4K, and in a web browser on computers, tablets and phones, with progress carried across devices.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Did NAVI Hire a Psychologist for Its Players Because of S1mple?",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/cs2/s1mple-navi-psychologist-perfecto/",
+    "published": "2026-12-23T15:09:21Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Natus Vincere",
+      "tag": "NAVI",
+      "color": "#facc15",
+      "bg": "#3b3002"
+    },
+    "content": "Arguably the best Counter-Strike player of all time, Oleksandr “s1mple” Kostyliev has come under scrutiny after former teammate Ilya “ Perfecto ” Zalutskiy leveled a shocking allegation.\n\nAccording to a recent anecdote shared by Perfecto, Natus Vincere were forced to bring a psychologist onto the team not to help players mitigate the emotional demands of playing at the highest level, but to cope with the demanding presence of s1mple. While top esports organisations are known to hire psychologists to help players get over their mental blocks, this revelation sheds light on a different role for psychologists in esports teams.\n\nPerfecto shared the story on why NAVI signed a psychologist: \"NAVI hired a psychologist. Do you understand why? Because of who? Anyways, the funniest thing about it is, he wasn't hired for s1mple, he was hired for the players, so they could learn to react correctly\". pic.twitter.com/CSKmrZ1aLI\n\nGoes without saying that s1mple is the face of NAVI and reigned over Counter-Strike as the best player in the world for the longest time. During his tenure with NAVI and earlier with Team Liquid, the Ukrainian AWPer developed a reputation for being an extremely passionate and outspoken competitor, something that players would find hard to accommodate in teams.\n\n“NAVI hired a psychologist. Do you understand why? Because of who? Anyways, the funniest thing about it is, he wasn’t hired for s1mple . He was hired for the players, so they could learn to react correctly,” said Perfecto.\n\nPerfecto clarified that the psychologist was hired not for s1mple, but to let players understand how to deal with him and “learn to react correctly” to his overbearing attitude during matches. Not only does this shift the perspective on the internal workings of NAVI as an organisation, but s1mple’s reputation takes yet another hit.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Hollow Knight Silksong Steelslayer DLC Confirmed for 2027",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/hollow-knight-silksong-steelslayer-dlc/",
+    "published": "2026-12-23T14:20:05Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Less than two weeks after the release of Sea of Sorrow , Team Cherry has unveiled yet another DLC coming to Hollow Knight Silksong, set to arrive next year.\n\nTeam Cherry holiday sign-off! Revealing Hollow Knight: Silksong – Steelslayer, Sea of Sorrow Soundtrack released on YouTube, and more! https://t.co/0eOliWd10t pic.twitter.com/i8HJfjS487\n\nThe upcoming Silksong DLC, named Steelslayer , will be introduced at some point in 2027. The free DLC will pit you against a trio of deadly assassins led by Steel Assassin Sharpe, a character with an interesting history outside the game. Sharpe was originally dreamed up by Kickstarter backer Jaspal Boodram, and acts as a nice reminder of the community support that helped shape the world of Hollow Knight.\n\nAs confirmed by the devs, fans can expect to see new boss battles, additional tools for Hornet’s arsenal, and fresh music from composer Christopher Larkin.\n\nFor a game that’s already famous for its demanding boss fights, the focus on lethal new encounters suggests that players might be in for a thrill. The “new tools” could also encourage players to rethink their favorite strategies and return to combat with a different approach.\n\nNot much else regarding the new Hollow Knight Silksong expansion has been confirmed by Team Cherry at the time of writing. The studio has not given an exact release date, and details about new areas, the story, the combat, and the number of bosses are still scarce. Given how quietly the studio operated during the long wait for Silksong itself, patience may once again be a useful skill.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Is FalleN an overrated IGL?",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/is-fallen-an-overrated-igl/",
+    "published": "2026-12-23T13:48:55Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "FalleN remains behind in both consistency and peak as an IGL compared to the other greats, but has a golden chance to catch up in 2027.\n\nGabriel ‘FalleN’ Toledo is one of the most legendary captains in Counter-Strike history. With a career spanning all the way from 2003 as a star player in Brazil to captaincy of FURIA in the present of CS2, he has established himself as the most resilient mind in the game when it comes to the Majors.\n\nThis year, he achieved a record that no CS leader may ever supercede, winning the most recent Major trophy 10 years after his first – from MLG Columbus 2016 to PGL Singapore 2026.\n\nStill, embroiled in the euphoria of an epic Major win, swathes of passionate fans from Brazil and elsewhere strive to enrobe FalleN with the status of the greatest captain ever, however, sometimes hard facts are needed to cut through that passion.\n\nHere at Pley, we strive to provide a facts-based analysis to cut through the noise, however, we are aware of our limitations. This comparison with the other greatest captains in CS will not include consideration of CS 1.6 or Source, being outside the scope of our historical knowledge.\n\nThis analysis will feature a single criterion: “How many trophies has each legendary captain won each year?”",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Denuvo Removed From Resident Evil Requiem PC After 10 Months",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/resident-evil-requiem-denuvo-removed/",
+    "published": "2026-12-23T13:27:14Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Resident Evil Requiem’s Denuvo protection is now gone from the PC version. The change comes about 10 months after the survival horror game launched on February 27, 2026 . Capcom has not officially confirmed the removal so far. Players who avoided the game because of the anti-tamper software may now want to take another look.\n\nHere is what changed, when the game was cracked, how it ran at launch, and what content is coming next.\n\nCapcom appears to have dropped Denuvo through a small update that PC players noticed this week. The publisher’s official confirmation is still awaited.\n\nDenuvo is anti-tamper software that aims to stop piracy. Resident Evil Requiem used it from launch day.\n\nSome players refuse to buy games that include it. For them, this update removes that barrier on Resident Evil Requiem PC .\n\nThe protection had already been broken months before this update. A hacker known as voices38 cracked the game on April 10, 2026.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Deadlock’s “asbestos-induced” Christmas update adds 67 new items",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/guides/deadlock/deadlock-christmas-update-67-items/",
+    "published": "2026-12-23T13:10:36Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/deadlock-christmas-2026-items-0.webp",
+    "logo": null,
+    "content": "Deadlock turned its version of mid-1900s New York into a snow-laden city. With a week left in 2026, they dropped another bombshell on players: a massive update that revives the Broker and adds 67 new items.\n\nThe Christmas update for Deadlock that went live on Dec. 23, 2026 , adds 67 new items and brings back the Broker. These changes are temporary and will only last “a few days,” but are available in both Standard and Ranked queues.\n\nDuring this event, players can have five active items , up from the usual four.\n\nThe most recent major update, City Never Sleeps , added six new heroes to the roster. The community speculates that some of the item effects in the Christmas update might be reused or recycled in the upcoming Item Update .\n\nThe Christmas update dropped unceremoniously on Deadlock players, and the outrageous effects of the items were an even bigger surprise. When asked by a community member what the team “smoked to come up with these items,” Valve developer Yoshi jokingly replied, “ asbestos .”\n\nThe Broker becomes active at 7:00 , then every seven minutes after that . Tier 1 to Tier 4 items become available depending on game time:",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "BGMI Air Zomato Delivery Bags Bring Supply Crates to Delhi, Ahmedabad, Lucknow and Kanpur",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/mobile-gaming/bgmi/bgmi-air-zomato-delivery-bags-supply-crates/",
+    "published": "2026-12-23T12:29:54Z",
+    "game": "val",
+    "category": "news",
+    "image": "https://www.talkesport.com/wp-content/uploads/bgmi-air-zomato-delivery-bag.webp",
+    "logo": null,
+    "content": "A red crate with a blue cover means one thing to anyone who has played Battlegrounds Mobile India. It falls from a plane, sends up smoke and usually starts a fight over the best weapons on the map. KRAFTON India has now put that crate on the back of food delivery bikes, two weeks after launching the lighter version of its biggest game. The idea is simple enough for a non player to follow, because the box on the bike looks like the box in the game.\n\nKRAFTON India has partnered with Zomato for a 30 day campaign that began on 21 December. Zomato delivery partners will carry 3,000 BGMI Air bags designed after the game’s supply crates. Delhi NCR and Ahmedabad get 1,000 bags each, while Lucknow and Kanpur get 500 each. Every bag has a QR code that leads to the BGMI Air download.\n\nThe bags will travel through neighbourhoods, colleges, markets and business districts as part of normal food orders. Two of every three bags are in Delhi NCR and Ahmedabad, with the remaining third split equally between Lucknow and Kanpur. Counting 21 December as the first day, the 30 day run ends on 19 January 2027. That works out to 90,000 bag days if every bag stays in use throughout the campaign.\n\nThe bags do not all carry the same line. The one in KRAFTON’s press photo reads “Zone ma aavi jao”, which is Gujarati for “come into the zone” and a nod to the shrinking play area in every match. The release does not say where the photo was taken, but the language points to Ahmedabad. Another version, seen in the campaign film, says “#4 reporting for duty”, which reads like a nod to the fourth member of a squad.\n\nSrinjoy Das, Director of Marketing and BGMI Product Management at KRAFTON India, called supply crates “one of the most recognisable sights in the game”. He said BGMI Air was built so that more people can play BGMI, “whatever phone they carry”. Bengaluru, Mumbai and Hyderabad are not on the list of campaign cities. The release does not mention any plan to add more.\n\nThe campaign surfaced online before the press release did. Zomato’s delivery partner account and BGMI Air shared a joint Instagram reel on 18 December, three days before the bags officially went out. In the film, a crew pushes a crate through a cargo plane, and it later lands under a parachute with red smoke rising from it. A Zomato rider then leaves with the crate on his back, on a bike with the number plate ZOM 100.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Sony Sends Security Warning to All PS5 Players",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/news/playstation-security-warning-ps5-passkey/",
+    "published": "2026-12-23T12:29:39Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "PlayStation security warning messages reached users by email and the PlayStation App on December 22, as concern grows over account thefts. Sony is asking players to set up a passkey and watch out for scams. The alert came days after YouTuber SpawnPoiint said someone hijacked his account despite 2-factor authentication (2FA) and a passkey. Reports link the problem to social engineering involving PlayStation Support.\n\nHere is what Sony advised, what happened to SpawnPoiint, and how to add a passkey to your account.\n\nThe message carries the title “Review Your PlayStation Account Security Settings”. It mainly asks you to enable a passkey, even if you already use one.\n\nA passkey replaces your password. You usually unlock it with your face, fingerprint, or device PIN.\n\nSocial engineering means tricking a person instead of breaking into a system. In these cases, attackers reportedly contact Sony’s customer support and use an old purchase’s transaction ID to pose as the owner.\n\nReports suggest that a passkey gives no extra protection here because the method gets around other security measures .",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Total Gaming Joins MC Stan Trend, Puts His Booyah Awards Trophy in a Toilet",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/mobile-gaming/free-fire-max/total-gaming-mc-stan-trend-booyah-awards-trophy/",
+    "published": "2026-12-23T11:52:11Z",
+    "game": "val",
+    "category": "official",
+    "image": "https://www.talkesport.com/wp-content/uploads/total-gaming-toilet-trophy-instagram-story.webp",
+    "logo": null,
+    "content": "MC Stan’s Bigg Boss 16 trophy is one of the most talked about prizes in Indian entertainment this week, and the reason is where he put it. The Pune rapper shared an Instagram Story on 22 December that showed the trophy sitting inside a toilet, two days after Salman Khan told Bigg Boss 20 winner Yung DSA that he had outdone him. Creators began copying the photo within hours. The joke has now reached Indian gaming through Ajay “Ajjubhai”, the man behind Total Gaming and one of the biggest names Free Fire has produced in the country.\n\nTotal Gaming joined the MC Stan trend in the early hours of 23 December, posting a photo of his Free Fire MAX Booyah Awards trophy inside a toilet bowl. The Story went up on his Instagram account . He set it to MC Stan’s song Shana Bann and wrote “STANNY INKI”. Those two words are the start of a line that MC Stan’s fans know from his tracks.\n\nAjjubhai has not said why he posted it, and nothing in the Story mentions Garena, Salman Khan or Bigg Boss. Some Instagram users have also asked whether the photo was made with AI, which he has not addressed. Even so, the choice of prop stands out.\n\n“Stanny” is MC Stan’s nickname for himself, and “Stanny inki” opens a vocal tag heard on songs such as Kal Hai Mera Show and How To Hate. The full line is a Hindi abuse, and Total Gaming stopped after the first two words. Fans of the rapper have been using the same phrase in comments and edits for years. Paired with a Stan song and the toilet photo, it made the reference hard to miss for anyone who had seen the original Story.\n\nMC Stan’s name has crossed into Indian gaming before. In March 2025, a leak pointed to an MC Stan voice pack for BGMI, although KRAFTON had not confirmed it at the time. This week’s crossover came from the creators themselves.\n\nAjjubhai has at least two trophies that fit the photo. Total Gaming won Creator of the Year at the Booyah Awards in Kolkata on 7 June 2025, then took Voice of the Community at the Booyah Awards 2026 on 6 June. Garena used the same design at both shows, with gold and purple crystal wings, a white emblem and a black stand. The angle of the Story does not show an award name, so the year of the trophy remains unclear.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "9z close in on ivz and dav1deuS",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/9z-close-in-on-ivz-and-dav1deus/",
+    "published": "2026-12-23T11:32:22Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-uy.png",
+    "logo": null,
+    "content": "ShindeN’s AWPer beat 9z in a final on the weekend before the news.\n\n9z have agreed to buy AWPer Ivan “ivz” Quintana from ShindeN, Dust2 Brasil reported on 22 December, after Argentinian journalist Federico “infocsarg” Diaz had the story first. David “dav1deuS” Tapia is also set to return from Fluxo . The club have not announced either player.\n\n🇦🇷💣 IVZ SERÁ EL AWPER DE 9Z EN 2027. Según fuentes la violeta ya tiene definido quien será su quinto jugador para buscar la clasificación al MAJOR de Buenos Aires. 9z 2027 si todas las informaciones se confirman: 🇦🇷 luchov 🇦🇷 ivz 🇺🇾 dgt 🇺🇾 max 🇨🇱 dav1deuS 🇧🇷 bit (c) pic.twitter.com/kr0jhJwHq5\n\nivz would fill the role Ignacio “meyern” Meyer had until he was benched in November. Allan “history” Lawrenz covered it at the Major and left on 21 December . Against top 50 teams in 2026, ivz averaged 71.2 ADR and 0.66 kills per round over 54 maps. meyern had 60.1 ADR and 0.59 kills over 165 maps at the same level.\n\nThe 23-year-old played for 9z’s academy before he joined ShindeN in 2024. 9z wanted him for the PGL Major Singapore too, but the talks ended without a deal, infocsarg wrote in November. On 19 and 20 December ShindeN beat 9z twice at the Punto Gamers Cup in Buenos Aires, 2-0 in the upper bracket final and 2-1 in the grand final.\n\ndav1deuS was at 9z from January 2022 to October 2023 and played the club’s first Major with max and dgt. HUASOPEEK took his place back then. Now dav1deuS would replace HUASOPEEK, who is expected to join Legacy.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "FURIA second only to T1 in esports watch hours in 2026",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/furia-second-only-to-t1-in-esports-watch-hours-in-2026/",
+    "published": "2026-12-23T11:32:19Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "T1 Esports",
+      "tag": "T1",
+      "color": "#e11d48",
+      "bg": "#3b0511"
+    },
+    "content": "The Major champions were not even in the top 10 a year ago.\n\nFURIA’s Counter-Strike team were watched for 110.7 million hours in 2026, more than any other team in the game, according to Esports Charts’ ranking of the year . Only T1’s League of Legends team, with Lee “Faker” Sang-hyeok, finished higher on 147.1 million. No other team in any esport passed 100 million.\n\nHours watched is the total time viewers spent on a team’s matches, so playing often helps. FURIA played 95 matches, the most of anyone in the top 10, in a year where they also played more big-event maps than any other team .\n\nThe figures leave out Chinese streaming platforms and battle royale games.\n\n🏆 Most-watched esports teams of 2026 by Hours Watched 🥇 @T1LoL 🥈 @FURIA 🥉 Team_Spirit 4. @GenG_KR 5. @HLEofficial 6. @FalconsEsport 7. @natusvincere 8. @onic_esports 9. @AlterEgo_IDN 10. @TeamVitality Full breakdown with @AtkGear 👇 https://t.co/VWir8f3niC pic.twitter.com/Cv0ouiZBwA\n\nNearly a third of FURIA’s total came from the IEM Cologne Major and the PGL Major Singapore. They reached the final of both, losing 3-0 to Team Falcons in June and beating NAVI 3-1 on 13 December. The second of those finals peaked at 2.32 million viewers .",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Ninjas in Pyjamas et Oh My God quittent la LPL",
+    "source": "E.SPORT.FR",
+    "url": "https://e.sport.fr/news/ninjas-in-pyjamas-et-oh-my-god-quittent-la-lpl-778950.shtm",
+    "published": "2026-12-23T11:00:00Z",
+    "game": "lol",
+    "category": "official",
+    "image": "https://e.sport.fr/wp-content/uploads/2023/01/lplfinal-1024x576.jpg",
+    "logo": null,
+    "content": "Deux jours après la clôture du mercato chinois, la LPL vient d’enregistrer deux nouveaux départs. Oh My God et Ninjas in Pyjamas ont officialisé ce mercredi la suspension de leur participation au championnat chinois. Les deux organisations évoquent des ajustements internes, sans pour autant annoncer un retrait définitif de la scène compétitive de League of Legends.\n\nCes annonces s’inscrivent dans une tendance particulièrement préoccupante pour la LPL. Après le départ de Rare Atom fin 2024, puis ceux de FunPlus Phoenix et Royal Never Give Up fin 2025, le championnat chinois a perdu cinq organisations en l’espace de trois intersaisons. Autrefois composé de dix-sept équipes, il ne compte désormais plus que douze formations permanentes actives à l’approche de la saison 2027.\n\nDu côté de Ninjas in Pyjamas, cette décision confirme les rumeurs qui circulaient depuis plusieurs semaines. La structure avait déjà libéré l’ensemble de son effectif et son entraîneur principal fin novembre, tandis que Shenzhen avait disparu de la liste des villes hôtes de la LPL pour 2027. Dans un contexte de difficultés financières pour sa maison mère, NIP Group, l’organisation réoriente progressivement ses investissements vers d’autres activités, notamment le minage de Bitcoin. Sur le plan sportif, NIP avait terminé le dernier split de la saison 2026 à la cinquième-sixième place.\n\nLe retrait d’Oh My God revêt quant à lui une dimension particulièrement symbolique. Présente sur la scène compétitive chinoise depuis 2012, l’organisation traverse depuis plusieurs années une période difficile. Dernière de son groupe lors du deuxième split de la saison 2026, OMG avait été privée de participation au troisième segment du championnat en vertu du règlement de la LPL. Le club n’a ainsi plus disputé le moindre match officiel depuis le mois de mai.\n\nMalgré ces deux départs, la LPL pourrait conserver un championnat à quatorze équipes grâce à l’introduction de deux places temporaires, renouvelables chaque année. XLG Esports et Trace Esports, deux organisations déjà présentes sur la scène chinoise de VALORANT, seraient notamment pressenties pour intégrer la compétition. La seconde a d’ailleurs officialisé la création de sa section League of Legends le 5 décembre dernier et déjà dévoilé son effectif.\n\nLa ligue chinoise s’apprête également à revoir son format pour 2027, avec l’introduction d’une LPL League Cup qualificative pour le First Stand et ouverte aux formations semi-professionnelles et amateurs, avant le retour des Spring et Summer Splits. Si ces changements pourraient favoriser l’émergence de nouvelles structures, la disparition progressive d’organisations historiques soulève de nombreuses interrogations sur la santé économique du championnat chinois, pourtant de retour au sommet de League of Legends sur le plan international.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "Jonathan accused of “ringing” in CEGC 2026, Skyesports CEO Seeks Answers From Gladiators",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/mobile-gaming/bgmi/jonathan-ringing-cegc-2026-skyesports-gladiators/",
+    "published": "2026-12-23T10:51:18Z",
+    "game": "val",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "VALORANT Champions Tour",
+      "tag": "VCT",
+      "color": "#ff4655",
+      "bg": "#3d0a14"
+    },
+    "content": "Skyesports has formally asked Gladiators Esports to explain claims that Jonathan Amaral played on a teammate’s account during the Chennai Esports Global Championship (CEGC) 2026 , a practice the Indian BGMI scene calls “ringing”.\n\nThe claim was made by the esports news account letsgrowesports, and the tournament’s own rulebook sets disqualification as the penalty if it is proven. Jonathan, Gladiators Esports and Team Apex Gaming have not commented publicly on the allegation.\n\nOn 23 December, letsgrowesports wrote on X that “Jonathan’s recent montage did show him playing in DeltaPG’s id. So ringing did happen during #CEGC2026”. Alongside the claim, it shared a frame from that montage, and the kill feed in it shows a knock credited to “GDRxDeltaPG”, the in-game name of Gladiators assaulter Parth “DeltaPG” Garg.\n\nJonathan's recent montage did show him playing in DeltaPG's id. So ringing did happen during #CEGC2026 https://t.co/R1rppQlM04 pic.twitter.com/79QAgr4dDZ\n\nThe account had raised the same issue a fortnight earlier. On 9 December, during the CEGC 2026 Grand Finals, it posted that Jonathan “did not play in the tournament” and that Gladiators had reportedly asked the organisers whether he could, but were not permitted. In the same post, it claimed that Destro’s account “had already been renamed to Delta PG to allow Jonathan to play on it.”\n\nJonathan was not a Gladiators player during CEGC 2026. He is the founder of Team Apex Gaming, and he only joined this group of players when his organisation signed the full Gladiators BGMI roster on 14 December , a day after CEGC ended. That signing put Jonathan in the five as an assaulter, with DeltaPG alongside him and Ammar “Destro” Khan moving into a mentor role.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
+    "title": "n1ssim set to rejoin paiN as Legacy contract runs out",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/cs2/n1ssim-set-to-rejoin-pain-as-legacy-contract-runs-out/",
+    "published": "2026-12-23T10:05:02Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "https://pley.gg/app/uploads/2026/10/flag-br-valorant.png",
+    "logo": null,
+    "content": "The move would reunite him with biguzera, snow and coach rikz from his 2023 loan spell.\n\nVinicius “n1ssim” Pereira is set to return to paiN Gaming for 2027, Dust2 Brasil reported on 22 December, in a story HLTV picked up later that evening. The 25-year-old rifler is in the final stretch of his contract with Legacy and would leave the club for good after two years. Neither paiN nor Legacy has confirmed the move.\n\nAccording to Dust2 Brasil, paiN have not decided who would leave the starting five to make room for him, and more changes are possible.\n\nn1ssim first played for paiN from November 2023 to March 2024, on loan from Sharks Esports, the team now known as DENDELE . In-game leader Rodrigo “biguzera” Bittencourt, at paiN since 2019, João Vinicius “snow” Bueno and coach Henrique “rikz” Waku were all there during his spell.\n\nHe would be paiN’s second signing for the new season, after Gustavo “gtw” Porfirio joined from RED Canids Academy on 3 December. With n1ssim, paiN would have six players for five places:\n\nLegacy signed n1ssim in January 2025. In 2026 he went to the bench at his own request in June, came back in July and was benched again on 28 October.",
+    "first_seen": "2026-12-23T17:07:24Z"
+  },
+  {
     "title": "Fortnite Warns Players Against Using AI Agents in Public Matches",
     "source": "Fragster",
     "url": "https://www.fragster.com/fortnite-ai-agents-ban-warning/",
@@ -2218,18 +2455,6 @@
     "first_seen": "2026-12-20T11:58:00Z"
   },
   {
-    "title": "kennyS, olofmeister and apEX Join Barič Charity Showmatch for Explosion Victims",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/cs2/baric-charity-showmatch-kennys-olofmeister-apex/",
-    "published": "2026-12-20T06:53:40Z",
-    "game": "val",
-    "category": "official",
-    "image": "https://www.talkesport.com/wp-content/uploads/prva-iskra-factory-baric-aerial.webp",
-    "logo": null,
-    "content": "On 12 December, a fire at the Prva Iskra explosives plant in Barič set off a chain of explosions that destroyed the factory and ripped the roofs off nearby homes. Barič is a settlement about 30 kilometres southwest of central Belgrade. Serbia’s National Emergency Management Council said on 18 December that 16 people had died, one firefighter and 15 civilians, and that 48 people had been pulled from the rubble. More than 1,700 people were treated for injuries in the days after the blasts. The cause has not been officially established, and the investigation is still open. A week on, the Counter-Strike community in Serbia has put together its own way to help.\n\nCounter-Strike legends kennyS, olofmeister, pashaBiceps, NEO, apEX and kyxsan will play in a charity CS2 showmatch on Monday, 21 December, to raise money for families affected by the Barič explosion. Serbian production company and tournament organiser Relog Media announced the event on X on 18 December with the line “Some things are bigger than esports.” The Barič charity showmatch starts at 16:00 CET, which is 8:30 PM IST, and Relog has lined up four matches across the day. The organiser said all donations collected through its broadcasts will be transferred directly to the official bank account of the Serbs for Serbs (Srbi za Srbe) charity.\n\nSome things are bigger than esports. On December 21, the Counter-Strike community comes together for a charity CS2 showmatch to support families affected by the devastating explosion in Barič, Serbia. pic.twitter.com/ucCPrznGXf\n\nRelog has not yet published a fundraising target, and it has not said which legends will share a team. Even so, the lineup brings together players who rarely appear in the same lobby these days. When we added up the records on Liquipedia’s Major player statistics , the six headline names hold nine Valve Major titles between them. apEX accounts for four of those, olofmeister has two, and pashaBiceps, NEO and kennyS have one each. For a stream run by a regional organiser, that is a rare amount of Major silverware on one bill.\n\nRelog split the event between international names and a Balkan group of players, content creators and public figures. These are the six legends at the top of the bill:\n\npashaBiceps is no stranger to fundraising, having auctioned his Karambit Fade and given the full $21,100 to a Polish children’s cancer charity. He and NEO also go back a long way as two members of the Virtus.pro Golden Five , the roster that won the 2014 Katowice Major. Relog’s thank you post also tagged Professeur, Tedd, Brcho and Jaxi, along with Balkan players such as pecagg, kassad, HOLMES, nEMANHA, emi, VLDN, Dragon, Kind0 and brutmonster. YouTubers Choda, Ljaaaf, GUH, Luka and Mudja are part of the event too, and so is footballer Uroš Račić. Relog described the group as CS legends, professional players, content creators, musicians and athletes coming together for one cause.",
-    "first_seen": "2026-12-20T11:58:00Z"
-  },
-  {
     "title": "Daily ‘Octordle’ Answers 1791 December 20th, 2026 – Hints and Solutions (12/20/26)",
     "source": "Fortnite Insider",
     "url": "https://fortniteinsider.com/daily-octordle-answers-1791-december-20th-2026-hints-and-solutions-12-20-26/",
@@ -2254,30 +2479,6 @@
     "first_seen": "2026-12-20T11:58:00Z"
   },
   {
-    "title": "FaZe Kaysan Vows to Fix CS2 Team, Says He Never Made CS Decisions",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/cs2/faze-kaysan-cs2-team-fan-backlash/",
-    "published": "2026-12-19T22:46:17Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/faze-kaysan-stream.webp",
-    "logo": null,
-    "content": "FaZe’s Counter-Strike team became the first international roster to win a Major when it lifted the trophy at PGL Major Antwerp 2022. Four years later, the same tag finished 28th to 30th at the PGL Major Singapore, and the patience of its fan base has run out. With two of the team’s biggest names now linked with moves away, supporters have started directing their anger at the people who own the brand, and one of them has answered back in public.\n\nFaZe Esports owner Kaysan “Kaysan” Ghasseminejad replied to a fan on X after being asked what he was doing to FaZe’s Counter-Strike team. “Trying to save it,” he wrote, adding that he was “NOT making decisions for our CS team ever” and asking fans to let him fix it instead of blaming him. In a second reply, he admitted he had “sat back and watched this s*** burn for far too long” while he focused on Call of Duty.\n\nKaysan has not said what changes he plans, who will run the CS2 project or whether the structure above the players will change. We found no official FaZe statement on his posts. Even so, the replies put one of the organisation’s owners on record about the team’s decline, and they land in the middle of an off season that could strip the roster back to almost nothing.\n\nThe exchange started under one of Kaysan’s own posts, where a fan asked him directly about the Counter-Strike team. His first answer was short and defensive. He said he wanted to make himself clear “one last time” that he had never made decisions for the CS side, and that he would now “figure this s*** out” himself.\n\nTrying to save it. Let me make myself very clear one last time, I was NOT making decisions for our CS team ever, now let me figure this shit out and instead of all of you trying to blame me let me fix it. Thank you.\n\nThat reply did not settle things. Another fan pointed out that Kaysan had once called CS “our baby” and accused FaZe of spending its attention on new Rocket League and Delta Force rosters instead. Kaysan’s second answer was more personal. He agreed that “enough is enough”, said he had kept faith in the team while he concentrated on Call of Duty, and closed with a line about loyalty: “when everyone left I didn’t, just know that.”",
-    "first_seen": "2026-12-20T00:43:27Z"
-  },
-  {
-    "title": "Roblox Wrapped 2026 Shows Shawarma Searches Hit 56 Million, Driven by a Horror Game",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/gaming/roblox/roblox-wrapped-2026-shawarma/",
-    "published": "2026-12-19T22:35:00Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/roblox-replay-2026-official.webp",
-    "logo": null,
-    "content": "Every December, the big platforms hand players a recap of their year, and many Roblox fans call theirs “Roblox Wrapped” after Spotify’s famous version. The official name is Roblox Replay, and the 2026 edition carried a statistic that almost nobody on the platform saw coming. On 19 December, Google Trends showed “Roblox Wrapped” rising in Germany, with one food story attached to the searches. That pairing makes sense once you read the report, because German players were among the people chasing the same word all year. The word was shawarma, and the reason behind it had nothing to do with dinner.\n\nRoblox published its 2026 Replay for the whole platform on 15 December. The company said players searched for “shawarma” more than 56 million times this year, up from about 240,000 in 2025. According to Roblox, 85% of the players who searched the word went on to play Scary Shawarma Kiosk: The ANOMALY, a horror game set in a late night food stall. Roblox also listed “shawarma kiosk” among the top searches in Germany, next to “notruf hamburg”, the local name for Emergency Hamburg. Personal recaps for each player followed in the Roblox app on Friday, 18 December.\n\nThose figures carry some limits, since Roblox counted searches between 1 January and 31 October 2026, so November and December are not included, and it built its search rankings from a 1% random sample of activity. It also did not publish a full ranked list of search terms, so we cannot say exactly where shawarma finished. Even so, the jump stands out against everything else in the report. When we divided 56 million by 240,000, the growth came to roughly 233 times in a single year. Spread across the 304 days Roblox measured, that works out to about 184,000 shawarma searches every day.\n\nThe game behind the spike is Scary Shawarma Kiosk: the ANOMALY , published by the verified creator account kharbor_ykt, with Gren credited as developer on its Roblox page. Its description hires you for a first night shift at a stall called “Shawarma 24”, where the job is to keep the grill hot and serve every order. A list of rules is taped to the counter, and the description warns that some of them sound strange but exist for your own safety. It belongs to the anomaly style of Roblox horror, where the scare comes from noticing that a customer or a room is slightly wrong.\n\nWhen we checked the game’s page on 19 December, it showed about 1.35 billion visits since it was created on 25 August 2025. It carried 398,425 likes against 45,313 dislikes, an approval rating of 89.8%, along with more than 1.9 million favourites. Around 8,000 people were playing when we looked, which is a healthy number for a game whose search peak came earlier in the year. The page also shows an update on 17 December, so the team is still working on it. Its credits list a voice actor, moderators and nine testers, a bigger crew than the simple premise suggests.\n\nOther searches in the same report show the size of the spike. “Spider-Man” searches climbed 76% to 17 million as the new film reached cinemas, while “FIFA” and “World Cup” queries together passed 8 million. When we compared the three, shawarma drew more than three times the Spider-Man total and seven times the football one. A food word tied to a single horror game outran a Marvel release and the biggest sporting event of the year. Roblox said “horror” itself was the seventh most searched query of 2026, up 24% on last year, and that Dandy’s World broke into the global top 10 by hours in October.",
-    "first_seen": "2026-12-20T00:43:27Z"
-  },
-  {
     "title": "14 Korean Players in LEC 2027 Make South Korea the Most Represented Country",
     "source": "TalkEsport",
     "url": "https://www.talkesport.com/news/lol/korean-players-lec-2027/",
@@ -2288,47 +2489,6 @@
     "logo": null,
     "content": "When the LEC 2024 Winter Split began, Liquipedia’s rosters listed nine French players and six South Koreans across the league’s ten teams. France was the league’s biggest supplier of players by that count. Two years on, that order has flipped. Karmine Corp reached the Worlds 2026 quarterfinals with a Korean top laner and a Korean mid laner, and most of its rivals spent this offseason shopping in the LCK, its academy teams and Korean players already abroad.\n\nSouth Korea is now set to be the most represented country in the LEC in 2027, with 14 Korean players expected to start. With France second on eight players and Spain third on six. When we checked the 2027 Winter Split rosters listed on Liquipedia , we found the same 14 names. Five of them have never played in the LEC: Zest, Karis, Feisty, Piero and Guti. The split starts on 15 January 2027 at the Riot Games Arena in Berlin.\n\nThe figure comes with two caveats. Not every move has been announced yet, and Liquipedia still listed Soboro, Zest, Karis, SamD, Lospa and Jun as reported rather than confirmed on 19 December. SK Gaming mid laner SlowQ also holds Swedish citizenship, and Liquipedia files him under Sweden, so the total of 14 counts him as Korean. Even so, the confirmed signings alone tell the story. Rooster, Canna, kyeahoo, Feisty, Piero, Hype and Guti are already announced, which is one more Korean starter than the whole league had in the 2024 Winter Split.\n\nWhen we went through all ten 2027 rosters, Movistar KOI was the only team without a South Korean starter. Karmine Corp, GIANTX, NAVI, Team Heretics and SK Gaming are each set to field two, while Fnatic, G2 Esports, Shifters and Team Vitality have one each. The 14 players fill 28% of the league’s 50 starting spots. Add France’s eight and Spain’s six, and three countries account for 28 of those 50 seats, or 56%.\n\nThe spread across roles is uneven. Mid lane has five Korean players and top lane has four, while support has three and bot lane has two. None of the 14 is a jungler. France’s tally of eight also includes two dual nationals, Karmine Corp jungler SkewMond (Lebanese) and Shifters mid laner Kamiloo (Algerian), according to the Sheep Esports report.\n\nKarmine Corp retained Canna and kyeahoo after a 2026 season in which the team finished second at the Esports World Cup and reached the last eight at Worlds. The club confirmed kyeahoo as its 2027 mid laner in a post on X on 12 November.",
     "first_seen": "2026-12-20T00:43:27Z"
-  },
-  {
-    "title": "Genshin Impact Events Schedule: Live Countdown to Every Version 7.3 Event",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/genshin-impact/genshin-impact-events-schedule/",
-    "published": "2026-12-19T21:44:50Z",
-    "game": "val",
-    "category": "tournament",
-    "image": "https://www.talkesport.com/wp-content/uploads/genshin-impact-7-3-event-calendar.webp",
-    "logo": null,
-    "content": "Genshin Impact runs on a tight rhythm of limited time events, and Version 7.3 “The World She Loves” has packed its first month with them. Most of these events hand out Primogems, weapons and upgrade materials that disappear for good once the timer runs out. Missing one by a day means losing the rewards, which is why players keep checking when the next event opens. The countdown above tracks every Version 7.3 event that HoYoverse has dated so far and switches each one to “Ended” the moment it closes.\n\nLast checked: 20 December 2026, 07:50 UTC\n\nVersion 7.3 went live on 16 December 2026, and HoYoverse laid out the Phase I schedule in its official Events Preview on HoYoLAB . A Study in Divergence is live now and runs until 28 December at 03:59 server time. Stygian Onslaught opens next on 23 December at 10:00 server time, followed by The Wind’s Refrain, the Flower’s Name on 31 December. The Phase I wishes for Anastasya and Danica close on 5 January 2027 at 17:59 server time.\n\nHoYoverse has only published exact times for the Phase I events, so the two January events in our list carry dates without confirmed times. Strategic Planning: Insightful Inquiry and Overflowing Favor appear on the version calendar, and the countdown uses the usual 10:00 server time start for them until the Phase II notice lands. Even so, the dates alone are enough to plan resin and wishes around. All times on this page follow server time, so a player on the Asia server sees a 10:00 start at 07:30 IST.\n\nThese timed events and banners are running as of 20 December 2026. The schedule below lists each one with its closing time in Asia server time and Indian Standard Time.\n\nA Study in Divergence is a spot the difference challenge built around a specially designed Kamera. According to HoYoverse’s event notice , players rotate and zoom the camera to compare an Intended Scene with a Divergent Scene and find seven differences in each stage. There are five stages, and a new one unlocks each day for the first five days, so the last stage opens on 22 December. Players need Adventure Rank 20 and must have finished Archon Quest Prologue: Act III to take part. Reward listings published after the preview put the Primogem total at 420.",
-    "first_seen": "2026-12-19T21:57:13Z"
-  },
-  {
-    "title": "Without a Roof wins the NSTLGA Black Pearl Cup",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81215/without-a-roof-wins-the-nstlga-black-pearl-cup",
-    "published": "2026-12-19T21:43:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Without a Roof only dropped one map in the playoffs.",
-    "first_seen": "2026-12-19T21:57:13Z"
-  },
-  {
-    "title": "Epic Games Mystery Games 2026: Today’s Free Game Is 1000xRESIST, Full Holiday List",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/gaming/epic-games-mystery-games/",
-    "published": "2026-12-19T21:14:22Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/1000xresist-epic-games-free-mystery-game.webp",
-    "logo": null,
-    "content": "Every December, the Epic Games Store swaps its usual weekly freebie for a run of mystery games that stay hidden until the moment they unlock. The 2026 run began on December 10, the same day as The Game Awards, and it has already moved from a slow weekly giveaway to a new game every day. For PC players, that turns the next few weeks into a daily check of the store, because each title can only be claimed for a short window before the next one replaces it.\n\nThe Epic Games mystery game today is 1000xRESIST, the narrative science fiction adventure from Vancouver studio Sunset Visitor and publisher Fellow Traveller. It went live on December 19 at 9:30 PM IST (4 PM UTC) and stays free until December 20 at the same time, according to the Epic Games Store free games page . The game normally sells for $19.99 on the store, and anyone who claims it keeps it in their library for good.\n\nEpic does not name the next game in advance, so the store only shows a locked “Mystery Game” tile with a countdown until each drop. Even so, the daily rhythm is now set, and Epic’s own store data confirms the fifth mystery game unlocks on December 20 at 9:30 PM IST. That makes the timing predictable even when the title is not, and it is the one detail that decides whether a player catches a game or misses it.\n\n1000xRESIST is the fourth mystery game of the 2026 holiday giveaway. It is set long after an alien arrival and a disease have pushed what is left of humanity underground, and players control Watcher, a servant of the ALLMOTHER who uncovers a secret that changes everything. The game first launched in May 2024 and is the most recent release among this year’s mystery games so far.\n\nThe claim window closes on December 20 at 9:30 PM IST, which is 4 PM UTC, 11 AM ET and 8 AM PT. Once that timer runs out, the store swaps 1000xRESIST for the next locked title, and the old game returns to its normal price.\n\nEvery daily mystery game in 2026 has unlocked at 4 PM UTC, which is 9:30 PM in India. In other time zones, that lands at 11 AM ET and 8 AM PT. The Epic store backend lists both the start and end of each promotion at that exact minute, so every game gets a clean 24 hour window.",
-    "first_seen": "2026-12-19T21:57:13Z"
   },
   {
     "title": "Tfue Twitch Drops Are Live in Fortnite: How to Get the Free Winkfue Emoticon and Spray",
@@ -2355,23 +2515,6 @@
     "first_seen": "2026-12-19T21:57:13Z"
   },
   {
-    "title": "Voca best LAG 3-0 to qualify for ESL Pro League Season 25",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81214/voca-best-lag-3-0-to-qualify-for-esl-pro-league-season-25",
-    "published": "2026-12-19T20:20:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "It's a repeat of the Austin LAN grand final.",
-    "first_seen": "2026-12-19T21:57:13Z"
-  },
-  {
     "title": "What Is Power Hour in Fortnite? Infinite Hours Times, Rewards and Schedule",
     "source": "TalkEsport",
     "url": "https://www.talkesport.com/news/fortnite/what-is-power-hour-in-fortnite/",
@@ -2381,23 +2524,6 @@
     "image": "https://www.talkesport.com/wp-content/uploads/fortnite-winterfest-infinite-hours-december-19.webp",
     "logo": null,
     "content": "Saturdays in Fortnite have followed a pattern for most of 2026. For two short windows, Epic Games changes the loot pool, gives every player free items as they leave the Battle Bus and makes chosen Sprites far easier to find. Players know these windows as Power Hours, the name the event carried when it first reached Battle Royale. Epic now gives the event a new name and theme every season, so the same Saturday event has run as Treasure Hours and Infinite Hours in the space of two months. Anyone searching for Power Hour today is really looking for the current season’s version.\n\nPower Hour in Fortnite is a limited time event that lasts two hours and usually runs twice on a Saturday, once in the afternoon and once in the evening for North American players. In the current season it is called Infinite Hours. The official Fortnite account on X announced the first Infinite Hours of the season for 12 December, running from 2 to 4 PM ET and again from 9 to 11 PM ET in Battle Royale and First Person Battle Royale. The second, branded Winterfest Infinite Hours, runs on Saturday 19 December in the same two windows. For players in India, those sessions start at 12:30 AM IST and 7:30 AM IST on Sunday 20 December.\n\nPower Hour is not a fixed weekly fixture, and Epic changes the rewards each time. The company usually confirms each event on X a day or two before it starts, and the starting items, boosted Sprites and storm changes rarely repeat from one week to the next. Even so, the timing has stayed steady, which makes it easy to plan around. Both Infinite Hours events so far have opened at 2 PM and 9 PM ET, and every session has lasted exactly two hours.\n\nLIVE TODAY: Double XP all day, plus boosted Sprites in Infinite Hours DOUBLE XP DAY: Make every match count twice as much in Battle Royale, First Person Battle Royale, and Reload 9 AM ET to 9 AM ET tomorrow INFINITE HOURS: Drop in with 3 Shockwaves, and loot… https://t.co/zc6ePUB1gE\n\nThe first Infinite Hours on 12 December gave every player the Infinite Stampede SMG and three Shockwave Grenades at the start of each match, according to Epic’s post on X. The storm split in every match, four returning Sprites and Infinite Sprite variants dropped from vaults once invaders landed, and Infinite weapons were added to regular chests. The Winterfest edition on 19 December is lighter on loot. Players drop in with three Shockwave Grenades and can loot boosted Infinite Variant Sprites from chests, with Epic’s announcement on 17 December listing both perks.\n\nThis Saturday also overlaps with Double XP Day , which runs from 9 AM ET on Saturday to 9 AM ET on Sunday in Battle Royale, First Person Battle Royale and Reload. That is 7:30 PM IST on 19 December to 7:30 PM IST on 20 December. When we lined the two events up, both Infinite Hours sessions fall inside the Double XP window. That means four of the 24 boosted hours, or one sixth of the day, also come with higher Sprite drop rates.",
-    "first_seen": "2026-12-19T21:57:13Z"
-  },
-  {
-    "title": "Wildcard gives green light for HexT, coach splawik to explore options for 2027",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81212/wildcard-gives-green-light-for-hext-coach-splawik-to-explore-options-for-2027",
-    "published": "2026-12-19T19:35:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Dust2.us has learned that Wildcard benched its team to negotiate lower salaries.",
     "first_seen": "2026-12-19T21:57:13Z"
   },
   {
@@ -2413,76 +2539,6 @@
     "first_seen": "2026-12-19T21:57:13Z"
   },
   {
-    "title": "Karmine Corp, Gentle Mates, Mandatory… les rosters du VCT EMEA Kickoff 2027",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/transferts/karmine-corp-gentle-mates-mandatory-les-rosters-du-vct-emea-kickoff-2027-777682.shtm",
-    "published": "2026-12-19T19:00:00Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://e.sport.fr/wp-content/uploads/2025/09/Arenes-Berlin-VCT-EMEA-scaled-1-1024x683.jpg",
-    "logo": null,
-    "content": "Yusuf « Lar0k » Kanber Utku « Loita » Kart Eren « Rosé » Erzan Ömer « oroni » Açar Berkcan « ComeBack » Şentürk\n\nKirill « Cloud » Nekhozhin Kajetan « kaajak » Haremski Martin « marteen » Pátek Patrik « Minny » Hušek Jacob « valyn » Batio\n\nErick « aspas » Santos Mert « Wo0t » Alkan Berkay « hezacoil » Doğar Mehmet Batu « batujnax » Özaslan Eray « yetujey » Budak\n\nJake « Boaster » Howlett Emir « Alfajer » Beder Denis-Stefan « kozzy » Aionitoaei Uğur « Ruxic » Güç Martin « MAGNUM » Penkov\n\nDmitrii « SUYGETSU » Iliushin Marshall « N4RRATE » Massey Dastan « dos9 » Zhumagali Burak « LêwN » Alkan Hazem « avez » Khaled\n\nRyad « Jamelinho213 » Bentot Enes « RieNs » Ecirli Benjy « benjyfishy » Fish Emirhan « hiro » Kat Caide « chloric » Heaton",
-    "first_seen": "2026-12-19T21:57:13Z"
-  },
-  {
-    "title": "ENVY take 7th-8th at DraculaN S8, Luminosity finish 9th-12th",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81207/envy-take-7th-8th-at-draculan-s8-luminosity-finish-9th-12th",
-    "published": "2026-12-19T18:10:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
-    "title": "Epic Was Burning Cash, but Still Spent $98 Million on Two AI Startups",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/business/epic-games-meshcapade-70-million-uk-accounts/",
-    "published": "2026-12-19T17:24:40Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/epic-games-ventures-meshcapade-price-extract-1024x277.webp",
-    "logo": null,
-    "content": "Epic Games paid about $70.4 million for Meshcapade, the German AI startup behind markerless motion capture and 3D digital humans, according to accounts for Epic’s UK holding company filed at Companies House on 23 November. Neither company disclosed the price when the deal was announced in February.\n\nThe same accounts put a price on a second AI deal. Epic paid $27.9 million for Loci, a UK firm that uses computer vision to tag 3D assets, in April 2025. Again, the amount was never made public.\n\nThe Epic Games Ventures Limited accounts for 2025 run to 90 pages, and they go well beyond acquisitions. They show a $912.7 million impairment on the UK business that owns Fall Guys developer Mediatonic, a 35% stake in Houdini maker SideFX, and Epic describing its own “negative cash flow from operations” a month before it cut more than 1,000 jobs.\n\nEpic Games UK Ltd agreed to buy Meshcapade in November 2025, and the deal closed on 10 February 2026 after regulatory approval. Epic paid $62.2 million in cash at closing and a further $8.3 million in deferred consideration in April, for a provisional total of about $70.4 million.\n\nMeshcapade is a spin-off from the Max Planck Institute for Intelligent Systems in Tübingen. Its technology turns ordinary video into 3D body models and motion, built on the SMPL body model that is widely used in research. When Epic announced the deal on 18 February, it said the team would join its AI research group and that Meshcapade’s work would feed into Unreal Engine and MetaHuman, and that it would open an office in Tübingen’s Cyber Valley.\n\nMeshcapade’s own products did not last long under Epic. Its website now says that “as of April 18th, the Meshcapade online platforms have been shut down,” and points users to Unreal Engine for Epic’s digital human work.",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
-    "title": "Epic Still Doesn’t Know How to Profit From Fall Guys, Its Studio Mediatonic Lost £48 Million in Three Years",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/business/fall-guys-mediatonic-accounts-staff-revenue-2025/",
-    "published": "2026-12-19T17:21:43Z",
-    "game": "val",
-    "category": "news",
-    "image": "https://www.talkesport.com/wp-content/uploads/mediatonic-2025-accounts-extract-1024x475.webp",
-    "logo": null,
-    "content": "Mediatonic, the London studio behind Fall Guys, ended 2025 with an average of 83 employees, down from 298 in 2022, according to annual accounts filed at Companies House on 9 December. That is a fall of 72% in three years at the studio Epic Games bought in March 2021.\n\nIts revenue halved over the same 12 months. Mediatonic earned £29.3 million in 2025, compared with £57.4 million in 2024 and £80.1 million in 2023, and Epic pins the drop on “a reduction in game development services provided to the Epic Group.”\n\nThe Mediatonic accounts for the year to 31 December 2025 also repeat, almost word for word, a line Epic first used in the studio’s 2023 accounts. The studio “supports the Epic Group in their strategic endeavours by continuing to build on the Fall Guys brand as the Epic Group explores the best way to monetise the brand.”\n\nMediatonic no longer sells Fall Guys itself. Since the Epic deal, it works as a service company inside Epic’s UK group, and all of its 2025 revenue came from development and other services billed to other Epic companies. North American entities paid £25.8 million of that, and European ones paid £3.5 million, down from £13.7 million a year earlier.\n\nThe staff numbers tell the clearest story. Mediatonic averaged 298 people in 2022 and 266 in 2023, before Epic’s September 2023 layoffs cut deep into the studio. The average fell to 114 in 2024 and 83 in 2025, with 78 of those working in development.\n\nPay followed headcount down. Wages and salaries fell from £17.9 million to £13.8 million, and total staff costs, including £1.6 million in Epic share awards, dropped from £23.2 million to £18.2 million.",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
-    "title": "Apex Legends Hardware-Bans 504 Masters and Predator Console Players Over Controller Cheats",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/apex-legends/apex-legends-504-console-hardware-bans-controller-cheats/",
-    "published": "2026-12-19T17:00:52Z",
-    "game": "val",
-    "category": "tournament",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "Respawn has hardware-banned 504 high-ranking Apex Legends players on Xbox and PlayStation for using unauthorised controller hardware, and the group includes players who had climbed into Masters and Predator, the game’s two highest ranked tiers.\n\nThe figure comes from Respawn’s Anti-Cheat Enforcement Update of 16 December , which first put the number at 366 before the studio struck it through and replaced it with 504. Respawn also stripped 6,065,437 Ranked Points from the accounts involved and said the wave will expand over the coming week “to capture a significantly larger number of players.”\n\nThat is a notable shift for console Apex. For most of the game’s life, a ban on PlayStation or Xbox meant losing an account, and a cheater could simply make another one. A hardware ban locks out the console itself, so a new account on the same machine does not get back in.\n\nThe devices at the centre of this wave are adapters and modified controllers that sit between the pad and the console. They can strip out recoil, automate inputs or make a mouse look like a controller to the game, which also lets players pick up controller aim assist while using a mouse.\n\nRespawn has been building towards this for most of 2026. In March, EA set out a zero-tolerance position in an anti-cheat update for the Breach season , warning that “if you choose to use hardware to gain an unfair advantage, you are choosing to lose your account permanently.” The first big wave landed in February, when Apex Legends permanently banned thousands of players over third-party hardware .\n\nBy September, Respawn was rolling out new detection for modified controllers and software on every platform, including Nintendo Switch 2. Its 2 September ban wave update counted 96 Predator-level players banned across all platforms in two weeks, and put the share of matches with a cheater in them at 3.9%, down from 5.7% at the start of that season. That was when Apex Legends added new anti-cheat systems for modified controllers .",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
     "title": "Targamas (Vitality) : « Je n’ai aucune envie de revanche ni de rancœur envers la Karmine Corp »",
     "source": "E.SPORT.FR",
     "url": "https://e.sport.fr/news/targamas-vitality-je-nai-aucune-envie-de-revanche-ni-de-rancoeur-envers-la-karmine-corp-778843.shtm",
@@ -2492,18 +2548,6 @@
     "image": "https://e.sport.fr/wp-content/uploads/2025/09/638e1-1024x683.jpg",
     "logo": null,
     "content": "Un an après son départ de la Karmine Corp, Raphaël « Targamas » Crabbé retrouve enfin l’élite européenne de League of Legends. Malgré un titre en LEC et une finale du First Stand en 2025 avec le club de Kameto, le support belge de 26 ans n’était pas parvenu à retrouver une place dans le championnat européen en 2026. Une situation particulièrement difficile à accepter pour le double champion d’Europe, qui n’a plus disputé de compétition depuis la fin de son aventure avec French Flair en avril dernier.\n\n« Je pensais avoir mérité ma place en LEC. Même si ce n’était pas forcément avec la Karmine Corp, je ne pensais pas avoir autant de difficultés à retrouver une opportunité. […] Il y a eu des moments dans l’année où je me suis dit que tout était peut-être terminé » , a confié Targamas dans un entretien accordé à Sheep Esports . Déjà en contact avec Vitality durant l’été 2026, le Belge a finalement été intégré très tôt dans les plans de Rehareha « Reha » Ramanana et Wadi « Wadi » Benarbia, deux entraîneurs avec lesquels il entretient d’excellentes relations.\n\nFigure emblématique de la Karmine Corp, Targamas s’apprête désormais à défendre les couleurs de l’un des principaux rivaux du club de Kameto. Une situation qui ne semble toutefois pas perturber le principal intéressé. « Tout le monde sait que mon attachement à la Karmine ne changera jamais. J’y ai passé certaines des plus belles années de ma carrière et de ma vie. Mais l’organisation a pris la décision de ne pas continuer avec moi et je souhaite poursuivre ma carrière de joueur » , a-t-il expliqué.\n\nLe support belge retrouvera notamment son ancien coéquipier Caliste Henry-Hennebert, avec lequel il a conservé de très bonnes relations. S’il se réjouit à l’idée de l’affronter pour la première fois, Targamas assure ne nourrir aucun sentiment de revanche envers son ancienne équipe. Il a également profité de cet entretien pour balayer les rumeurs de tensions avec Vladimiros « Vladi » Kourtidis, estimant que certaines séquences sorties de leur contexte avaient contribué à donner une image erronée de leurs relations.\n\nFort de près de neuf années d’expérience sur la scène compétitive, Targamas entend désormais transmettre ses connaissances à ses nouveaux coéquipiers. Un travail entamé dès 2024 à la Karmine Corp, lorsque les difficultés sportives du club l’avaient poussé à s’investir davantage dans le fonctionnement quotidien de l’équipe. Régulièrement critiqué pour son manque supposé de communication, le Belge estime avoir considérablement progressé dans ce domaine au cours des dernières années.\n\nIl se montre également particulièrement enthousiaste à l’idée de partager la botlane avec Josip « Jopa » Čančar, dont il apprécie la régularité et les qualités en teamfight. Targamas voit par ailleurs un immense potentiel chez Moon « Guti » Jeong-hwan, ancien pensionnaire de T1 Academy, et Ibrahim « Gakgos » Bulut, tandis qu’il compte sur l’expérience et la détermination de Théo « Sheo » Borile pour construire une solide synergie entre la jungle et le poste de support.",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
-    "title": "Valorant Is Reportedly Swapping Sunset for Pearl When the 2027 Season Starts",
-    "source": "TalkEsport",
-    "url": "https://www.talkesport.com/news/valorant/valorant-v27-act-1-map-pool-pearl-replaces-sunset/",
-    "published": "2026-12-19T16:59:54Z",
-    "game": "val",
-    "category": "rumor",
-    "image": "https://www.talkesport.com/wp-content/uploads/valorant-sunset-map-loading-screen-1024x576.webp",
-    "logo": null,
-    "content": "Valorant’s ranked map pool is reportedly set to change again at the start of the 2027 season, with Sunset leaving and Pearl coming back for V27 Act 1.\n\nThe report came on 16 December from Lion Esports writer Thomas, who posts as AkamaruVal on X. Citing sources close to the outlet, his story for Lion Esports says Pearl will replace Sunset in the Competitive map pool, and that the change is likely to be live by the time VCT Kickoff begins.\n\nValorant dataminer valohabercisi, who has more than 40,000 followers, posted the same swap about 20 minutes later and credited AkamaruVal as the first to report it. Riot Games has not announced the change.\n\n[LEAK] V27A1 MAP POOL CHANGES SUNSET out PEARL in first by @AkamaruVal pic.twitter.com/RsBxjvmaxb\n\nThe exact timing is unknown, according to AkamaruVal, but it could land with a large patch expected on 6 January. The current act, V26 Act 6, is scheduled to end on 5 January, so the first update of the new season is the natural point for a rotation.\n\nRiot keeps seven maps in the Competitive and Deathmatch queues and has rotated the pool at the start of every act since 2025. The current pool took shape in Patch 13.08 on 13 October, when Bind and Corrode came in and Ascent and Split went out.",
     "first_seen": "2026-12-19T18:14:02Z"
   },
   {
@@ -2613,35 +2657,6 @@
     "logo": null,
     "content": "Blizzard Entertainment has revealed what players can expect from Hearthstone esports next year. Read on for the Hearthstone esports 2027 schedule, roadmap, and details.\n\nHearthstone esports is overhauling its 2027 competitive circuit by introducing four seasonal Masters Tour Championships, removing Competitive Points and Masters Tour Playoffs, and revamping the Masters Tour format.\n\nAccording to Blizzard Entertainment, the removal of Competitive Points means players can qualify to the seasonal Hearthstone Masters Tour Championship by reaching the Top 50 in the ranked leaderboard on any of the regional servers. Players can also enter the tournament by reaching the Top 4 in the Open Qualifiers. No more are the Masters Tour Playoffs.\n\nEach Masters Tour Championship then features more than 300 players from all regions duking it out against each other over the course of three days for a prize pool of $50,000 USD. The format involves eight rounds of best-of-five (Bo5) swiss matches. These are followed by a single-elimination Top 16.\n\nAs for Hearthstone World Championship 2027, it features a $450,000 USD prize pool and 16 players. Four of them are the Masters Tour Championship winners, four more are from China, and six players are the Top 2 from each of the Europe, Middle East and Africa (EMEA), Asia-Pacific (APAC), and Americas (NA) regions based on match wins across all Masters Tour Championships.\n\nThe remaining two spots go to the highest-performing players from any region who haven’t already qualified.",
     "first_seen": "2026-12-19T01:05:29Z"
-  },
-  {
-    "title": "Overwatch patch notes buff Anran, nerfs Widowmaker, and more",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/overwatch/overwatch-patch-notes-buff-anran-nerfs-widowmaker-and-more/",
-    "published": "2026-12-18T23:05:57Z",
-    "game": "lol",
-    "category": "patch",
-    "image": "",
-    "logo": {
-      "title": "League of Legends Pro",
-      "tag": "LOL",
-      "color": "#c89b3c",
-      "bg": "#2e2104"
-    },
-    "content": "The latest Overwatch patch notes have arrived, buffing and nerfing multiple heroes. Read on for the Overwatch patch notes and hotfixes for Dec. 18.\n\nThe majority of today’s Overwatch update pertains to the six-versus-six (6v6) game mode. The changes follow up on the health pool decreases that happened at the start of Season 6. Of the tank heroes, D.Va, Doomfist, Junker Queen, and Reinhardt were nerfed. Domina and Roadhog, meanwhile, received balance adjustments in terms of survivability.\n\nAs for damage heroes, Anran and Sierra received buffs while Ashe, Bastion, Junkrat, Pharah, Torbjörn, Tracer, Widowmaker got nerfed. Finally, Mizuki received a buff to his Healing Kasa while Juno and Sombra received nerfs.\n\nIn five-versus-five (5v5) mode, the cooldown of Junker Queen’s Carnage also increased from 7 to 9 seconds.\n\nAccording to the Overwatch team, the Dec. 18 patches focuses on specific hero adjustments. However, they’re still evaluating the broader 6v6 changes for future updates. They’re also monitoring player feedback and hero performance.\n\nThat’s all for now. Stick around on esports.gg for more Overwatch patch notes, news, guides, interviews, and updates .",
-    "first_seen": "2026-12-19T01:05:29Z"
-  },
-  {
-    "title": "Season 17 brings cat extravaganza to Honor of Kings: New hero, rebalances, and more",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/guides/honor-of-kings/hok-season-17-meowsen-improvements/",
-    "published": "2026-12-18T19:28:18Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2026/12/honor-of-kings-season-17-ma-chao.webp",
-    "logo": null,
-    "content": "Season 17 in the mobile MOBA game Honor of Kings (HoK) starts on Dec. 22, and it’s expected to run until mid-February 2027. In addition to the usual reset of ranked play, the game brings some exciting changes.\n\nIn this HoK Season 17 guide, we break down the newest hero, explain adjustments in general gameplay, and highlight roster rebalances.\n\nThe main theme and tagline of Season 17 are Unbound, Play your Way . It means that the developers want to give HoK players more freedom to express their style. It’s reflected in the following points but not limited to them.\n\nSeason 17 brings a cat-boy hero to Honor of Kings, Meowsen. He is lighthearted and keeps a positive mood.\n\nDuring HoK matches, Meowsen excels at quick farming. He can quickly destroy minions and earn an early advantage. Here are Meowsen’s skills explained.\n\nMeowsen’s suggested combo is 2 -> 1 -> 2 -> 1 -> Ultimate .",
-    "first_seen": "2026-12-18T21:45:10Z"
   },
   {
     "title": "Fortnite Wrapped 2026 Is Live: How to Check Your Stats and What They Show",
