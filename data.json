@@ -1,5 +1,41 @@
 [
   {
+    "title": "Overwatch Street Fighter 6 event 2026: Earn free voice lines, sprays, and more",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch/overwatch-street-fighter-6-event-2026-earn-free-voice-lines-sprays-and-more/",
+    "published": "2026-12-22T23:43:58Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/overwatch-street-fighter-6-event-rewards-article-by-esportsgg-screenshot-by-esportsgg-december-2026-1-1024x576.webp",
+    "logo": null,
+    "content": "The Overwatch x Street Fighter 6 collaboration has returned with a new event. Read on for all of the Overwatch Street Fighter 6 event rewards and the challenges required to unlock them.\n\nBetween Dec. 8 and Dec. 29, Overwatch players can take on nine challenges and earn some free Street Fighter 6 rewards. These rewards go well with the returning Street Fighter 6 skins such as Ryu Hanzo, Cammy Widowmaker, Guile Soldier: 76 , Chun-Li Juno, Juri Kiriko , M. Bison Sigma, Blanka Winston, and Dhalsim Zenyatta .\n\nAll nine of the Overwatch Street Fighter 6 challenges require players to complete five matches. They’re not stacked, so players can only complete one challenge at a time.\n\nPlayers can, however, complete each challenge faster by duking it out in the Stadium game mode as those matches double the progress. Wins double the progress, which means one Stadium victory means four out of five completed matches.\n\nIn terms of the Overwatch Street Fighter 6 event rewards, they include two Street Fighter 6 voice lines for Widowmaker, one for Hanzo, and one for Sigma . There are also seven themed sprays up for grabs plus the Blanka-chan weapon charm. Players can earn Overwatch Season 6 Battle Pass XP per completed challenge as well.\n\nThat’s all for now. Are you enjoying Overwatch’s other holiday festivities and events ? Stick around on esports.gg for more Overwatch news, guides, interviews, and updates .",
+    "first_seen": "2026-12-23T02:01:43Z"
+  },
+  {
+    "title": "Overwatch Winter Wanderland event 2026 includes extra Hudson lore, loot boxes, voice lines, and more",
+    "source": "Esports.gg",
+    "url": "https://esports.gg/news/overwatch-winter-wanderland-event-2026-includes-extra-hudson-lore-loot-boxes-voice-lines-and-more/",
+    "published": "2026-12-22T23:11:46Z",
+    "game": "lol",
+    "category": "news",
+    "image": "https://media.esports.gg/uploads/2026/12/overwatch-winter-wanderland-event-rewards-article-by-esportsgg-screenshot-by-esportsgg-december-2026-1-1024x576.webp",
+    "logo": null,
+    "content": "Overwatch players can now learn more about Hudson thanks to this holiday season’s Winter Wanderland event. Read on for all of the Overwatch Winter Wanderland 2026 event challenges and rewards.\n\nBetween Dec. 8 and Jan. 5, Overwatch players can complete daily and weekly Winter Wanderland event challenges to earn Coupons. All of the challenges can be completed by simply duking it out in matches and completing them. For example, daily challenges involve mitigating damage, dealing critical damage, completing games, and earning eliminations.\n\nThe weekly challenges, meanwhile, all involve completing 25 games in total. Those who complete all four of the weekly challenges receive the Miracle Worker player title.\n\nAfter earning enough Coupons during the 2026 Overwatch Winter Wanderland event, players can exchange them at the Merry Market Bodega for rewards such as the Waffle Cone Bastion skin, a lot of loot boxes, the Holiday Gift weapon charm, and Overwatch Season 6 Battle Pass tier skips.\n\nOther rewards to note include items featuring Hudson , who is Overwatch’s new omnic damage hero. These are in the form of the Hudson Investigations, Detective Reflexes, and Dark and Stormy name cards. Players can also unlock the Midtown Miracles one, which references the location of Hudson’s private investigations office. Don’t forget about the Hudson player icons, new voice lines, and spray.\n\nThe Overwatch Winter Wanderland rewards are holiday-themed name cards, player icons, more sprays, plus voice lines for Shion , D.Mon , and Sierra.",
+    "first_seen": "2026-12-23T02:01:43Z"
+  },
+  {
+    "title": "VODKA GTA 6 PC Port Taken Down as Take-Two Hits 2,441 GitHub Repos",
+    "source": "TalkEsport",
+    "url": "https://www.talkesport.com/gta-6/vodka-gta-6-pc-port-take-two-github-takedown/",
+    "published": "2026-12-22T22:29:20Z",
+    "game": "val",
+    "category": "news",
+    "image": "https://www.talkesport.com/wp-content/uploads/vodka-github-repository-dmca-takedown.webp",
+    "logo": null,
+    "content": "Grand Theft Auto VI has been out on consoles for just over a month, and PC players still have no official version to buy. Unofficial projects built around leaked Xbox Series files have filled that gap, and few have moved as quickly as VODKA. Its developer, known as SKUZA, had turned the VODKA GTA 6 launcher into one of the highest rated PC ports of the game, sitting third among public builds on the tracker PortWatchVI.org. It reached version 0.9.0 on the morning of 22 December, and by that evening (UTC) its GitHub page was gone.\n\nTake-Two Interactive had VODKA removed through a DMCA notice published on 22 December , and GitHub says it processed the request against “the entire network of 2,441 repositories”. The document holds eight separate letters from the publisher’s IP Enforcement Team, which name nine projects between them. One is vodka-rdna, a version of VODKA for AMD graphics cards, and most of the others are attempts to add multiplayer to the PC builds. All nine GitHub pages now show the same DMCA takedown message.\n\nThe notice is an allegation by the rights holder and no court has ruled on it, so SKUZA can still contest the removal. Development has not stopped either. “Our GitHub repository is currently unavailable. We’re setting up our own self-hosted Git server, which should be online very shortly,” the developer said in a statement shared on X by the GtaVImods account. Even so, this is the clearest sign yet that Take-Two is no longer chasing only the ports themselves, and that the tools growing around them are now targets too.\n\nTake-Two’s letter says third parties obtained and shared Xbox and PlayStation 5 builds of GTA VI from around 20 November, the day after launch. It accuses them of using GitHub to turn those files into “an unauthorized, functioning PC build”. VODKA does not include the game, and its own FAQ tells users they need their own copy of the Xbox Series files. Take-Two calls that kind of instruction “intentionally misleading”, because the timing of the project shows which files people are expected to bring.\n\nThe letter also points to the code itself. It says the first line of a file called patches.rs identifies GTA VI as the target of the project’s executable patches. Take-Two then cites section 2.3 of Rockstar’s terms of service, which bans decompiling, reverse engineering and derivative works. It adds that its “investigation is ongoing” and that it reserves all its rights against the project and its contributors.\n\nThe other letters cover VIMP, VI-Engine, FasterMP, AmericasM, ReVIved-MP, FurrVI Launcher and ViceM. Take-Two writes that the GitHub projects “have now expanded to include the development and distribution of unauthorized multiplayer frameworks” for the leaked builds. It quotes VIMP describing itself as a multiplayer platform and launcher for the game, and says FasterMP carried instructions for porting FiveM resources. Rockstar has not released an online mode for GTA VI, so these projects were trying to build one before the studio does.",
+    "first_seen": "2026-12-23T02:01:43Z"
+  },
+  {
     "title": "Valorant Cheaters Are Teleporting Abilities Right Onto Players, and Riot Has Answered",
     "source": "TalkEsport",
     "url": "https://www.talkesport.com/news/valorant/valorant-teleport-cheats-riot-response/",
@@ -54,7 +90,7 @@
     "category": "news",
     "image": "https://media.esports.gg/uploads/2026/12/overwatch-happy-holidays-event-2026-article-by-esportsgg-screenshot-by-esportsgg-december-2026-1024x576.webp",
     "logo": null,
-    "content": "Overwatch is celebrating the holiday season with a new event. Completing challenges results in Happy Holidays Event XP, which can then be exchanged for rewards such as loot boxes, Overwatch Season 6 Battle Pass XP, and more.\n\nBetween Dec. 22 and Jan. 5, Overwatch players can duke it out in matches and earn some Happy Holidays pevent challenge progress. Completing each challenge results in 1,000 Happy Holidays Event XP, and each rewards tier requires 750 Happy Holidays Event XP.\n\nThe new challenges can be completed by simply completing matches, getting eliminations, and using ultimates. Below are our screenshots featuring all of the Overwatch Happy Holidays event challenges.\n\nIn terms of event rewards, Happy Holidays Event XP can be exchanged for regular and epic loot boxes. There’s also a legendary loot box up for grabs in the final rewards tier. Other event rewards include 50,000 Overwatch Season 6 Battle Pass XP in total.\n\nIn addition to the Overwatch Happy Holidays event, players can participate in the Winter Wanderland one and the Street Fighter 6 event. The Overwatch Winter Wanderland 2026 event features extra Hudson lore, loot boxes, Battle Pass tier skips, a weapon charm, Miracle Worker player title, and the Waffle Cone Bastion skin.\n\nPlayers can also exchange this event’s currency, called Coupons, for holiday-themed name cards, sprays, voice lines, and player icons.",
+    "content": "Overwatch is celebrating the holiday season with a new event. Completing challenges results in Happy Holidays Event XP, which can then be exchanged for rewards such as loot boxes, Overwatch Season 6 Battle Pass XP, and more.\n\nBetween Dec. 22 and Jan. 5, Overwatch players can duke it out in matches and earn some Happy Holidays pevent challenge progress. Completing each challenge results in 1,000 Happy Holidays Event XP, and each rewards tier requires 750 Happy Holidays Event XP.\n\nThe new challenges can be completed by simply completing matches, getting eliminations, and using ultimates. Below are our screenshots featuring all of the Overwatch Happy Holidays event challenges.\n\nIn terms of event rewards, Happy Holidays Event XP can be exchanged for regular and epic loot boxes. There’s also a legendary loot box up for grabs in the final rewards tier. Other event rewards include 50,000 Overwatch Season 6 Battle Pass XP in total.\n\nIn addition to the Overwatch Happy Holidays event, players can participate in the Winter Wanderland one and the Street Fighter 6 event . The Overwatch Winter Wanderland 2026 event features extra Hudson lore, loot boxes, Battle Pass tier skips, a weapon charm, Miracle Worker player title, and the Waffle Cone Bastion skin.\n\nPlayers can also exchange this event’s currency, called Coupons, for holiday-themed name cards, sprays, voice lines, and player icons.",
     "first_seen": "2026-12-22T21:18:46Z"
   },
   {
@@ -2364,23 +2400,6 @@
     "first_seen": "2026-12-19T18:14:02Z"
   },
   {
-    "title": "Riot paid VCT teams $96M from digital goods in 2026",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/valorant/riot-paid-vct-teams-96m-from-digital-goods-in-2026/",
-    "published": "2026-12-19T14:23:32Z",
-    "game": "val",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "VALORANT Champions Tour",
-      "tag": "VCT",
-      "color": "#ff4655",
-      "bg": "#3d0a14"
-    },
-    "content": "The four years of VCT partnership ended with $352 million shared with teams, $261 million of it from in-game items.\n\nVCT teams received $96 million from digital goods in 2026, Leo Faria, Riot’s global head of VALORANT esports, wrote in his end-of-season letter on 18 December. Since the league started, the VCT has shared $390 million with teams.\n\nThe $96 million is money from in-game items alone, and Faria named team capsules, season capsules and the Champions collection as the sources. Stipends and prize money come on top.\n\n2026 was another record-breaking year, with $96 million shared with teams from digital goods alone. Since its inception, the VCT has shared $390 million with teams. $352 million of that came during the four years of the partnership era, including $261 million from digital goods.\n\nRiot has put a number on the digital goods share at the end of each of the last three seasons.\n\nThe 2024 figures came from Faria on X, where he wrote that the total was shared with the VCT’s 44 teams. A year later, Riot’s 2025 letter called the digital goods share “well above expectations”.",
-    "first_seen": "2026-12-19T18:14:02Z"
-  },
-  {
     "title": "Largo build in Dota 2 Midway of Madness: Best items, skills, and Souvenirs",
     "source": "Esports.gg",
     "url": "https://esports.gg/guides/dota-2/largo-build-midway-of-madness-dota-2/",
@@ -2539,30 +2558,6 @@
     "image": "https://www.talkesport.com/wp-content/uploads/fortnite-wrapped-2026-search-page.webp",
     "logo": null,
     "content": "December is when apps hand people a recap of their year, and Fortnite players have their own version that sits outside the game. Fortnite Wrapped is built by Fortnite.GG, the independent site best known for its item shop tracker, map and player stats. It reads the match stats that players choose to make public and turns them into a shareable card with hours, wins and favourite seasons. We covered the Fortnite Wrapped 2025 recap last December, and the 2026 page now breaks the year down by mode, squad size, ranked progress and season.\n\nFortnite Wrapped 2026 is now live on Fortnite.GG’s Wrapped page , and the site announced it on X with card art by Cheeto14. Players type in an Epic Games name, or switch to an Xbox or PlayStation name, and press Search to load their 2026 recap. The main card lists levels gained, hours played, matches, Victory Royales and eliminations, along with the most played seasons ranked by share of playtime. Filter tabs at the top split the numbers into All, Battle Royale, Blitz, Reload, Ranked, Ranked Reload and Arenas Boxfights.\n\nFortnite Wrapped 2026 is here https://t.co/tAOn1jrWba Art by @chillincheeto14 pic.twitter.com/6p38ncFeG4\n\nThe recap is not an official Epic Games feature, so it can only read stats that an account shares publicly. If the Public Game Stats setting is switched off, the search will not return a recap, and Fortnite.GG has not said how long the 2026 page will stay up. Even so, it is the quickest way to see a full year of Fortnite numbers in one place. The finished card can be saved or copied straight from the page and posted to social media.\n\nOpen the Fortnite Wrapped page on Fortnite.GG in any browser on a phone or PC. Type your Epic Games display name into the search box at the top of the page. If you play on console and use a different name there, tap the Xbox or PlayStation icon beside the box and enter that name instead. Press the yellow Search button and your recap opens on its own page after a few seconds. The Save Image and Copy Image buttons under the card give you a square picture that is ready to share.\n\nA failed search usually means the account’s stats are private. Epic’s support page on public match statistics lists the fix in four steps. Open Settings in Fortnite, go to Account and Privacy on the right, scroll down to Gameplay Privacy and switch Public Game Stats on. Search for your name on Fortnite.GG again once the setting is saved. The same switch controls what other stat trackers can see, and it can be turned back off from the same menu later.",
-    "first_seen": "2026-12-18T11:01:40Z"
-  },
-  {
-    "title": "How to beat Balbala, the Traitor in Path of Exile 2",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/path-of-exile-2/how-to-beat-balbala-the-traitor-in-path-of-exile-2/",
-    "published": "2026-12-18T05:00:52Z",
-    "game": "lol",
-    "category": "tournament",
-    "image": "https://media.esports.gg/uploads/2025/01/image-10-2-1024x515.jpg",
-    "logo": null,
-    "content": "During the middle of Act 2 in Path of Exile 2, you’ll get the opportunity to battle one of the toughest bosses in the game: Balbala, the Traitor. Balbala is not to be trifled with as she can destroy even the best of characters. With the right strategy, though, Balbala can just become another small hurdle in your way as you progress through Path of Exile 2.\n\nBalbala is an optional boss that’s first seen in the Traitor’s Passage region of Act 2. This is right before you reach the Halani Gates, which is where the main story quest takes you. While Balbala is optional, you are required to defeat her in order to start the process of unlocking your Ascension class.\n\nAs such, for most players, Balbala is not an optional boss. If you’re having trouble with her, check out the guide below to see exactly how to beat the traitor.\n\nBalbala primarily uses poison and explosion attacks to deal damage to you. She also has a solid arsenal of melee combos and smaller ranged attacks that can catch you by surprise if you’re not ready for them.\n\nYou’ll likely have more issues with Balbala as a melee character due to her incredibly strong close-range attacks. Some of her moves are seemingly unavoidable at times if you’re too close, so Warriors in particular will have some trouble trying to stay healthy. As for Monks, we recommend you try and implement some ranged skills that allow you to keep more of a distance from Balbala.\n\nPrimary ranged characters have the ability to deal damage from afar by nature. You can also play around the pit in the center of the arena, which some of Balbala’s attacks can’t pass through. If you navigate the pit correctly, you’ll deal more damage to the boss than she can deal to you. She will attempt melee combos to close the gap to you if you try this, but when she does, simply roll away.",
-    "first_seen": "2026-12-18T11:01:40Z"
-  },
-  {
-    "title": "How to respec Passive Abilities in Path of Exile 2",
-    "source": "Esports.gg",
-    "url": "https://esports.gg/news/path-of-exile-2/how-to-respec-passive-abilities-in-path-of-exile-2/",
-    "published": "2026-12-18T05:00:49Z",
-    "game": "lol",
-    "category": "news",
-    "image": "https://media.esports.gg/uploads/2024/12/Path-of-Exile-Screenshot-2024.12.03-14.47.22.16-1024x576.jpg",
-    "logo": null,
-    "content": "The leveling system in Path of Exile 2 rewards you with one point to spend on a Passive Ability every time you level up your character. The Passive Abilities are different for every character at the start, sprawling several individual skill trees. While the early Passive Abilities will work for any build, some players might want to respec their points as they progress in Path of Exile 2.\n\nWhile the game doesn’t do a great job of explaining the respec process, it is possible to completely refund the Passive Ability points you’ve already spent. Let us show you how to do that in Path of Exile 2 in the guide below.\n\nYou won’t be able to respec your passives straight away. In fact, it will take a few main story missions and several levels before you’re able to change up how your passives are allocated.\n\nTo respec Passive Abilities, you have to unlock The Hidden One, who is an NPC that you bring back to life in the Clearfell Encampment. Una helps with this process during the quest “The Mysterious Shade.” In this quest, you have to destroy runes on a tree to rescue a hanging person, who’s clinging on to life. As you might assume, the hanging person is The Hooded One.\n\nOnce you complete The Mysterious Shade quest and speak to The Hooded One, you’ll be able to converse with them at Finn’s tent in the Clearfell Encampment. If you initiate dialogue with the NPC, you’ll see an option to “Refund Passives” on the left side of the dialogue box.\n\nWhen you go to respec your passives in Path of Exile 2, you have to pay a certain amount of gold depending on how many abilities you are refunding. However, this is never usually an issue for players who save their gold and don’t purchase too many gear pieces or items from vendors. You can refund your passives as many times as you would like in Path of Exile 2, so don’t be afraid to try out different builds with new abilities.",
     "first_seen": "2026-12-18T11:01:40Z"
   },
   {
