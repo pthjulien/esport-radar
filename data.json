@@ -1,5 +1,56 @@
 [
   {
+    "title": "Breaking: reck announces retirement",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81490/breaking-reck-announces-retirement",
+    "published": "2027-01-02T01:03:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "reck cited the tumultuous state of the NA scene and travel as motivating his decision to retirement.",
+    "first_seen": "2027-01-02T03:13:11Z"
+  },
+  {
+    "title": "Report: Wildcard set to field XotiC, daps in BLAST Bounty Season 1 NA Closed Qualifier",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81489/report-wildcard-set-to-field-xotic-daps-in-blast-bounty-season-1-na-closed-qualifier",
+    "published": "2027-01-02T00:27:00Z",
+    "game": "cs2",
+    "category": "tournament",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "A surprise duo will take to the server this weekend for Wildcard as the team's future remains uncertain.",
+    "first_seen": "2027-01-02T03:13:11Z"
+  },
+  {
+    "title": "splawik and MAD enter free agency",
+    "source": "Dust2",
+    "url": "https://www.dust2.us/news/81488/splawik-and-mad-enter-free-agency",
+    "published": "2027-01-01T23:24:00Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "More changes come to Wildcard as the org opted to not renew with splawik and MAD.",
+    "first_seen": "2027-01-02T03:13:11Z"
+  },
+  {
     "title": "Fnatic sold for $2.38 million after initially seeking $100m sale in 2025",
     "source": "Dust2",
     "url": "https://www.dust2.us/news/81484/fnatic-sold-for-238-million-after-initially-seeking-100m-sale-in-2025",
@@ -100,6 +151,23 @@
     },
     "content": "Following a year of underwhelming results, BC.Game has reportedly been planning to make significant changes to their roster, which would see the organisation return to competing in the Europe VRS Region.\n\nAccording to French esports insider krl, the organisation is exploring options to rebuild its roster around their experienced duo. Australian talent Tyson “asap” Paterson, together with former MongolZ duo Azbayar “Senzu” Munkhbold and Ayush “mzhino” Batbol, make up the Asian core. As it seems, BC.Game would be looking to replace one Mongolian, as HLTV is already listing asap under a different banner.\n\nThe organisation went to extremes to be able to make it to the Major, with Valve making an exception for them to switch regions at the very last minute. However, there is a significant shift in their positioning as they look to make a return to Europe ahead of the 2027 competitive season. With no significant links to any star or talent, the future of the organisation is significantly cloudy, and it goes without saying that both the CIS and EU VRS paths are significantly more difficult and unpredictable compared to the Asian one.\n\nWhile these rumours stem from respected sources, BC.Game is yet to make its intentions official, but the roster has failed to find a footing since its inception. Making Oleksandr “ s1mple ” Kostyliev the highlight of its lineup, the organization has failed to meet expectations, and multiple shifts in its roster have stopped the organization from finding consistency, and throwing big names at it has hardly made a difference.\n\nTheir regional ambitions kept them from making moves for European talent, but with a more diverse lineup, BC.Game will have the freedom to make flexible choices to build a roster that will take on the giants of the industry. While earlier iterations with European players failed to meet expectations, their second attempt at it will likely see them create a more balanced roster that will leave a mark.",
     "first_seen": "2027-01-01T22:37:45Z"
+  },
+  {
+    "title": "Reactive Spitfire tops leaked Apex Legends Season 32 battle pass",
+    "source": "Pley.gg",
+    "url": "https://pley.gg/apex-legends/reactive-spitfire-tops-leaked-apex-legends-season-32-battle-pass/",
+    "published": "2027-01-01T17:24:06Z",
+    "game": "cs2",
+    "category": "news",
+    "image": "",
+    "logo": {
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
+    },
+    "content": "The Spitfire has not had a reactive skin since the Season 13 battle pass in 2022.\n\nThe Season 32 battle pass in Apex Legends will include a reactive Spitfire skin, according to Apex leaker HYPERMYST, who posted a list of the pass’s items on X on 1 January. Neither EA nor Respawn has shown the pass or confirmed any of the items.\n\nSeason 32 Battlepass Items ‼️ REACTIVE • Spitfire LEGENDARY • Newcastle • Bangalore • Longbow EPICS • Conduit • Loba • Mirage • Seer • Alternator • RE-45 • Devotion • Hemlok • Kraber • Peacekeeper • Sentinel • Tripletake pic.twitter.com/CaO2YsWQAr\n\nBesides the reactive Spitfire, HYPERMYST lists three legendary skins and 12 epics:\n\nThe only image in the post is a battle pass banner, so none of the skins can be seen yet. The leak gives no skin names, levels or prices.\n\nReactive skins change their look as the owner racks up kills. The Spitfire has had two so far, Winter Soul and Molten Soul, and both were top rewards in the battle pass for Season 13, Saviors, which launched on 10 May 2022. In the two battle passes for the current season, Cipher, the reactive skin went to the Wingman both times.",
+    "first_seen": "2027-01-02T03:13:11Z"
   },
   {
     "title": "Top 20 HLTV : b1t, 11e meilleur joueur du monde en 2026",
@@ -576,10 +644,10 @@
     "category": "news",
     "image": "",
     "logo": {
-      "title": "Natus Vincere",
-      "tag": "NAVI",
-      "color": "#facc15",
-      "bg": "#3b3002"
+      "title": "Counter-Strike 2",
+      "tag": "CS2",
+      "color": "#f59e0b",
+      "bg": "#382003"
     },
     "content": "Insider OverDrive wrote on Wednesday that NAVI will bring in insani for iM.\n\nMIBR confirmed on X on Thursday afternoon that Felipe “ insani ” Yuji will not stay with the team. The 22-year-old Brazilian rifler did not renew his contract, which runs out at the end of the year. He joined the MIBR Academy in August 2021 and moved up to the main team in January 2023.\n\nFEITO NO BRASIL, NASCIDO PARA O MUNDO 🥹 Através do Feitos no Brasil revelamos o @insani , que cresceu como pessoa e jogador ao nosso lado, conquistou seu espaço no cenário e se tornou o grande nome da história recente do MIBR e do futuro do Counter-Strike brasileiro. Insani,… pic.twitter.com/bOJriBTBII\n\nIn our translation from Portuguese, MIBR told him: “You wrote important chapters with us, and we are proud to have been part of this journey since 2021 in the Academy.” insani answered minutes later that MIBR “will stay in my heart forever”. Neither post names his next team.\n\ninsani played 196 maps in 2026 with 88.4 ADR and 74.7% KAST. He is fifth on our list of the highest-rated players of 2026 , which counts LAN maps against top-20 teams. He was not among the players named 12th to 20th in HLTV’s Top 20 of 2026 , where the last 11 places are revealed by 9 January. At the Singapore Major he went 123-123 over seven maps, and MIBR went out in Stage 2.\n\nNAVI are still the team he is linked with. Insider Aleksei “OverDrive” Biryukov wrote on his Telegram channel on Wednesday evening, in our translation from Russian:",
     "first_seen": "2027-01-01T00:09:46Z"
@@ -2125,69 +2193,6 @@
     "logo": null,
     "content": "Plenty of weapon camo challenges have become a pain in the sides of Call of Duty: Modern Warfare 4 players everywhere, but none more than earning Ledge Hanging Kills. You need these kills specifically to unlock a camo for the Krait P68 pistol, and even though you only need 15 of them, it can feel like this challenge is impossible in multiplayer.\n\nFortunately, thanks to the release of some post-launch content in MW4, Ledge Hanging Kills aren’t an issue at all. So, if you want to see exactly how to earn Ledge Hanging Kills quickly, check out the guide below.\n\nLedge Hanging Kills require you to mantle halfway up an object, hang in the air, and then use your gun in a single hand to kill enemies. This is extremely difficult on its own, as there really aren’t that many objects that can be ledge-hung from on multiplayer maps in MW4.\n\nHowever, there is one major exception to this rule. On the map Shipment, there are some red crates on the side of the map near the wooden pallets and ruined car. On either side of these red crates, you can jump up to the middle ledge and hang from it. You can see us performing the ledge hang from the red crate in the screenshot below.\n\nFrom this position, you need to wait for enemies to come around the corner in front of you or from the crate’s exit right below you. Either way, you’ll be able to kill them fairly easily from this position, as no enemy expects you to be hanging off the side of the crate.\n\nOf course, once you get a kill in this position, enemies will likely hunt you down, so it’s wise to move to different sides of the red crate to cause some confusion. In any case, though, you now have a bona fide spot to earn your Ledge Hanging Kills in Modern Warfare 4.",
     "first_seen": "2026-12-29T10:39:09Z"
-  },
-  {
-    "title": "SmithZz set to reunite with shox on team with ScreaM in ESEA Advanced",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81392/smithzz-set-to-reunite-with-shox-on-team-with-scream-in-esea-advanced",
-    "published": "2026-12-28T22:57:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "The duo have been playing together for more than 16 years.",
-    "first_seen": "2026-12-29T02:15:13Z"
-  },
-  {
-    "title": "Liquid earn invite to PGL Łódź",
-    "source": "Dust2",
-    "url": "https://www.dust2.us/news/81388/liquid-earn-invite-to-pgl-odz",
-    "published": "2026-12-28T20:40:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "Counter-Strike 2",
-      "tag": "CS2",
-      "color": "#f59e0b",
-      "bg": "#382003"
-    },
-    "content": "Fourteen teams have been invited to the Poland LAN.",
-    "first_seen": "2026-12-29T02:15:13Z"
-  },
-  {
-    "title": "NiKo prolonge son incroyable record dans le Top 20 HLTV",
-    "source": "E.SPORT.FR",
-    "url": "https://e.sport.fr/news/niko-prolonge-son-incroyable-record-dans-le-top-20-hltv-779097.shtm",
-    "published": "2026-12-28T17:00:00Z",
-    "game": "cs2",
-    "category": "official",
-    "image": "https://e.sport.fr/wp-content/uploads/2026/10/HLW1COKW0AANjxE-1024x683.jpg",
-    "logo": null,
-    "content": "Les années passent, mais Nikola « NiKo » Kovač continue de figurer parmi les références mondiales de Counter-Strike. À 29 ans, le joueur de Team Falcons gagne trois places par rapport à 2025 (18e) dans le classement annuel du média HLTV. Présent sans interruption dans le Top 20 depuis 2016, il devient également le deuxième joueur à y figurer à cet âge, après XANTARES.\n\nL’année 2026 restera surtout celle de la consécration pour l’ancien joueur de G2 Esports. Après plus d’une décennie de tentatives infructueuses, NiKo a enfin soulevé son premier Major à Cologne, où il s’est illustré avec 1.25 de rating. Élu MVP du BLAST Bounty Season 1, il a également obtenu deux distinctions EVP au cours de la saison.\n\nMalgré une fin de saison plus délicate, le Bosnien reste l’un des riflers les plus accomplis de l’histoire de Counter-Strike. Son manque de régularité face aux meilleures formations mondiales, avec un rating de 1.03 contre les équipes du Top 5, l’a toutefois empêché de prétendre à une meilleure position.\n\nUn nouveau chapitre s’apprête désormais à s’ouvrir pour NiKo, qui reprendra le rôle de leader en jeu chez Falcons après la mise à l’écart de karrigan. Un changement de responsabilités qui pourrait compliquer sa quête d’une douzième apparition consécutive dans le classement. « Mes priorités vont changer, mais mon ambition de devenir un meilleur joueur restera la même » , assure-t-il.\n\nFalcons' @NiKoCS_ makes HLTV Top 20 for the 11th year in a row Powered by @1xBet_Esports , @skinclubmedia and @AtkGear pic.twitter.com/MvXpvz7mSL",
-    "first_seen": "2026-12-28T18:48:04Z"
-  },
-  {
-    "title": "molodoy, KSCERATO and YEKINDAR top CS2’s 2026 stat charts",
-    "source": "Pley.gg",
-    "url": "https://pley.gg/cs2/cs2-stats-leaders-2026/",
-    "published": "2026-12-28T16:45:00Z",
-    "game": "cs2",
-    "category": "news",
-    "image": "",
-    "logo": {
-      "title": "FURIA Esports",
-      "tag": "FURIA",
-      "color": "#cbd5e1",
-      "bg": "#1e293b"
-    },
-    "content": "All three played 225 maps for FURIA, and in every category a rival did better per map.\n\nFURIA have the year’s leader in AWP kills, clutches and opening kills. Danil “molodoy” Golubenko got 1,911 kills with the AWP, Kaike “KSCERATO” Cerato won 83 clutches and Mareks “YEKINDAR” Gaļinskis opened 730 rounds with a kill.\n\nThe numbers cover every 2026 event with an MVP award, and the averages per map are our own calculation. No team played more maps there than FURIA , who ended the year as world No. 1 , so the tables below also show maps and the average per map.\n\nmolodoy finished 283 kills ahead of Ilya “m0NESY” Osipov, who played 50 fewer maps. m0NESY averaged 9.3 AWP kills per map to molodoy’s 8.5.\n\nmolodoy also had the most kills with all weapons, 3,727, ahead of KSCERATO on 3,585.\n\nKSCERATO beat Mathieu “ZywOo” Herbaut by two. ZywOo got his 81 in 184 maps, 41 fewer than the FURIA players.",
-    "first_seen": "2026-12-28T18:48:04Z"
   },
   {
     "title": "Most Anticipated Games of 2027: 12 Confirmed Release Dates",
